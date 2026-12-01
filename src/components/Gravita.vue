@@ -70,11 +70,16 @@ let isReconnecting = false
 let isChangingStation = false
 let rowsReadTimer = null
 let boardResizeObserver = null
+let hiddenAt = document.hidden ? Date.now() : 0
 
 const board = ref(null)
 
 const connectionStationCode = computed(() => {
-  return props.stationCode ? `dnv3-gravita-${props.stationCode}` : null
+  // 2026-12: ADIF renamed the InfoStation hub's group/message key from the
+  // old `dnv3-gravita-<code>` to `PRO-ECM-<code>`; the server throws
+  // InvalidOperationException("Value cannot be null (Parameter 'key')") on
+  // invokes with the old prefix (verified against the actual hub).
+  return props.stationCode ? `PRO-ECM-${props.stationCode}` : null
 })
 
 const iframeSrc = computed(() => {
@@ -502,7 +507,7 @@ function scheduleRetry() {
 }
 
 async function reconnect() {
-  if (!props.stationCode || !connection || isReconnecting) return
+  if (!props.stationCode || !connection || isReconnecting || isChangingStation) return
   isReconnecting = true
   status.value = 'reconnecting'
   try {
@@ -518,6 +523,17 @@ async function reconnect() {
     scheduleRetry()
   } finally {
     isReconnecting = false
+  }
+}
+
+function handleVisibilityChange() {
+  if (document.hidden) {
+    hiddenAt = Date.now()
+  } else {
+    const hiddenFor = hiddenAt ? Date.now() - hiddenAt : 0
+    hiddenAt = 0
+    if (hiddenFor >= 15_000) void reconnect()
+    else void checkHealth()
   }
 }
 
@@ -584,6 +600,10 @@ onMounted(async () => {
     .withAutomaticReconnect()
     .build()
 
+  connection.keepAliveIntervalInMilliseconds = 5_000
+  document.addEventListener('visibilitychange', handleVisibilityChange)
+  healthCheckTimer = setInterval(checkHealth, 60_000)
+
   connection.on('ReceiveMessage', handleIncoming)
   connection.on('ReceiveError', (error) => {
     console.error('[SignalR] ReceiveError:', error)
@@ -623,8 +643,6 @@ onMounted(async () => {
     await connection.start()
     await connection.invoke('JoinInfo', connectionStationCode.value)
     await connection.invoke('GetLastMessage', connectionStationCode.value)
-
-    healthCheckTimer = setInterval(checkHealth, 60_000)
   } catch (err) {
     console.error('[SignalR] error:', err)
     status.value = 'error'
@@ -682,6 +700,7 @@ watch(
 )
 
 onBeforeUnmount(() => {
+  document.removeEventListener('visibilitychange', handleVisibilityChange)
   clearInterval(healthCheckTimer)
   clearTimeout(rowsReadTimer)
   boardResizeObserver?.disconnect()
