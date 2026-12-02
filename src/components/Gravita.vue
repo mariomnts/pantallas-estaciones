@@ -506,10 +506,10 @@ function scheduleRetry() {
   }, delay)
 }
 
-async function reconnect() {
+async function reconnect({ silent = false } = {}) {
   if (!props.stationCode || !connection || isReconnecting || isChangingStation) return
   isReconnecting = true
-  status.value = 'reconnecting'
+  if (!silent) status.value = 'reconnecting'
   try {
     if (connection.state !== signalR.HubConnectionState.Disconnected) {
       await connection.stop()
@@ -532,8 +532,11 @@ function handleVisibilityChange() {
   } else {
     const hiddenFor = hiddenAt ? Date.now() - hiddenAt : 0
     hiddenAt = 0
-    if (hiddenFor >= 15_000) void reconnect()
-    else void checkHealth()
+    if (hiddenFor >= 15_000) {
+      const silent =
+        connection?.state === signalR.HubConnectionState.Connected && status.value === 'connected'
+      void reconnect({ silent })
+    } else void checkHealth()
   }
 }
 
