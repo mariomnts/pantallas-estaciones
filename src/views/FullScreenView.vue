@@ -12,7 +12,7 @@ import { parseUrlParamsToFormData, convertFormDataToGravitaProps } from '../util
 const formData = ref({
   interfaz: 'departures',
   stationCode: '',
-  traffic: ['cercanias', 'av', 'largaDistancia', 'regional'],
+  traffic: [],
   languages: ['es', 'en'],
   showHeader: true,
   showAccess: true,

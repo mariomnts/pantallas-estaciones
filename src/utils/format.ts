@@ -49,10 +49,10 @@ export function convertFormDataToGravitaProps(formData: FormData) {
   // Find the interface to get its value
   const interfaceObj = Interfaces.find((i) => i.key === formData.interfaz)
 
-  // Handle traffic - if nothing selected in UI, send all to Gravita
+  // An empty selection leaves the traffic filter unset.
   const trafficValues =
     formData.traffic.length === 0
-      ? Traffics.map((t) => t.value).join(',')
+      ? undefined
       : formData.traffic
           .map((key) => {
             const traffic = Traffics.find((t) => t.key === key)
@@ -214,16 +214,8 @@ export function generateUrl(formData: FormData, selectedStation: any): string {
 
   // Add form data as URL params with special handling
   Object.entries(filteredFormData).forEach(([key, value]: [string, any]) => {
-    // Handle traffic - if default selection (all except servicio interno), don't add to URL
     if (key === 'traffic') {
-      const defaultTraffic = ['cercanias', 'av', 'largaDistancia', 'regional']
-      const isDefault =
-        value.length === defaultTraffic.length && defaultTraffic.every((t) => value.includes(t))
-
-      if (value.length === 0 || isDefault) {
-        return // Don't add to URL for empty or default selection
-      }
-      params.append(key, value.join(','))
+      if (value.length) params.append(key, value.join(','))
       return
     }
 
@@ -584,9 +576,6 @@ export function parseUrlParamsToFormData(params: URLSearchParams): FormData {
       const traffic = Traffics.find((t) => t.value === value)
       return traffic?.key || value
     })
-  } else {
-    // Default to all traffic except servicio interno
-    trafficKeys = ['cercanias', 'av', 'largaDistancia', 'regional']
   }
 
   // Map languages values back to keys

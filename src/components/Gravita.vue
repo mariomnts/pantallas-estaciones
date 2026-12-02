@@ -2,6 +2,7 @@
 import { ref, onMounted, onBeforeUnmount, computed, defineProps, watch } from 'vue'
 import * as signalR from '@microsoft/signalr'
 import Logo from './icons/Logo.vue'
+import { normalizeTrain, normalizeBoardData } from '../utils/normalizeTrain'
 
 const props = defineProps([
   'stationCode',
@@ -57,6 +58,14 @@ const props = defineProps([
 const emit = defineEmits(['data', 'status', 'rows'])
 
 const status = ref('connecting')
+const noDataTimedOut = ref(false)
+const displayStatus = computed(() => noDataTimedOut.value && status.value !== 'connected' && status.value !== 'error' ? 'no-data' : status.value)
+let noDataTimer = null
+function startNoDataTimer() {
+  clearTimeout(noDataTimer)
+  noDataTimedOut.value = false
+  if (props.stationCode) noDataTimer = setTimeout(() => { noDataTimedOut.value = true }, 8_000)
+}
 const lastMessageRaw = ref(null)
 const iframeKey = ref(0)
 const calculatedRows = ref(1)
@@ -167,7 +176,8 @@ function resolveAlphabeticalStartPosition() {
     const configured = String(props.alphabeticalStations || '').split(',').map(normalizeStationCode).filter(Boolean)
     const active = new Set()
 
-    for (const train of data?.trains || []) {
+    for (const rawTrain of data?.trains || []) {
+      const train = normalizeTrain(rawTrain)
       if (train.status === 'cancelled') continue
       if (!['intermediate', 'origin', 'boarding_only'].includes(train.class_stop)) continue
       if (traffic.length && !traffic.includes(train.traffic_type)) continue
@@ -256,26 +266,11 @@ function clearBoardData() {
 }
 
 function sendBoardData(data) {
+  normalizeBoardData(data)
 
   // Extract platforms from trains and add to station settings if not already present
   if (data?.trains && data?.station_settings) {
     const existingPlatforms = data.station_settings?.platforms || {}
-
-    const trainPlatforms = new Set()
-    data.trains.forEach((train) => {
-      if (train.platform && train.platform.trim()) {
-        trainPlatforms.add(train.platform.trim())
-      }
-    })
-
-    // Add new platforms that don't exist in station settings
-    trainPlatforms.forEach((platform) => {
-      if (!existingPlatforms.hasOwnProperty(platform)) {
-        existingPlatforms[platform] = {
-          fakeFromTrains: true,
-        }
-      }
-    })
 
     // Add fake platform dimensions — only when simulating, so real API values are preserved.
     if (props.simulatePlatformRouting) {
@@ -304,30 +299,6 @@ function sendBoardData(data) {
   }
 
   data?.trains?.forEach((train) => {
-    const destinationCercanias = train?.destinations?.[0]?.line
-      ?.replace(/ROD[A-Z0-9]*|CER[A-Z0-9]*|TRA[A-Z0-9]*/g, '')
-      .replace(/CIVGUACHA/g, 'CIVIS')
-      .trim()
-
-    if (train?.traffic_type == 'C' && destinationCercanias) {
-      train.custom_categories = [
-        destinationCercanias.toUpperCase(),
-        destinationCercanias.replace(/([A-Z])0?([1-9])/g, '$1$2').toUpperCase(),
-        destinationCercanias.replace(/([A-Z])0?([1-9])/g, '$1-$2').toUpperCase(),
-      ]
-    }
-
-    if (['IRYO', 'IRY'].includes(train?.commercial_id?.[0]?.product)) {
-      train.company = 'IRYO'
-    }
-
-    if (['OUIGO', 'OUI'].includes(train?.commercial_id?.[0]?.product)) {
-      train.company = 'OUIGO'
-    }
-
-    // Ensure train has a sectors property
-    train.sectors = train.sectors || []
-
     // ====================================================================
     // SIMULATION: stopping_point / stopping_point_reference + composition
     // Controlled by simulatePlatformRouting — enabled together with routing
@@ -544,11 +515,16 @@ async function checkHealth() {
   if (!props.stationCode || !connection) return
   const isDisconnected = connection.state === signalR.HubConnectionState.Disconnected
   const isStale = lastReceivedAt > 0 && Date.now() - lastReceivedAt > STALE_MS
+  const isMissingData = noDataTimedOut.value && !lastReceivedAt
   if (isDisconnected || isStale) {
     console.warn(
       `[SignalR] Health check: ${isDisconnected ? 'disconnected' : 'stale'} — reconnecting`,
     )
     await reconnect()
+  } else if (isMissingData && connection.state === signalR.HubConnectionState.Connected) {
+    void connection.invoke('GetLastMessage', connectionStationCode.value).catch((error) => {
+      console.warn('[SignalR] Could not request station data:', error)
+    })
   }
 }
 
@@ -572,6 +548,8 @@ function handleIncoming(raw) {
     }
 
     lastReceivedAt = Date.now()
+    clearTimeout(noDataTimer)
+    noDataTimedOut.value = false
     status.value = 'connected'
     cancelRetries()
 
@@ -592,6 +570,7 @@ function handleIncoming(raw) {
 }
 
 onMounted(async () => {
+  startNoDataTimer()
   boardResizeObserver = new ResizeObserver(() => scheduleRowsRead())
   if (board.value) boardResizeObserver.observe(board.value)
   connection = new signalR.HubConnectionBuilder()
@@ -660,6 +639,7 @@ watch(
 
     cancelRetries()
     clearBoardData()
+    startNoDataTimer()
     status.value = 'connecting'
     isChangingStation = true
     try {
@@ -679,7 +659,7 @@ watch(
 )
 
 watch(
-  () => status.value,
+  () => displayStatus.value,
   (newStatus) => {
     emit('status', newStatus)
   },
@@ -706,6 +686,7 @@ onBeforeUnmount(() => {
   document.removeEventListener('visibilitychange', handleVisibilityChange)
   clearInterval(healthCheckTimer)
   clearTimeout(rowsReadTimer)
+  clearTimeout(noDataTimer)
   boardResizeObserver?.disconnect()
   healthCheckTimer = null
   cancelRetries()
@@ -717,11 +698,12 @@ onBeforeUnmount(() => {
 
 <template>
   <div class="gravita-container">
-    <div v-if="status !== 'connected'" class="loader-container">
+    <div v-if="displayStatus !== 'connected'" class="loader-container">
       <div class="loader-content">
         <Logo class="loader-logo" />
         <span class="loader-text" v-if="props.stationCode && status === 'error'">No se han podido cargar los datos de ADIF</span>
         <span class="loader-text" v-else-if="props.stationCode && status === 'reconnecting'">Reconectando con ADIF…</span>
+        <span class="loader-text" v-else-if="props.stationCode && displayStatus === 'no-data'">ADIF no ha enviado datos para esta estación</span>
         <span class="loader-text" v-else-if="props.stationCode">Cargando datos de ADIF…</span>
       </div>
     </div>

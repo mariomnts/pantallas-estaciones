@@ -151,7 +151,7 @@ import { onMounted } from 'vue'
 const formData = ref({
   interfaz: 'departures',
   stationCode: '17000',
-  traffic: ['cercanias', 'av', 'largaDistancia', 'regional'], // Default all except servicio interno
+  traffic: [],
   languages: ['es', 'en'],
   showHeader: true,
   showAccess: true,

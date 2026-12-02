@@ -75,7 +75,7 @@
 
         <div
           class="pt-2 flex items-center space-x-2 border-t border-slate-600"
-          v-if="!trainsLoaded"
+          v-if="adifStatus === 'no-data' || !trainsLoaded"
         >
           <div class="w-1.5 h-1.5 bg-red-300 rounded-full animate-pulse"></div>
           <span class="text-red-300 text-md"
