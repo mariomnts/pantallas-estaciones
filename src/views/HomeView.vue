@@ -106,9 +106,9 @@
       </main>
 
       <footer class="mt-12 pb-7 text-center text-slate-500 text-sm">
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2">
-          <MonitorIcon />
-          <div class="flex items-center gap-2">
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 leading-none">
+          <div class="flex items-center justify-center gap-2">
+            <MonitorIcon class="shrink-0" aria-hidden="true" />
             <span>por</span>
             <a
               href="https://x.com/mariomnts"
@@ -118,8 +118,8 @@
               >Mario Montes</a
             >
           </div>
-          <span class="hidden sm:inline">•</span>
-          <div>
+          <span class="hidden sm:block" aria-hidden="true">•</span>
+          <div class="flex items-center">
             <a
               href="https://github.com/mariomnts/pantallas-estaciones"
               target="_blank"
@@ -143,7 +143,7 @@ import StationFinder from '../components/StationFinder.vue'
 import StationInfo from '../components/StationInfo.vue'
 import StationForm from '../components/StationForm.vue'
 import UrlSharing from '../components/UrlSharing.vue'
-import { convertFormDataToGravitaProps, generateUrl } from '../utils/format'
+import { convertFormDataToGravitaProps, generateUrl, parseUrlParamsToFormData } from '../utils/format'
 import { Stations } from '../constants'
 import { onMounted } from 'vue'
 
@@ -209,11 +209,13 @@ const localPageActive = ref(false)
 
 // Set default station on mount
 onMounted(() => {
-  const defaultStation = Stations.find((s) => s.code === '17000')
-  if (defaultStation) {
-    selectedStation.value = defaultStation
-    formData.value.stationCode = defaultStation.code
-    formData.value.estacion = defaultStation.name
+  const params = new URLSearchParams(window.location.search)
+  const station = Stations.find((s) => s.code === params.get('station'))
+  if (station) {
+    selectedStation.value = station
+    formData.value = { ...formData.value, ...parseUrlParamsToFormData(params), estacion: station.name }
+  } else if (selectedStation.value) {
+    formData.value.estacion = selectedStation.value.name
   }
 })
 

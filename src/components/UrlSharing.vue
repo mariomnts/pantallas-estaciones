@@ -33,15 +33,19 @@
             <CheckmarkIcon aria-hidden="true" />
           </div>
         </button>
-        <button
-          @click="openUrl"
-          :disabled="props.disabled"
+        <a
+          :href="props.disabled ? undefined : url"
+          target="_blank"
+          rel="noopener noreferrer"
+          @click="trackOpenUrl"
+          :aria-disabled="props.disabled ? 'true' : undefined"
+          :tabindex="props.disabled ? -1 : undefined"
           aria-label="Open screen sharing URL"
           class="px-4 py-3 bg-dark-green text-dark-blue rounded-lg hover:bg-light-green transition-colors flex items-center justify-center flex-1 sm:flex-initial cursor-pointer"
           :class="{ 'opacity-50 cursor-not-allowed': props.disabled }"
         >
           <ExternalLinkIcon aria-hidden="true" />
-        </button>
+        </a>
       </div>
     </div>
   </section>
@@ -78,10 +82,7 @@ const copyUrl = async () => {
   }
 }
 
-const openUrl = () => {
-  if (props.disabled) return
-  window.open(props.url, '_blank')
-
-  window?.gtag?.('event', 'url_open_click')
+const trackOpenUrl = () => {
+  if (!props.disabled) window?.gtag?.('event', 'url_open_click')
 }
 </script>
