@@ -2,7 +2,7 @@
 
 Un configurador no oficial para el sistema de información a viajeros (SIV) de las estaciones de ADIF.
 
-![Website](/public/card.png)
+![Vista previa del configurador de pantallas de estaciones](public/pantallas-estaciones-v2.png)
 
 ## 🚀 Demo
 
