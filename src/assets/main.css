@@ -19,6 +19,7 @@
 }
 
 @theme {
+  --breakpoint-md: 53.1875rem;
   --color-blue: #001b41;
   --color-dark-blue: #102341;
   --color-light-blue: #1a3254;
@@ -38,7 +39,6 @@
 
 * {
   box-sizing: border-box;
-  transition: all 0.2s ease-in-out;
 }
 
 html,
@@ -49,11 +49,18 @@ body,
   width: 100vw;
 }
 
-input:focus,
+input:not([type='checkbox']):not([type='radio']):not([type='range']):focus,
 select:focus,
 textarea:focus {
+  border-color: #71849a;
   outline: none;
-  @apply ring-2 ring-dark-green ring-offset-2;
+}
+
+input:not([type='checkbox']):not([type='radio']):not([type='range']):focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 1px solid #879aab;
+  outline-offset: 1px;
 }
 
 input[type='checkbox']:checked {

@@ -1,63 +1,49 @@
 <template>
-  <div class="resizable-wrapper">
-    <div class="flex justify-center w-full">
+  <div class="preview" :data-alternate="alternate ? '' : undefined">
+    <div ref="stage" class="preview-stage">
       <div
-        ref="resizableContainer"
-        class="relative overflow-hidden rounded-sm border border-slate-700 w-full"
-        :class="
-          resizableStyle.width || resizableStyle.height
-            ? ''
-            : isPortrait
-              ? 'aspect-[9/16]'
-              : 'aspect-[16/9]'
-        "
-        :style="resizableStyle"
+        ref="screen"
+        class="preview-screen relative mx-auto w-full max-w-full overflow-hidden rounded-sm border border-slate-700"
+        :style="manualSize"
       >
-        <!-- Slot for any component -->
-        <div
-          class="w-full h-full relative z-0"
-          :style="{ pointerEvents: isResizing ? 'none' : 'auto' }"
-        >
+        <div class="relative h-full w-full" :class="{ 'pointer-events-none': isResizing }">
           <slot />
         </div>
 
-        <!-- Invisible resize areas near borders/corners -->
-        <div class="absolute inset-0 pointer-events-none z-50">
-          <!-- Bottom corners for diagonal resize -->
+        <div class="pointer-events-none absolute inset-0 z-10" aria-hidden="true">
           <div
-            class="absolute bottom-0 left-0 w-5 h-5 cursor-sw-resize pointer-events-auto"
-            @mousedown="startResize('sw', $event)"
-          ></div>
-          <div
-            class="absolute bottom-0 right-0 w-5 h-5 cursor-se-resize pointer-events-auto"
-            @mousedown="startResize('se', $event)"
-          ></div>
-
-          <!-- Edge areas (5px wide/tall strips) - only bottom, left, right -->
-          <div
-            class="absolute bottom-0 left-5 right-5 h-1 cursor-s-resize pointer-events-auto"
-            @mousedown="startResize('s', $event)"
-          ></div>
-          <div
-            class="absolute left-0 top-5 bottom-5 w-1 cursor-w-resize pointer-events-auto"
-            @mousedown="startResize('w', $event)"
-          ></div>
-          <div
-            class="absolute right-0 top-5 bottom-5 w-1 cursor-e-resize pointer-events-auto"
-            @mousedown="startResize('e', $event)"
-          ></div>
+            v-for="handle in resizeHandles"
+            :key="handle.edge"
+            class="pointer-events-auto absolute touch-none"
+            :class="handle.position"
+            @pointerdown="startResize(handle.edge, $event)"
+            @pointermove="resize"
+            @lostpointercapture="stopResize"
+          />
         </div>
       </div>
     </div>
 
-    <div class="flex items-center gap-3 mt-4">
+    <div class="mt-3 flex items-center gap-3">
       <button
-        @click="toggleAspectRatio"
-        class="px-2 py-1 bg-slate-700 text-slate-300 rounded-md hover:bg-slate-600 transition-colors flex items-center space-x-1.5 border border-slate-600 text-xs cursor-pointer"
+        type="button"
+        @click="toggleFormat"
+        class="flex h-9 cursor-pointer items-center gap-1.5 rounded-md border border-slate-600 bg-slate-700 px-2.5 text-xs text-slate-200 hover:bg-slate-600 focus-visible:outline-2 focus-visible:outline-dark-green"
       >
-        <DesktopIcon v-if="isPortrait" />
-        <MobileIcon v-else />
-        <span>{{ isPortrait ? '16:9' : '9:16' }}</span>
+        <span class="format-landscape items-center gap-1.5">
+          <span class="sr-only">Cambiar formato a</span>
+          <DesktopIcon aria-hidden="true" />
+          16:9
+        </span>
+        <span class="format-portrait items-center gap-1.5">
+          <span class="sr-only">Cambiar formato a</span>
+          <MobileIcon aria-hidden="true" />
+          9:16
+        </span>
+        <span class="format-fluid items-center gap-1.5">
+          <DesktopIcon aria-hidden="true" />
+          <span class="sr-only">Volver a la</span> Vista fluida
+        </span>
       </button>
       <div class="ml-auto">
         <slot name="controls" />
@@ -67,165 +53,129 @@
 </template>
 
 <script setup>
-import { ref, onMounted, onUnmounted } from 'vue'
+import { ref } from 'vue'
 import DesktopIcon from './icons/DesktopIcon.vue'
 import MobileIcon from './icons/MobileIcon.vue'
 
-// No props needed - this is a generic wrapper
+const resizeHandles = [
+  { edge: 'sw', position: 'bottom-0 left-0 h-5 w-5 cursor-sw-resize' },
+  { edge: 'se', position: 'bottom-0 right-0 h-5 w-5 cursor-se-resize' },
+  { edge: 's', position: 'bottom-0 inset-x-5 h-1 cursor-s-resize' },
+  { edge: 'w', position: 'left-0 inset-y-5 w-1 cursor-w-resize' },
+  { edge: 'e', position: 'right-0 inset-y-5 w-1 cursor-e-resize' },
+]
 
-// Component state
-const isPortrait = ref(false)
-const resizableContainer = ref(null)
+const stage = ref(null)
+const screen = ref(null)
+const alternate = ref(false)
+const manualSize = ref(null)
 const isResizing = ref(false)
-const resizableStyle = ref({})
-const resizeData = ref({
-  startX: 0,
-  startY: 0,
-  startWidth: 0,
-  startHeight: 0,
-  direction: '',
-  maxWidth: 0,
-})
+let drag = null
 
-// Set default to full width 16:9 on mount
-onMounted(() => {
-  isPortrait.value = false
-  isResizing.value = false
-  resizableStyle.value = {}
-})
-
-// Toggle aspect ratio
-const toggleAspectRatio = () => {
-  // Check if component has been manually resized
-  const hasManualSize = resizableStyle.value.width || resizableStyle.value.height
-
-  if (hasManualSize) {
-    // First click: reset to current aspect ratio (clear manual sizing)
-    resizableStyle.value = {}
-    isResizing.value = false
-  } else {
-    // Second click or initial click: toggle aspect ratio
-    isPortrait.value = !isPortrait.value
-    isResizing.value = false
-    resizableStyle.value = {}
-  }
+const toggleFormat = () => {
+  alternate.value = !alternate.value
+  manualSize.value = null
 }
 
-// Resize functionality
-const startResize = (direction, event) => {
+const startResize = (edge, event) => {
+  if (!event.isPrimary || event.button !== 0) return
+
   event.preventDefault()
-  event.stopPropagation()
-
-  const container = resizableContainer.value
-  const parent = container.parentElement
-  const rect = container.getBoundingClientRect()
-  const parentRect = parent.getBoundingClientRect()
-
+  event.currentTarget.setPointerCapture(event.pointerId)
+  const { width, height } = screen.value.getBoundingClientRect()
+  drag = { edge, width, height, x: event.clientX, y: event.clientY }
   isResizing.value = true
-
-  // Prevent iframe from capturing mouse events
-  document.body.style.userSelect = 'none'
-
-  resizeData.value = {
-    startX: event.clientX,
-    startY: event.clientY,
-    startWidth: rect.width,
-    startHeight: rect.height,
-    direction,
-    maxWidth: parentRect.width, // Remove the -40 padding to allow full width
-  }
-
-  // Set initial size immediately with centering
-  resizableStyle.value = {
-    width: `${rect.width}px`,
-    height: `${rect.height}px`,
-    marginLeft: 'auto',
-    marginRight: 'auto',
-  }
-
-  document.addEventListener('mousemove', handleResize)
-  document.addEventListener('mouseup', stopResize)
 }
 
-const handleResize = (event) => {
-  if (!isResizing.value) return
+const resize = (event) => {
+  if (!drag || !event.isPrimary) return
 
-  const deltaX = event.clientX - resizeData.value.startX
-  const deltaY = event.clientY - resizeData.value.startY
-  const direction = resizeData.value.direction
+  const widthDelta = event.clientX - drag.x
+  const heightDelta = event.clientY - drag.y
+  let width = drag.width
+  let height = drag.height
+  if (drag.edge.includes('e')) width += widthDelta
+  if (drag.edge.includes('w')) width -= widthDelta
+  if (drag.edge.includes('s')) height += heightDelta
 
-  let newWidth = resizeData.value.startWidth
-  let newHeight = resizeData.value.startHeight
-
-  // Calculate new dimensions - only modify the dimension that should change
-  if (direction.includes('e')) {
-    newWidth = Math.max(200, resizeData.value.startWidth + deltaX)
+  manualSize.value = {
+    width: `${Math.min(stage.value.clientWidth, Math.max(200, width))}px`,
+    height: `${Math.max(150, height)}px`,
   }
-  if (direction.includes('w')) {
-    newWidth = Math.max(200, resizeData.value.startWidth - deltaX)
-  }
-  if (direction.includes('s')) {
-    newHeight = Math.max(150, resizeData.value.startHeight + deltaY)
-  }
-
-  // Apply maxWidth constraint after calculation to allow growing back
-  newWidth = Math.min(resizeData.value.maxWidth, newWidth)
-
-  // Style object with consistent centering
-  const styleObj = {
-    width: `${newWidth}px`,
-    height: `${newHeight}px`,
-    marginLeft: 'auto',
-    marginRight: 'auto',
-  }
-
-  // Use requestAnimationFrame for smoother updates
-  requestAnimationFrame(() => {
-    resizableStyle.value = styleObj
-  })
 }
 
 const stopResize = () => {
+  drag = null
   isResizing.value = false
-  document.body.style.userSelect = ''
-  document.removeEventListener('mousemove', handleResize)
-  document.removeEventListener('mouseup', stopResize)
 }
-
-// Cleanup on unmount
-onUnmounted(() => {
-  document.body.style.userSelect = ''
-  document.removeEventListener('mousemove', handleResize)
-  document.removeEventListener('mouseup', stopResize)
-})
 </script>
 
 <style scoped>
-.resizable-wrapper {
-  width: 100%;
+@reference "../assets/main.css";
+
+.preview {
+  container-type: inline-size;
+}
+
+.preview-screen {
+  height: 56.25cqw;
+}
+
+.preview[data-alternate] .preview-screen {
+  height: calc(100cqw * 16 / 9);
+}
+
+.format-landscape,
+.format-fluid {
+  display: none;
+}
+
+.format-portrait {
   display: flex;
-  flex-direction: column;
 }
 
-.resizable-wrapper > .flex:first-child {
-  width: 100%;
+.preview[data-alternate] .format-landscape {
   display: flex;
-  justify-content: center;
-  align-items: flex-start;
 }
 
-/* Ensure cursor changes work properly */
-.cursor-crosshair {
-  cursor: crosshair !important;
+.preview[data-alternate] .format-portrait {
+  display: none;
 }
 
-/* Ensure handles are always visible */
-.resizable-wrapper * {
-  box-sizing: border-box;
-}
+@variant md {
+  .preview {
+    display: grid;
+    grid-template-rows: minmax(0, 1fr) auto;
+    height: 100%;
+    min-height: 0;
+  }
 
-/* Prevent iframe from interfering with resize */
-.resizable-wrapper iframe {
-  pointer-events: auto;
+  .preview-stage {
+    container-type: size;
+    min-height: 0;
+  }
+
+  .preview .preview-screen {
+    height: 100%;
+    max-height: 100%;
+  }
+
+  .preview[data-alternate] .preview-screen {
+    width: min(100%, calc(100cqh * 16 / 9));
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin-inline-start: 0;
+  }
+
+  .preview .format-landscape,
+  .preview[data-alternate] .format-fluid {
+    display: flex;
+  }
+
+  .preview .format-portrait,
+  .preview[data-alternate] .format-portrait,
+  .preview[data-alternate] .format-landscape {
+    display: none;
+  }
 }
 </style>

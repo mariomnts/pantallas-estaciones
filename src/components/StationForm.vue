@@ -206,7 +206,7 @@
             @input="manualPlatform = $event.target.value"
             type="text"
             placeholder="Ej: 1A"
-            class="w-16 px-2 py-1 bg-slate-700 border border-slate-600 rounded text-sm text-white placeholder-slate-400 focus:ring-1 focus:ring-dark-green focus:border-dark-green"
+            class="w-16 px-2 py-1 bg-slate-700 border border-slate-600 rounded text-sm text-white placeholder-slate-400 focus:border-dark-green"
             @keyup.enter="addManualPlatform"
           />
           <button
@@ -242,7 +242,7 @@
               @input="manualPlatform = $event.target.value"
               type="text"
               placeholder="Ej: 2, 4"
-              class="w-16 px-2 py-1 bg-slate-700 border border-slate-600 rounded text-sm text-white placeholder-slate-400 focus:ring-1 focus:ring-dark-green focus:border-dark-green"
+              class="w-16 px-2 py-1 bg-slate-700 border border-slate-600 rounded text-sm text-white placeholder-slate-400 focus:border-dark-green"
               @keyup.enter="addManualPlatform"
             />
             <button
@@ -306,7 +306,7 @@
               @input="manualCustomFilter = $event.target.value"
               type="text"
               placeholder="Ej: C1, R4"
-              class="w-20 px-2 py-1 bg-slate-700 border border-slate-600 rounded text-sm text-white placeholder-slate-400 focus:ring-1 focus:ring-dark-green focus:border-dark-green"
+              class="w-20 px-2 py-1 bg-slate-700 border border-slate-600 rounded text-sm text-white placeholder-slate-400 focus:border-dark-green"
               @keyup.enter="addManualCustomFilter"
             />
             <button
@@ -322,17 +322,16 @@
         <label for="alphabeticalNetwork" class="block text-sm font-medium text-slate-300 mb-3"
           >Logotipo de red</label
         >
-        <select
+        <SelectField
           id="alphabeticalNetwork"
           :value="formData.alphabeticalNetwork"
           @change="(e) => emitFormChange({ alphabeticalNetwork: e.target.value })"
-          class="w-full px-3 py-2 bg-slate-700 border border-slate-600 rounded-lg focus:ring-2 focus:ring-dark-green focus:border-dark-green text-white"
         >
           <option value="">Sin logotipo</option>
           <option value="ADIF">ADIF</option>
           <option value="BUS">Autobús</option>
           <option value="AEROPUERTO">Aeropuerto</option>
-        </select>
+        </SelectField>
       </div>
     </div>
 
@@ -453,18 +452,18 @@
 
       <!-- Subtitle -->
       <div :class="{ 'opacity-50 pointer-events-none': !selectedStation }">
-        <label class="block text-sm font-medium text-slate-300 mb-2">Subtítulo</label>
-        <div class="grid gap-2 grid-cols-1 md:grid-cols-2">
-          <select
+        <label for="subtitle" class="block text-sm font-medium text-slate-300 mb-2">Subtítulo</label>
+        <div class="grid gap-2" :class="{ 'md:grid-cols-2': subtitleTakesParam }">
+          <SelectField
+            id="subtitle"
             :value="formData.subtitle"
             @change="(e) => emitFormChange({ subtitle: e.target.value })"
-            class="w-full px-3 py-2 bg-slate-700 border border-slate-600 rounded-lg focus:ring-2 focus:ring-dark-green focus:border-dark-green text-white"
           >
             <option value="">Seleccionar subtítulo</option>
             <option v-for="subtitle in SubtitlesList" :key="subtitle.key" :value="subtitle.key">
               {{ subtitle.label }}
             </option>
-          </select>
+          </SelectField>
           <input
             v-show="subtitleTakesParam"
             :value="formData.subtitleParam"
@@ -473,7 +472,7 @@
             :placeholder="
               formData.subtitle === 'operador:$' ? 'Nombre del operador' : 'Número de vía/acceso'
             "
-            class="w-full px-3 py-2 bg-slate-700 border border-slate-600 rounded-lg focus:ring-2 focus:ring-dark-green focus:border-dark-green text-white placeholder-slate-400"
+            class="w-full px-3 py-2 bg-slate-700 border border-slate-600 rounded-lg text-white placeholder-slate-400"
           />
         </div>
       </div>
@@ -523,7 +522,7 @@
           @input="(e) => emitFormChange({ alphabeticalStationNames: e.target.value })"
           type="text"
           placeholder="31412:A Coruña Centro,60000:Atocha"
-          class="w-full px-3 py-2 bg-slate-700 border border-slate-600 rounded-lg focus:ring-2 focus:ring-dark-green focus:border-dark-green text-white placeholder-slate-400"
+          class="w-full px-3 py-2 bg-slate-700 border border-slate-600 rounded-lg text-white placeholder-slate-400"
         />
         <p class="text-xs text-slate-400 mt-1">
           Código:nombre. Solo se ve si la estación aparece en el panel; el nuevo nombre puede
@@ -616,7 +615,7 @@
               @input="manualPlatform = $event.target.value"
               type="text"
               placeholder="Ej: 1A"
-              class="w-16 px-2 py-1 bg-slate-700 border border-slate-600 rounded text-sm text-white placeholder-slate-400 focus:ring-1 focus:ring-dark-green focus:border-dark-green"
+              class="w-16 px-2 py-1 bg-slate-700 border border-slate-600 rounded text-sm text-white placeholder-slate-400 focus:border-dark-green"
               @keyup.enter="addManualPlatformLocation"
             />
             <button
@@ -653,7 +652,7 @@
                 @input="manualPlatform = $event.target.value"
                 type="text"
                 placeholder="Ej: 1A"
-                class="w-16 px-2 py-1 bg-slate-700 border border-slate-600 rounded text-sm text-white placeholder-slate-400 focus:ring-1 focus:ring-dark-green focus:border-dark-green"
+                class="w-16 px-2 py-1 bg-slate-700 border border-slate-600 rounded text-sm text-white placeholder-slate-400 focus:border-dark-green"
                 @keyup.enter="addManualPlatformLocation"
               />
               <button
@@ -841,23 +840,27 @@
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div>
-          <label class="block text-sm font-medium text-slate-300 mb-2">Modo de andén</label>
-          <select
+          <label for="platformMode" class="block text-sm font-medium text-slate-300 mb-2"
+            >Modo de andén</label
+          >
+          <SelectField
+            id="platformMode"
             :value="formData.platformMode"
             @change="(e) => emitFormChange({ platformMode: e.target.value })"
-            class="w-full px-3 py-2 bg-slate-700 border border-slate-600 rounded-lg focus:ring-2 focus:ring-dark-green focus:border-dark-green text-white"
           >
             <option v-for="mode in PlatformModes" :key="mode.key" :value="mode.value">
               {{ mode.label }}
             </option>
-          </select>
+          </SelectField>
         </div>
         <div>
-          <label class="block text-sm font-medium text-slate-300 mb-2">Trigger de andén</label>
-          <select
+          <label for="platformTrigger" class="block text-sm font-medium text-slate-300 mb-2"
+            >Trigger de andén</label
+          >
+          <SelectField
+            id="platformTrigger"
             :value="formData.platformTrigger"
             @change="(e) => emitFormChange({ platformTrigger: e.target.value })"
-            class="w-full px-3 py-2 bg-slate-700 border border-slate-600 rounded-lg focus:ring-2 focus:ring-dark-green focus:border-dark-green text-white"
           >
             <option
               v-for="trigger in PlatformTriggerList"
@@ -866,7 +869,7 @@
             >
               {{ trigger.label }}
             </option>
-          </select>
+          </SelectField>
         </div>
       </div>
 
@@ -911,7 +914,7 @@
         <input
           :value="formData.displayNumber"
           @input="(e) => emitFormChange({ displayNumber: e.target.value })"
-          class="w-full px-3 py-2 bg-slate-700 border border-slate-600 rounded-lg focus:ring-2 focus:ring-dark-green focus:border-dark-green text-white"
+          class="w-full px-3 py-2 bg-slate-700 border border-slate-600 rounded-lg text-white"
         />
       </div>
     </div>
@@ -957,13 +960,17 @@
     >
       <button
         type="button"
+        :aria-expanded="showSimulationSection"
+        aria-controls="simulation-options"
         @click="showSimulationSection = !showSimulationSection"
-        class="w-full flex items-center justify-between px-4 py-3 bg-slate-800 text-slate-300 text-sm font-medium hover:bg-slate-750 transition-colors"
+        class="group w-full flex cursor-pointer items-center justify-between px-4 py-3 bg-slate-800 text-slate-300 text-sm font-medium hover:bg-slate-700 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-dark-green transition-colors"
       >
         <span>Simular parámetros</span>
-        <span>{{ showSimulationSection ? '▲' : '▼' }}</span>
+        <ChevronDownIcon
+          class="transition-transform group-aria-expanded:rotate-180 group-aria-expanded:text-dark-green motion-reduce:transition-none"
+        />
       </button>
-      <div v-show="showSimulationSection" class="p-4 space-y-4 bg-slate-800">
+      <div id="simulation-options" v-show="showSimulationSection" class="p-4 space-y-4 bg-slate-800">
         <p class="text-xs text-slate-400">
           Estos controles inyectan datos falsos para poder previsualizar funcionalidades. No afectan
           a la URL compartible ni a la pantalla en modo completo.
@@ -1061,18 +1068,21 @@
 
         <!-- Simular alerta -->
         <div>
-          <label class="block text-sm font-medium text-slate-300 mb-2">Simular alerta</label>
-          <select
+          <label for="simulateAlertType" class="block text-sm font-medium text-slate-300 mb-2"
+            >Simular alerta</label
+          >
+          <SelectField
+            id="simulateAlertType"
             :value="formData.simulateAlertType"
             @change="(e) => emitFormChange({ simulateAlertType: e.target.value })"
-            class="w-full px-3 py-2 bg-slate-700 border border-slate-600 rounded-lg focus:ring-2 focus:ring-dark-green focus:border-dark-green text-white text-sm"
+            class="text-sm"
           >
             <option value="">Sin alerta simulada</option>
             <option value="warning">Aviso — Líneas C-2 y C-5 cortadas</option>
             <option value="info">Información — Retrasos generalizados en todas las líneas</option>
             <option value="works">Obras — Obras de mejora en la estación</option>
             <option value="severe">Grave — Cierre total de la red ferroviaria</option>
-          </select>
+          </SelectField>
         </div>
       </div>
     </div>
@@ -1088,6 +1098,8 @@ import ClockIcon from './icons/ClockIcon.vue'
 import AlphabeticalIcon from './icons/AlphabeticalIcon.vue'
 import CloseIcon from './icons/CloseIcon.vue'
 import CheckmarkIcon from './icons/CheckmarkIcon.vue'
+import ChevronDownIcon from './icons/ChevronDownIcon.vue'
+import SelectField from './SelectField.vue'
 import MultiStationFinder from './MultiStationFinder.vue'
 import {
   Interfaces,

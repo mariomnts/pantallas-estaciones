@@ -698,15 +698,17 @@ onBeforeUnmount(() => {
 
 <template>
   <div class="gravita-container">
-    <div v-if="displayStatus !== 'connected'" class="loader-container">
-      <div class="loader-content">
-        <Logo class="loader-logo" />
-        <span class="loader-text" v-if="props.stationCode && status === 'error'">No se han podido cargar los datos de ADIF</span>
-        <span class="loader-text" v-else-if="props.stationCode && status === 'reconnecting'">Reconectando con ADIF…</span>
-        <span class="loader-text" v-else-if="props.stationCode && displayStatus === 'no-data'">ADIF no ha enviado datos para esta estación</span>
-        <span class="loader-text" v-else-if="props.stationCode">Cargando datos de ADIF…</span>
+    <Transition name="loader-fade">
+      <div v-if="displayStatus !== 'connected'" class="loader-container">
+        <div class="loader-content">
+          <Logo class="loader-logo" />
+          <span class="loader-text" v-if="props.stationCode && status === 'error'">No se han podido cargar los datos de ADIF</span>
+          <span class="loader-text" v-else-if="props.stationCode && status === 'reconnecting'">Reconectando con ADIF…</span>
+          <span class="loader-text" v-else-if="props.stationCode && displayStatus === 'no-data'">ADIF no ha enviado datos para esta estación</span>
+          <span class="loader-text" v-else-if="props.stationCode">Cargando datos de ADIF…</span>
+        </div>
       </div>
-    </div>
+    </Transition>
     <iframe
       ref="board"
       v-if="status !== 'error'"
@@ -722,6 +724,7 @@ onBeforeUnmount(() => {
   position: relative;
   width: 100%;
   height: 100%;
+  background-color: var(--gravita-background, var(--color-blue, #001b41));
 }
 
 .loader-container {
@@ -733,8 +736,8 @@ onBeforeUnmount(() => {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: var(--color-blue, #0053a5);
-  z-index: 1;
+  background-color: inherit;
+  z-index: 3;
 }
 
 .loader-content {
@@ -742,6 +745,16 @@ onBeforeUnmount(() => {
   flex-direction: column;
   align-items: center;
   gap: 1.5rem;
+}
+
+.loader-fade-enter-active,
+.loader-fade-leave-active {
+  transition: opacity 240ms ease-in-out;
+}
+
+.loader-fade-enter-from,
+.loader-fade-leave-to {
+  opacity: 0;
 }
 
 .loader-logo {
@@ -770,6 +783,17 @@ onBeforeUnmount(() => {
   }
   100% {
     opacity: 0.3;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader-fade-enter-active,
+  .loader-fade-leave-active {
+    transition: none;
+  }
+
+  .loader-logo {
+    animation: none;
   }
 }
 

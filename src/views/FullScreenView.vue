@@ -1,10 +1,16 @@
 <template>
   <div class="fullscreen-container">
     <Gravita class="w-full h-full" v-bind="gravitaProps" />
-    <div v-if="showCustomize && station" class="customize-chip">
-      <a :href="customizeUrl">Personalizar esta pantalla</a>
-      <button type="button" aria-label="Cerrar opción de personalización" @click="showCustomize = false">×</button>
-    </div>
+    <Transition name="customize">
+      <div v-if="showCustomize && station" class="customize-chip">
+        <a :href="customizeUrl">Personalizar esta pantalla</a>
+        <button type="button" aria-label="Cerrar opción de personalización" @click="showCustomize = false">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-width="1.5" />
+          </svg>
+        </button>
+      </div>
+    </Transition>
   </div>
 </template>
 
@@ -68,7 +74,7 @@ const customizeUrl = computed(() => `/?${new URLSearchParams(window.location.sea
 
 // Parse URL parameters on mount
 onMounted(() => {
-  dismissTimer = window.setTimeout(() => { showCustomize.value = false }, 20_000)
+  dismissTimer = window.setTimeout(() => { showCustomize.value = false }, 8_000)
   // Use query parameters only
   const urlParams = new URLSearchParams(window.location.search)
   if (urlParams.toString()) {
@@ -120,6 +126,13 @@ const gravitaProps = computed(() => {
 .customize-chip button { display: grid; place-items: center; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 4px; background: transparent; color: #cbd5e1; font: 20px/1 system-ui, sans-serif; cursor: pointer; }
 .customize-chip button:hover, .customize-chip a:hover { background: #334155; color: #fff; }
 .customize-chip :is(a, button):focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
+
+.customize-leave-active { transition: transform 180ms ease-in, opacity 180ms ease-in; }
+.customize-leave-to { transform: translateY(24px); opacity: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .customize-leave-active { transition: none; }
+}
 
 /* Fallback for browsers that don't support dvh */
 @supports not (height: 100dvh) {

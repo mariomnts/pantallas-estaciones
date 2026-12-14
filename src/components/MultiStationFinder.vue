@@ -29,7 +29,7 @@
           placeholder="Buscar..."
           :class="[
             fullWidth ? 'w-full' : 'w-32',
-            'pl-9 pr-2 py-1 bg-slate-700 border border-slate-600 rounded text-sm text-white placeholder-slate-400 focus:ring-1 focus:ring-dark-green focus:border-dark-green',
+            'pl-9 pr-2 py-1 bg-slate-700 border border-slate-600 rounded text-sm text-white placeholder-slate-400 focus:border-dark-green',
           ]"
         />
         <div

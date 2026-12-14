@@ -34,6 +34,7 @@ export const Stations = [
   {
     name: 'Arahal',
     code: '01003',
+    coordinates: [37.268081, -5.548514],
     location: {
       town: 'Arahal',
       province: 'Sevilla',
@@ -52,6 +53,7 @@ export const Stations = [
   {
     name: 'Marchena',
     code: '01005',
+    coordinates: [37.334282, -5.425519],
     location: {
       town: 'Marchena',
       province: 'Sevilla',
@@ -70,6 +72,7 @@ export const Stations = [
   {
     name: 'Osuna',
     code: '01007',
+    coordinates: [37.233899, -5.115026],
     location: {
       town: 'Osuna',
       province: 'Sevilla',
@@ -88,6 +91,7 @@ export const Stations = [
   {
     name: 'Pedrera',
     code: '01009',
+    coordinates: [37.222396, -4.893519],
     location: {
       town: 'Pedrera',
       province: 'Sevilla',
@@ -97,6 +101,7 @@ export const Stations = [
   {
     name: 'Puente Genil - Herrera',
     code: '02002',
+    coordinates: [37.3579, -4.821638],
     location: {
       town: 'Puente Genil',
       province: 'Córdoba',
@@ -106,6 +111,7 @@ export const Stations = [
   {
     name: 'Antequera - Santa Ana',
     code: '02003',
+    coordinates: [37.069881, -4.719014],
     otherCodes: ['99130'],
     location: {
       town: 'Antequera',
@@ -116,6 +122,7 @@ export const Stations = [
   {
     name: 'Antequera Av',
     code: '02030',
+    coordinates: [37.0334437, -4.5612901],
     location: {
       town: 'Antequera',
       province: 'Málaga',
@@ -143,6 +150,7 @@ export const Stations = [
   {
     name: 'Mengíbar - Artichuela (APD - CGD)',
     code: '03001',
+    coordinates: [37.978219, -3.803308],
     location: {
       town: 'Mengíbar',
       province: 'Jaén',
@@ -170,6 +178,7 @@ export const Stations = [
   {
     name: 'Jaén',
     code: '03100',
+    coordinates: [37.779827, -3.790798],
     location: {
       town: 'Jaén',
       province: 'Jaén',
@@ -287,6 +296,7 @@ export const Stations = [
   {
     name: 'Cuenca Fernando Zóbel',
     code: '03208',
+    coordinates: [40.035192, -2.14441],
     location: {
       town: 'Cuenca',
       province: 'Cuenca',
@@ -296,6 +306,7 @@ export const Stations = [
   {
     name: 'Requena Utiel',
     code: '03213',
+    coordinates: [39.519834, -1.127601],
     location: {
       town: 'Requena',
       province: 'Valencia/València',
@@ -305,6 +316,7 @@ export const Stations = [
   {
     name: 'València Joaquín Sorolla',
     code: '03216',
+    coordinates: [39.459051, -0.382923],
     location: {
       town: 'Valencia',
       province: 'Valencia/València',
@@ -314,6 +326,7 @@ export const Stations = [
   {
     name: 'Villena Av',
     code: '03309',
+    coordinates: [38.585302, -0.873295],
     location: {
       town: 'Villena',
       province: 'Alicante/Alacant',
@@ -323,6 +336,7 @@ export const Stations = [
   {
     name: 'Elche Av/Elx Av',
     code: '03410',
+    coordinates: [38.24551, -0.76675],
     location: {
       town: 'Elche/Elx',
       province: 'Alicante/Alacant',
@@ -332,6 +346,7 @@ export const Stations = [
   {
     name: 'Callosa De Segura - Cox',
     code: '03412',
+    coordinates: [38.1227708, -0.8745727],
     location: {
       town: 'Callosa De Segura',
       province: 'Alicante/Alacant',
@@ -350,6 +365,7 @@ export const Stations = [
   {
     name: 'Guadalajara - Yebes',
     code: '04007',
+    coordinates: [40.587315, -3.124301],
     location: {
       town: 'Yebes',
       province: 'Guadalajara',
@@ -359,6 +375,7 @@ export const Stations = [
   {
     name: 'Camp Tarragona',
     code: '04104',
+    coordinates: [41.192066, 1.272666],
     location: {
       town: 'Tarragona',
       province: 'Tarragona',
@@ -368,6 +385,7 @@ export const Stations = [
   {
     name: 'Figueres Vilafant',
     code: '04307',
+    coordinates: [42.264771, 2.943547],
     location: {
       town: 'Vilafant',
       province: 'Girona',
@@ -377,6 +395,7 @@ export const Stations = [
   {
     name: 'Granada',
     code: '05000',
+    coordinates: [37.184038, -3.609154],
     location: {
       town: 'Granada',
       province: 'Granada',
@@ -476,6 +495,7 @@ export const Stations = [
   {
     name: 'Loja',
     code: '05012',
+    coordinates: [37.175372, -4.134841],
     location: {
       town: 'Loja',
       province: 'Granada',
@@ -521,6 +541,7 @@ export const Stations = [
   {
     name: 'Antequera - Ciudad',
     code: '05019',
+    coordinates: [37.02817, -4.56087],
     location: {
       town: 'Antequera',
       province: 'Málaga',
@@ -548,6 +569,7 @@ export const Stations = [
   {
     name: 'San Xoán',
     code: '05102',
+    coordinates: [43.4945654, -8.2142733],
     location: {
       town: 'Ferrol',
       province: 'A Coruña',
@@ -557,6 +579,7 @@ export const Stations = [
   {
     name: 'Santa Icía',
     code: '05103',
+    coordinates: [43.4997707, -8.1999226],
     location: {
       town: 'Narón',
       province: 'A Coruña',
@@ -566,6 +589,7 @@ export const Stations = [
   {
     name: 'Virxe Do Mar',
     code: '05104',
+    coordinates: [43.4965254, -8.2048752],
     location: {
       town: 'Narón',
       province: 'A Coruña',
@@ -575,6 +599,7 @@ export const Stations = [
   {
     name: 'Piñeiros',
     code: '05105',
+    coordinates: [43.509483, -8.1839923],
     location: {
       town: 'Narón',
       province: 'A Coruña',
@@ -584,6 +609,7 @@ export const Stations = [
   {
     name: 'O Ponto',
     code: '05106',
+    coordinates: [43.5147757, -8.1777808],
     location: {
       town: 'Narón',
       province: 'A Coruña',
@@ -593,6 +619,7 @@ export const Stations = [
   {
     name: 'Xuvia',
     code: '05107',
+    coordinates: [43.5171911, -8.161282],
     location: {
       town: 'Narón',
       province: 'A Coruña',
@@ -602,6 +629,7 @@ export const Stations = [
   {
     name: 'O Alto Do Castiñeiro',
     code: '05108',
+    coordinates: [43.5031794, -8.1955484],
     location: {
       town: 'Narón',
       province: 'A Coruña',
@@ -611,6 +639,7 @@ export const Stations = [
   {
     name: 'Ferrerías',
     code: '05109',
+    coordinates: [43.5280178, -8.1504359],
     location: {
       town: 'Narón',
       province: 'A Coruña',
@@ -629,6 +658,7 @@ export const Stations = [
   {
     name: 'Sedes',
     code: '05111',
+    coordinates: [43.5426113, -8.1401903],
     location: {
       town: 'Narón',
       province: 'A Coruña',
@@ -638,6 +668,7 @@ export const Stations = [
   {
     name: 'Pedroso De Narón',
     code: '05113',
+    coordinates: [43.5367071, -8.1091931],
     location: {
       town: 'Narón',
       province: 'A Coruña',
@@ -647,6 +678,7 @@ export const Stations = [
   {
     name: 'San Sadurniño',
     code: '05115',
+    coordinates: [43.5460838, -8.0781099],
     location: {
       town: 'San Sadurniño',
       province: 'A Coruña',
@@ -656,6 +688,7 @@ export const Stations = [
   {
     name: 'Lamas',
     code: '05117',
+    coordinates: [43.5473064, -8.0490166],
     location: {
       town: 'San Sadurniño',
       province: 'A Coruña',
@@ -665,6 +698,7 @@ export const Stations = [
   {
     name: 'Apalla',
     code: '05119',
+    coordinates: [43.550457, -8.0186188],
     location: {
       town: 'San Sadurniño',
       province: 'A Coruña',
@@ -674,6 +708,7 @@ export const Stations = [
   {
     name: 'Moeche',
     code: '05121',
+    coordinates: [43.562132, -8.0027572],
     location: {
       town: 'Moeche',
       province: 'A Coruña',
@@ -683,6 +718,7 @@ export const Stations = [
   {
     name: 'Labacengos',
     code: '05123',
+    coordinates: [43.5652707, -7.9801882],
     location: {
       town: 'Moeche',
       province: 'A Coruña',
@@ -692,6 +728,7 @@ export const Stations = [
   {
     name: 'Entrambarrías',
     code: '05125',
+    coordinates: [43.5770633, -7.9542644],
     location: {
       town: 'Moeche',
       province: 'A Coruña',
@@ -701,6 +738,7 @@ export const Stations = [
   {
     name: 'Cerdido',
     code: '05127',
+    coordinates: [43.5873426, -7.9343099],
     location: {
       town: 'Cerdido',
       province: 'A Coruña',
@@ -710,6 +748,7 @@ export const Stations = [
   {
     name: 'A Cuqueira',
     code: '05129',
+    coordinates: [43.6078292, -7.9219389],
     location: {
       town: 'Cerdido',
       province: 'A Coruña',
@@ -719,6 +758,7 @@ export const Stations = [
   {
     name: 'Santa Maria De Mera',
     code: '05131',
+    coordinates: [43.6409288, -7.9161904],
     location: {
       town: 'Ortigueira',
       province: 'A Coruña',
@@ -728,6 +768,7 @@ export const Stations = [
   {
     name: 'Pontemera',
     code: '05133',
+    coordinates: [43.666038, -7.9026205],
     location: {
       town: 'Ortigueira',
       province: 'A Coruña',
@@ -737,6 +778,7 @@ export const Stations = [
   {
     name: 'San Clodio',
     code: '05135',
+    coordinates: [43.6609443, -7.873478],
     location: {
       town: 'Ribas De Sil',
       province: 'A Coruña',
@@ -746,6 +788,7 @@ export const Stations = [
   {
     name: 'Serna',
     code: '05137',
+    coordinates: [43.668793, -7.8545534],
     location: {
       town: 'Ortigueira',
       province: 'A Coruña',
@@ -755,6 +798,7 @@ export const Stations = [
   {
     name: 'Ortigueira',
     code: '05139',
+    coordinates: [43.6862217, -7.8495738],
     location: {
       town: 'Ortigueira',
       province: 'A Coruña',
@@ -764,6 +808,7 @@ export const Stations = [
   {
     name: 'Espasante',
     code: '05141',
+    coordinates: [43.70888, -7.804897],
     location: {
       town: 'Ortigueira',
       province: 'A Coruña',
@@ -773,6 +818,7 @@ export const Stations = [
   {
     name: 'Loiba',
     code: '05143',
+    coordinates: [43.730393, -7.750044],
     location: {
       town: 'Ortigueira',
       province: 'A Coruña',
@@ -782,6 +828,7 @@ export const Stations = [
   {
     name: 'O Barqueiro',
     code: '05145',
+    coordinates: [43.735649, -7.70288],
     location: {
       town: 'Mañón',
       province: 'A Coruña',
@@ -791,6 +838,7 @@ export const Stations = [
   {
     name: 'O Vicedo',
     code: '05147',
+    coordinates: [43.731026, -7.673215],
     location: {
       town: 'Vicedo (O)',
       province: 'Lugo',
@@ -800,6 +848,7 @@ export const Stations = [
   {
     name: 'Mosende',
     code: '05149',
+    coordinates: [43.706194, -7.635477],
     location: {
       town: 'Vicedo (O)',
       province: 'Lugo',
@@ -809,6 +858,7 @@ export const Stations = [
   {
     name: 'Folgueiro',
     code: '05151',
+    coordinates: [43.692766, -7.635048],
     location: {
       town: 'Vicedo (O)',
       province: 'Lugo',
@@ -818,6 +868,7 @@ export const Stations = [
   {
     name: 'Feve - Covas De Viveiro',
     code: '05153',
+    coordinates: [43.670275, -7.614613],
     location: {
       town: 'Viveiro',
       province: 'Lugo',
@@ -827,6 +878,7 @@ export const Stations = [
   {
     name: 'Viveiro',
     code: '05155',
+    coordinates: [43.6569, -7.60033],
     location: {
       town: 'Viveiro',
       province: 'Lugo',
@@ -836,6 +888,7 @@ export const Stations = [
   {
     name: 'Viveiro Apdro.',
     code: '05156',
+    coordinates: [43.661435, -7.594532],
     location: {
       town: 'Viveiro',
       province: 'Lugo',
@@ -845,6 +898,7 @@ export const Stations = [
   {
     name: 'Xuances',
     code: '05157',
+    coordinates: [43.687991, -7.553904],
     location: {
       town: 'Xove',
       province: 'Lugo',
@@ -854,6 +908,7 @@ export const Stations = [
   {
     name: 'Xove Pobo',
     code: '05159',
+    coordinates: [43.683567, -7.510921],
     location: {
       town: 'Xove',
       province: 'Lugo',
@@ -863,6 +918,7 @@ export const Stations = [
   {
     name: 'Xove',
     code: '05161',
+    coordinates: [43.681138, -7.495251],
     location: {
       town: 'Xove',
       province: 'Lugo',
@@ -872,6 +928,7 @@ export const Stations = [
   {
     name: 'Lago',
     code: '05163',
+    coordinates: [43.687108, -7.481942],
     location: {
       town: 'Xove',
       province: 'Lugo',
@@ -881,6 +938,7 @@ export const Stations = [
   {
     name: 'Bidueiros',
     code: '05165',
+    coordinates: [43.696712, -7.468843],
     location: {
       town: 'Cervo',
       province: 'Lugo',
@@ -890,6 +948,7 @@ export const Stations = [
   {
     name: 'San Cibrao',
     code: '05167',
+    coordinates: [43.692319, -7.44177],
     location: {
       town: 'Cervo',
       province: 'Lugo',
@@ -899,6 +958,7 @@ export const Stations = [
   {
     name: 'Madeiro',
     code: '05169',
+    coordinates: [43.686219, -7.412863],
     location: {
       town: 'Cervo',
       province: 'Lugo',
@@ -908,6 +968,7 @@ export const Stations = [
   {
     name: 'Burela',
     code: '05171',
+    coordinates: [43.660607, -7.361183],
     location: {
       town: 'Burela',
       province: 'Lugo',
@@ -917,6 +978,7 @@ export const Stations = [
   {
     name: 'Cangas De Foz',
     code: '05173',
+    coordinates: [43.626106, -7.333309],
     location: {
       town: 'Foz',
       province: 'Lugo',
@@ -926,6 +988,7 @@ export const Stations = [
   {
     name: 'Nois',
     code: '05175',
+    coordinates: [43.610309, -7.312222],
     location: {
       town: 'Foz',
       province: 'Lugo',
@@ -935,6 +998,7 @@ export const Stations = [
   {
     name: 'Fazouro',
     code: '05177',
+    coordinates: [43.600457, -7.299843],
     location: {
       town: 'Foz',
       province: 'Lugo',
@@ -944,6 +1008,7 @@ export const Stations = [
   {
     name: 'Marzán',
     code: '05179',
+    coordinates: [43.57475, -7.26936],
     location: {
       town: 'Foz',
       province: 'Lugo',
@@ -953,6 +1018,7 @@ export const Stations = [
   {
     name: 'Foz',
     code: '05181',
+    coordinates: [43.560886, -7.272235],
     location: {
       town: 'Foz',
       province: 'Lugo',
@@ -962,6 +1028,7 @@ export const Stations = [
   {
     name: 'Barreiros',
     code: '05183',
+    coordinates: [43.547366, -7.225287],
     location: {
       town: 'Barreiros',
       province: 'Lugo',
@@ -971,6 +1038,7 @@ export const Stations = [
   {
     name: 'Reinante',
     code: '05185',
+    coordinates: [43.54987, -7.174315],
     location: {
       town: 'Barreiros',
       province: 'Lugo',
@@ -980,6 +1048,7 @@ export const Stations = [
   {
     name: 'Esteiro',
     code: '05187',
+    coordinates: [43.551697, -7.146099],
     location: {
       town: 'Ribadeo',
       province: 'Lugo',
@@ -989,6 +1058,7 @@ export const Stations = [
   {
     name: 'Os Castros',
     code: '05189',
+    coordinates: [43.55157, -7.130895],
     location: {
       town: 'Ribadeo',
       province: 'Lugo',
@@ -998,6 +1068,7 @@ export const Stations = [
   {
     name: 'Rinlo',
     code: '05191',
+    coordinates: [43.549761, -7.108645],
     location: {
       town: 'Ribadeo',
       province: 'Lugo',
@@ -1007,6 +1078,7 @@ export const Stations = [
   {
     name: 'Ribadeo',
     code: '05193',
+    coordinates: [43.53607, -7.055572],
     location: {
       town: 'Ribadeo',
       province: 'Lugo',
@@ -1025,6 +1097,7 @@ export const Stations = [
   {
     name: 'A Veiga/Vegadeo',
     code: '05197',
+    coordinates: [43.479667, -7.057327],
     location: {
       town: 'Vegadeo',
       province: 'Asturias',
@@ -1034,6 +1107,7 @@ export const Stations = [
   {
     name: 'Vilavedeye',
     code: '05199',
+    coordinates: [43.490502, -7.038353],
     location: {
       town: 'Castropol',
       province: 'Asturias',
@@ -1277,6 +1351,7 @@ export const Stations = [
   {
     name: 'Santianes',
     code: '05239',
+    coordinates: [43.503799, -6.0918391],
     location: {
       town: 'Pravia',
       province: 'Asturias',
@@ -1286,6 +1361,7 @@ export const Stations = [
   {
     name: 'Los Cabos',
     code: '05241',
+    coordinates: [43.5124147, -6.0974746],
     location: {
       town: 'Pravia',
       province: 'Asturias',
@@ -1295,6 +1371,7 @@ export const Stations = [
   {
     name: 'Muros De Nalón',
     code: '05243',
+    coordinates: [43.5429728, -6.1110718],
     location: {
       town: 'Muros De Nalón',
       province: 'Asturias',
@@ -1304,6 +1381,7 @@ export const Stations = [
   {
     name: 'El Pito - Piñera',
     code: '05244',
+    coordinates: [43.5469091, -6.1433417],
     location: {
       town: 'Cudillero',
       province: 'Asturias',
@@ -1313,6 +1391,7 @@ export const Stations = [
   {
     name: 'Cudillero',
     code: '05245',
+    coordinates: [43.5509259, -6.1519305],
     location: {
       town: 'Cudillero',
       province: 'Asturias',
@@ -1322,6 +1401,7 @@ export const Stations = [
   {
     name: 'Villademar',
     code: '05247',
+    coordinates: [43.557065, -6.155477],
     location: {
       town: 'Cudillero',
       province: 'Asturias',
@@ -1331,6 +1411,7 @@ export const Stations = [
   {
     name: 'La Magdalena',
     code: '05249',
+    coordinates: [43.559309, -6.184922],
     location: {
       town: 'Cudillero',
       province: 'Asturias',
@@ -1340,6 +1421,7 @@ export const Stations = [
   {
     name: 'San Martín De Luiña',
     code: '05251',
+    coordinates: [43.544753, -6.228702],
     location: {
       town: 'Cudillero',
       province: 'Asturias',
@@ -1349,6 +1431,7 @@ export const Stations = [
   {
     name: 'San Cosme',
     code: '05253',
+    coordinates: [43.544069, -6.248091],
     location: {
       town: 'Cudillero',
       province: 'Asturias',
@@ -1358,6 +1441,7 @@ export const Stations = [
   {
     name: 'Soto De Luiña',
     code: '05255',
+    coordinates: [43.559635, -6.234369],
     location: {
       town: 'Cudillero',
       province: 'Asturias',
@@ -1367,6 +1451,7 @@ export const Stations = [
   {
     name: 'Valdredo',
     code: '05257',
+    coordinates: [43.56638, -6.263234],
     location: {
       town: 'Cudillero',
       province: 'Asturias',
@@ -1376,6 +1461,7 @@ export const Stations = [
   {
     name: 'Novellana',
     code: '05259',
+    coordinates: [43.557795, -6.289593],
     location: {
       town: 'Cudillero',
       province: 'Asturias',
@@ -1385,6 +1471,7 @@ export const Stations = [
   {
     name: 'Santa Marina',
     code: '05261',
+    coordinates: [43.552674, -6.305181],
     location: {
       town: 'Cudillero',
       province: 'Asturias',
@@ -1394,6 +1481,7 @@ export const Stations = [
   {
     name: 'Ballota',
     code: '05263',
+    coordinates: [43.550716, -6.322812],
     location: {
       town: 'Cudillero',
       province: 'Asturias',
@@ -1403,6 +1491,7 @@ export const Stations = [
   {
     name: 'Tablizu',
     code: '05265',
+    coordinates: [43.547253, -6.351225],
     location: {
       town: 'Valdés',
       province: 'Asturias',
@@ -1412,6 +1501,7 @@ export const Stations = [
   {
     name: 'Cadavéu',
     code: '05267',
+    coordinates: [43.542952, -6.391612],
     location: {
       town: 'Valdés',
       province: 'Asturias',
@@ -1421,6 +1511,7 @@ export const Stations = [
   {
     name: 'San Cristuébanu',
     code: '05269',
+    coordinates: [43.547225, -6.415264],
     location: {
       town: 'Valdés',
       province: 'Asturias',
@@ -1430,6 +1521,7 @@ export const Stations = [
   {
     name: 'Caneiru',
     code: '05271',
+    coordinates: [43.541913, -6.445878],
     location: {
       town: 'Valdés',
       province: 'Asturias',
@@ -1439,6 +1531,7 @@ export const Stations = [
   {
     name: 'Barcia',
     code: '05273',
+    coordinates: [43.546813, -6.50828],
     location: {
       town: 'Valdés',
       province: 'Asturias',
@@ -1448,6 +1541,7 @@ export const Stations = [
   {
     name: 'Luarca/L.Luarca',
     code: '05275',
+    coordinates: [43.537949, -6.536617],
     location: {
       town: 'Valdés',
       province: 'Asturias',
@@ -1457,6 +1551,7 @@ export const Stations = [
   {
     name: 'Outur',
     code: '05277',
+    coordinates: [43.540541, -6.593562],
     location: {
       town: 'Valdés',
       province: 'Asturias',
@@ -1466,6 +1561,7 @@ export const Stations = [
   {
     name: 'Villapedre',
     code: '05279',
+    coordinates: [43.546723, -6.64587],
     location: {
       town: 'Navia',
       province: 'Asturias',
@@ -1475,6 +1571,7 @@ export const Stations = [
   {
     name: 'Piñera - Villaoril',
     code: '05281',
+    coordinates: [43.535685, -6.685414],
     location: {
       town: 'Navia',
       province: 'Asturias',
@@ -1484,6 +1581,7 @@ export const Stations = [
   {
     name: 'Navia',
     code: '05283',
+    coordinates: [43.536802, -6.719425],
     location: {
       town: 'Navia',
       province: 'Asturias',
@@ -1493,6 +1591,7 @@ export const Stations = [
   {
     name: 'Medal',
     code: '05285',
+    coordinates: [43.545692, -6.752994],
     location: {
       town: 'Coaña',
       province: 'Asturias',
@@ -1502,6 +1601,7 @@ export const Stations = [
   {
     name: 'Lloza',
     code: '05287',
+    coordinates: [43.551254, -6.771675],
     location: {
       town: 'Coaña',
       province: 'Asturias',
@@ -1511,6 +1611,7 @@ export const Stations = [
   {
     name: 'Cartavio',
     code: '05289',
+    coordinates: [43.550714, -6.789622],
     location: {
       town: 'Coaña',
       province: 'Asturias',
@@ -1520,6 +1621,7 @@ export const Stations = [
   {
     name: 'A Caridá',
     code: '05291',
+    coordinates: [43.547074, -6.827541],
     location: {
       town: 'Franco (EL)',
       province: 'Asturias',
@@ -1529,6 +1631,7 @@ export const Stations = [
   {
     name: 'Tapia',
     code: '05293',
+    coordinates: [43.535026, -6.909329],
     location: {
       town: 'Tapia De Casariego',
       province: 'Asturias',
@@ -1538,6 +1641,7 @@ export const Stations = [
   {
     name: 'Tol',
     code: '05295',
+    coordinates: [43.527204, -6.952128],
     location: {
       town: 'Castropol',
       province: 'Asturias',
@@ -1547,6 +1651,7 @@ export const Stations = [
   {
     name: 'Les Campes',
     code: '05297',
+    coordinates: [43.5202979, -6.9771022],
     location: {
       town: 'Castropol',
       province: 'Asturias',
@@ -1556,6 +1661,7 @@ export const Stations = [
   {
     name: 'Castropol',
     code: '05299',
+    coordinates: [43.5095861, -7.0147697],
     location: {
       town: 'Castropol',
       province: 'Asturias',
@@ -1565,6 +1671,7 @@ export const Stations = [
   {
     name: 'El Vallobín',
     code: '05300',
+    coordinates: [43.3652306, -5.8647984],
     location: {
       town: 'Oviedo',
       province: 'Asturias',
@@ -1574,6 +1681,7 @@ export const Stations = [
   {
     name: "L'Argañosa - Llapiés",
     code: '05301',
+    coordinates: [43.3658311, -5.870018],
     location: {
       town: 'Oviedo',
       province: 'Asturias',
@@ -1583,6 +1691,7 @@ export const Stations = [
   {
     name: 'As Campas',
     code: '05302',
+    coordinates: [43.3638889, -5.8833728],
     location: {
       town: 'Oviedo',
       province: 'Asturias',
@@ -1592,6 +1701,7 @@ export const Stations = [
   {
     name: 'Les Maces',
     code: '05303',
+    coordinates: [43.3587192, -5.8975568],
     location: {
       town: 'Oviedo',
       province: 'Asturias',
@@ -1601,6 +1711,7 @@ export const Stations = [
   {
     name: 'San Claudio/San Cloyo',
     code: '05304',
+    coordinates: [43.3553535, -5.9178091],
     location: {
       town: 'Oviedo',
       province: 'Asturias',
@@ -1619,6 +1730,7 @@ export const Stations = [
   {
     name: 'San Pedru Nora',
     code: '05306',
+    coordinates: [43.3687481, -5.9585951],
     location: {
       town: 'Oviedo',
       province: 'Asturias',
@@ -1628,6 +1740,7 @@ export const Stations = [
   {
     name: 'Sotu - Udrión',
     code: '05308',
+    coordinates: [43.3564364, -5.9650157],
     location: {
       town: 'Oviedo',
       province: 'Asturias',
@@ -1656,6 +1769,7 @@ export const Stations = [
   {
     name: 'Santa María Grau',
     code: '05313',
+    coordinates: [43.3842274, -5.9827075],
     location: {
       town: 'Grado',
       province: 'Asturias',
@@ -1665,6 +1779,7 @@ export const Stations = [
   {
     name: "Veiga D'Anzu",
     code: '05315',
+    coordinates: [43.38933, -6.0056834],
     location: {
       town: 'Grado',
       province: 'Asturias',
@@ -1674,6 +1789,7 @@ export const Stations = [
   {
     name: 'Peñaflor',
     code: '05316',
+    coordinates: [43.4029267, -6.0453921],
     location: {
       town: 'Grado',
       province: 'Asturias',
@@ -1683,6 +1799,7 @@ export const Stations = [
   {
     name: 'Grau/Grado',
     code: '05317',
+    coordinates: [43.3945424, -6.0637254],
     location: {
       town: 'Grado',
       province: 'Asturias',
@@ -1692,6 +1809,7 @@ export const Stations = [
   {
     name: 'Sandiche',
     code: '05319',
+    coordinates: [43.4256226, -6.0599341],
     location: {
       town: 'Candamo',
       province: 'Asturias',
@@ -1701,6 +1819,7 @@ export const Stations = [
   {
     name: 'Aces',
     code: '05320',
+    coordinates: [43.4399142, -6.0657983],
     location: {
       town: 'Candamo',
       province: 'Asturias',
@@ -1710,6 +1829,7 @@ export const Stations = [
   {
     name: 'San Román',
     code: '05321',
+    coordinates: [43.4488839, -6.0771641],
     location: {
       town: 'Candamo',
       province: 'Asturias',
@@ -1719,6 +1839,7 @@ export const Stations = [
   {
     name: 'Beifar',
     code: '05323',
+    coordinates: [43.4701379, -6.0988707],
     location: {
       town: 'Pravia',
       province: 'Asturias',
@@ -1728,6 +1849,7 @@ export const Stations = [
   {
     name: 'Pravia',
     code: '05325',
+    coordinates: [43.4908983, -6.1105373],
     location: {
       town: 'Pravia',
       province: 'Asturias',
@@ -2153,6 +2275,7 @@ export const Stations = [
   {
     name: 'Bilbao La Concordia',
     code: '05451',
+    coordinates: [43.2601901, -2.9263839],
     location: {
       town: 'Bilbao',
       province: 'Bizkaia',
@@ -2162,6 +2285,7 @@ export const Stations = [
   {
     name: 'Basurto Hospital',
     code: '05455',
+    coordinates: [43.2597699, -2.9538267],
     location: {
       town: 'Bilbao',
       province: 'Bizkaia',
@@ -2171,6 +2295,7 @@ export const Stations = [
   {
     name: 'Feve - Zorroza Zorrozgoiti',
     code: '05457',
+    coordinates: [43.2740398, -2.9740116],
     location: {
       town: 'Bilbao',
       province: 'Bizkaia',
@@ -2180,6 +2305,7 @@ export const Stations = [
   {
     name: 'Santa Agueda',
     code: '05459',
+    coordinates: [43.261857, -2.9730218],
     location: {
       town: 'Bilbao',
       province: 'Bizkaia',
@@ -2189,6 +2315,7 @@ export const Stations = [
   {
     name: 'Kastrexana',
     code: '05460',
+    coordinates: [43.2554758, -2.9721445],
     location: {
       town: 'Bilbao',
       province: 'Bizkaia',
@@ -2198,6 +2325,7 @@ export const Stations = [
   {
     name: 'Irauregui',
     code: '05461',
+    coordinates: [43.248418, -2.9900734],
     location: {
       town: 'Alonsotegi',
       province: 'Bizkaia',
@@ -2207,6 +2335,7 @@ export const Stations = [
   {
     name: 'Zaramillo',
     code: '05463',
+    coordinates: [43.2332894, -3.015904],
     location: {
       town: 'Güeñes',
       province: 'Bizkaia',
@@ -2216,6 +2345,7 @@ export const Stations = [
   {
     name: 'La Quadra',
     code: '05465',
+    coordinates: [43.222723, -3.0249848],
     location: {
       town: 'Güeñes',
       province: 'Bizkaia',
@@ -2225,6 +2355,7 @@ export const Stations = [
   {
     name: 'Sodupe',
     code: '05467',
+    coordinates: [43.2020301, -3.050517],
     location: {
       town: 'Güeñes',
       province: 'Bizkaia',
@@ -2234,6 +2365,7 @@ export const Stations = [
   {
     name: 'Artxube',
     code: '05469',
+    coordinates: [43.200993, -3.0715031],
     location: {
       town: 'Güeñes',
       province: 'Bizkaia',
@@ -2243,6 +2375,7 @@ export const Stations = [
   {
     name: 'Lambarri',
     code: '05470',
+    coordinates: [43.2060733, -3.0825107],
     location: {
       town: 'Güeñes',
       province: 'Bizkaia',
@@ -2252,6 +2385,7 @@ export const Stations = [
   {
     name: 'Güeñes',
     code: '05471',
+    coordinates: [43.2090276, -3.0952113],
     location: {
       town: 'Güeñes',
       province: 'Bizkaia',
@@ -2261,6 +2395,7 @@ export const Stations = [
   {
     name: 'Aranguren',
     code: '05473',
+    coordinates: [43.2104561, -3.108399],
     location: {
       town: 'Zalla',
       province: 'Bizkaia',
@@ -2270,6 +2405,7 @@ export const Stations = [
   {
     name: 'Aranguren/Apdro.',
     code: '05474',
+    coordinates: [43.2103517, -3.1140505],
     location: {
       town: 'Zalla',
       province: 'Bizkaia',
@@ -2279,6 +2415,7 @@ export const Stations = [
   {
     name: 'Zalla',
     code: '05475',
+    coordinates: [43.2129096, -3.1333368],
     location: {
       town: 'Zalla',
       province: 'Bizkaia',
@@ -2288,6 +2425,7 @@ export const Stations = [
   {
     name: 'Colegio',
     code: '05477',
+    coordinates: [43.2112674, -3.1381409],
     location: {
       town: 'Zalla',
       province: 'Bizkaia',
@@ -2297,6 +2435,7 @@ export const Stations = [
   {
     name: 'Ibarra',
     code: '05479',
+    coordinates: [43.203959, -3.1448388],
     location: {
       town: 'Zalla',
       province: 'Bizkaia',
@@ -2315,6 +2454,7 @@ export const Stations = [
   {
     name: 'La Herrera',
     code: '05481',
+    coordinates: [43.2034521, -3.1705687],
     location: {
       town: 'Zalla',
       province: 'Bizkaia',
@@ -2324,6 +2464,7 @@ export const Stations = [
   {
     name: 'Balmaseda',
     code: '05483',
+    coordinates: [43.1963551, -3.1899562],
     location: {
       town: 'Balmaseda',
       province: 'Bizkaia',
@@ -2333,6 +2474,7 @@ export const Stations = [
   {
     name: 'Mimetiz',
     code: '05484',
+    coordinates: [43.2158138, -3.1312555],
     location: {
       town: 'Zalla',
       province: 'Bizkaia',
@@ -2351,6 +2493,7 @@ export const Stations = [
   {
     name: 'Traslaviña',
     code: '05487',
+    coordinates: [43.23329, -3.198304],
     location: {
       town: 'Artzentales',
       province: 'Bizkaia',
@@ -2360,6 +2503,7 @@ export const Stations = [
   {
     name: 'Arzentales',
     code: '05489',
+    coordinates: [43.2355083, -3.2133583],
     location: {
       town: 'Erriberagoitia/Ribera Alta',
       province: 'Bizkaia',
@@ -2369,6 +2513,7 @@ export const Stations = [
   {
     name: 'Villaverde De Trucios',
     code: '05493',
+    coordinates: [43.24128, -3.25054],
     location: {
       town: 'Trucios-Turtzioz',
       province: 'Bizkaia',
@@ -2378,6 +2523,7 @@ export const Stations = [
   {
     name: 'Karranza',
     code: '05497',
+    coordinates: [43.238854, -3.357827],
     location: {
       town: 'Karrantza Harana/Valle De Carranza',
       province: 'Bizkaia',
@@ -2405,6 +2551,7 @@ export const Stations = [
   {
     name: 'Parque Principado',
     code: '05504',
+    coordinates: [43.3865865, -5.8087971],
     location: {
       town: 'Oviedo',
       province: 'Asturias',
@@ -2414,6 +2561,7 @@ export const Stations = [
   {
     name: 'Colloto/Cualloto',
     code: '05505',
+    coordinates: [43.3795086, -5.792366],
     location: {
       town: 'Siero',
       province: 'Asturias',
@@ -2423,6 +2571,7 @@ export const Stations = [
   {
     name: 'Meres',
     code: '05507',
+    coordinates: [43.3809885, -5.7487209],
     location: {
       town: 'Siero',
       province: 'Asturias',
@@ -2432,6 +2581,7 @@ export const Stations = [
   {
     name: 'Fonciello',
     code: '05508',
+    coordinates: [43.3817779, -5.7297194],
     location: {
       town: 'Siero',
       province: 'Asturias',
@@ -2441,6 +2591,7 @@ export const Stations = [
   {
     name: 'El Berrón',
     code: '05509',
+    coordinates: [43.3827383, -5.7026774],
     location: {
       town: 'Siero',
       province: 'Asturias',
@@ -2450,6 +2601,7 @@ export const Stations = [
   {
     name: 'La Carrera',
     code: '05511',
+    coordinates: [43.3869214, -5.6753462],
     location: {
       town: 'Siero',
       province: 'Asturias',
@@ -2459,6 +2611,7 @@ export const Stations = [
   {
     name: 'La Pola Siero',
     code: '05513',
+    coordinates: [43.3881527, -5.6647718],
     location: {
       town: 'Siero',
       province: 'Asturias',
@@ -2468,6 +2621,7 @@ export const Stations = [
   {
     name: 'Los Corros',
     code: '05515',
+    coordinates: [43.3768432, -5.6013769],
     location: {
       town: 'Siero',
       province: 'Asturias',
@@ -2477,6 +2631,7 @@ export const Stations = [
   {
     name: 'Lieres',
     code: '05517',
+    coordinates: [43.380583, -5.5826229],
     location: {
       town: 'Siero',
       province: 'Asturias',
@@ -2495,6 +2650,7 @@ export const Stations = [
   {
     name: 'El Remediu',
     code: '05521',
+    coordinates: [43.3750793, -5.5462394],
     location: {
       town: 'Nava',
       province: 'Asturias',
@@ -2504,6 +2660,7 @@ export const Stations = [
   {
     name: 'Llames',
     code: '05522',
+    coordinates: [43.3687796, -5.5252404],
     location: {
       town: 'Nava',
       province: 'Asturias',
@@ -2513,6 +2670,7 @@ export const Stations = [
   {
     name: 'Nava',
     code: '05523',
+    coordinates: [43.3611878, -5.5090986],
     location: {
       town: 'Nava',
       province: 'Asturias',
@@ -2522,6 +2680,7 @@ export const Stations = [
   {
     name: 'Fuentesanta/Huentesanta',
     code: '05525',
+    coordinates: [43.3555699, -5.478379],
     location: {
       town: 'Nava',
       province: 'Asturias',
@@ -2531,6 +2690,7 @@ export const Stations = [
   {
     name: 'Ceceda/Cecea',
     code: '05527',
+    coordinates: [43.3562226, -5.4511094],
     location: {
       town: 'Nava',
       province: 'Asturias',
@@ -2540,6 +2700,7 @@ export const Stations = [
   {
     name: 'Carancos',
     code: '05529',
+    coordinates: [43.3555692, -5.4344422],
     location: {
       town: 'Nava',
       province: 'Asturias',
@@ -2549,6 +2710,7 @@ export const Stations = [
   {
     name: 'Pintueles',
     code: '05531',
+    coordinates: [43.3599234, -5.3841316],
     location: {
       town: 'Piloña',
       province: 'Asturias',
@@ -2558,6 +2720,7 @@ export const Stations = [
   {
     name: "L'Infiestu",
     code: '05533',
+    coordinates: [43.3517868, -5.3692019],
     location: {
       town: 'Piloña',
       province: 'Asturias',
@@ -2567,6 +2730,7 @@ export const Stations = [
   {
     name: "L'Infiestu Apd",
     code: '05534',
+    coordinates: [43.3440407, -5.3606414],
     location: {
       town: 'Piloña',
       province: 'Asturias',
@@ -2576,6 +2740,7 @@ export const Stations = [
   {
     name: 'Villamayor',
     code: '05535',
+    coordinates: [43.3631, -5.30285],
     location: {
       town: 'Piloña',
       province: 'Asturias',
@@ -2585,6 +2750,7 @@ export const Stations = [
   {
     name: 'Sebares',
     code: '05537',
+    coordinates: [43.36236, -5.2574],
     location: {
       town: 'Piloña',
       province: 'Asturias',
@@ -2594,6 +2760,7 @@ export const Stations = [
   {
     name: 'Sotu',
     code: '05539',
+    coordinates: [43.3583, -5.22689],
     location: {
       town: 'Parres',
       province: 'Asturias',
@@ -2603,6 +2770,7 @@ export const Stations = [
   {
     name: 'Ozanes',
     code: '05541',
+    coordinates: [43.368395, -5.185191],
     location: {
       town: 'Parres',
       province: 'Asturias',
@@ -2612,6 +2780,7 @@ export const Stations = [
   {
     name: 'Policlínicu',
     code: '05542',
+    coordinates: [43.378622, -5.18603],
     location: {
       town: 'Parres',
       province: 'Asturias',
@@ -2621,6 +2790,7 @@ export const Stations = [
   {
     name: 'Arriondas/Les Arriondes',
     code: '05543',
+    coordinates: [43.387513, -5.188258],
     location: {
       town: 'Parres',
       province: 'Asturias',
@@ -2630,6 +2800,7 @@ export const Stations = [
   {
     name: 'H.Uentes',
     code: '05545',
+    coordinates: [43.401443, -5.143117],
     location: {
       town: 'Parres',
       province: 'Asturias',
@@ -2639,6 +2810,7 @@ export const Stations = [
   {
     name: 'Torañu',
     code: '05547',
+    coordinates: [43.412281, -5.118013],
     location: {
       town: 'Parres',
       province: 'Asturias',
@@ -2648,6 +2820,7 @@ export const Stations = [
   {
     name: 'Cueves',
     code: '05549',
+    coordinates: [43.431144, -5.073302],
     location: {
       town: 'Ribadesella',
       province: 'Asturias',
@@ -2657,6 +2830,7 @@ export const Stations = [
   {
     name: 'Lloviu',
     code: '05551',
+    coordinates: [43.440563, -5.055592],
     location: {
       town: 'Ribadesella',
       province: 'Asturias',
@@ -2675,6 +2849,7 @@ export const Stations = [
   {
     name: 'Ribadesella/Ribeseya',
     code: '05553',
+    coordinates: [43.45945, -5.0545],
     location: {
       town: 'Ribadesella',
       province: 'Asturias',
@@ -2684,6 +2859,7 @@ export const Stations = [
   {
     name: 'Camangu',
     code: '05555',
+    coordinates: [43.44821, -5.01882],
     location: {
       town: 'Ribadesella',
       province: 'Asturias',
@@ -2693,6 +2869,7 @@ export const Stations = [
   {
     name: 'Belmonte',
     code: '05557',
+    coordinates: [43.4398, -4.98228],
     location: {
       town: 'Llanes',
       province: 'Asturias',
@@ -2702,6 +2879,7 @@ export const Stations = [
   {
     name: 'Nueva',
     code: '05559',
+    coordinates: [43.440585, -4.935531],
     location: {
       town: 'Llanes',
       province: 'Asturias',
@@ -2711,6 +2889,7 @@ export const Stations = [
   {
     name: 'Villahormes',
     code: '05561',
+    coordinates: [43.4420099, -4.90383],
     location: {
       town: 'Llanes',
       province: 'Asturias',
@@ -2720,6 +2899,7 @@ export const Stations = [
   {
     name: 'Posada',
     code: '05563',
+    coordinates: [43.42483, -4.865],
     location: {
       town: 'Llanes',
       province: 'Asturias',
@@ -2729,6 +2909,7 @@ export const Stations = [
   {
     name: 'Valmori',
     code: '05565',
+    coordinates: [43.42147, -4.83583],
     location: {
       town: 'Llanes',
       province: 'Asturias',
@@ -2738,6 +2919,7 @@ export const Stations = [
   {
     name: 'Celoriu',
     code: '05567',
+    coordinates: [43.42501, -4.81133],
     location: {
       town: 'Llanes',
       province: 'Asturias',
@@ -2747,6 +2929,7 @@ export const Stations = [
   {
     name: 'Po',
     code: '05569',
+    coordinates: [43.42429, -4.78189],
     location: {
       town: 'Llanes',
       province: 'Asturias',
@@ -2756,6 +2939,7 @@ export const Stations = [
   {
     name: 'Llanes',
     code: '05571',
+    coordinates: [43.42094, -4.7587],
     location: {
       town: 'Llanes',
       province: 'Asturias',
@@ -2765,6 +2949,7 @@ export const Stations = [
   {
     name: "San Roque L'Acebal",
     code: '05573',
+    coordinates: [43.39473, -4.73013],
     location: {
       town: 'Llanes',
       province: 'Asturias',
@@ -2774,6 +2959,7 @@ export const Stations = [
   {
     name: 'Vidiago',
     code: '05575',
+    coordinates: [43.39647, -4.673],
     location: {
       town: 'Llanes',
       province: 'Asturias',
@@ -2783,6 +2969,7 @@ export const Stations = [
   {
     name: 'Pendueles',
     code: '05577',
+    coordinates: [43.39283, -4.63039],
     location: {
       town: 'Llanes',
       province: 'Asturias',
@@ -2792,6 +2979,7 @@ export const Stations = [
   {
     name: 'Colombres',
     code: '05579',
+    coordinates: [43.38272, -4.55709],
     location: {
       town: 'Ribadedeva',
       province: 'Asturias',
@@ -2810,6 +2998,7 @@ export const Stations = [
   {
     name: 'Valdecilla La Marga',
     code: '05602',
+    coordinates: [43.4529465, -3.8282409],
     location: {
       town: 'Santander',
       province: 'Cantabria',
@@ -2918,6 +3107,7 @@ export const Stations = [
   {
     name: 'Torrelavega/Centro',
     code: '05621',
+    coordinates: [43.3510014, -4.0511789],
     location: {
       town: 'Torrelavega',
       province: 'Cantabria',
@@ -2936,6 +3126,7 @@ export const Stations = [
   {
     name: 'Puente San Miguel',
     code: '05623',
+    coordinates: [43.3586724, -4.0877667],
     location: {
       town: 'Reocín',
       province: 'Cantabria',
@@ -2999,6 +3190,7 @@ export const Stations = [
   {
     name: 'Cabezón De La Sal',
     code: '05637',
+    coordinates: [43.3079038, -4.2319437],
     location: {
       town: 'Cabezón De La Sal',
       province: 'Cantabria',
@@ -3008,6 +3200,7 @@ export const Stations = [
   {
     name: 'Treceño',
     code: '05641',
+    coordinates: [43.31828, -4.30902],
     location: {
       town: 'Valdáliga',
       province: 'Cantabria',
@@ -3017,6 +3210,7 @@ export const Stations = [
   {
     name: 'Roiz',
     code: '05643',
+    coordinates: [43.32821, -4.34927],
     location: {
       town: 'Valdáliga',
       province: 'Cantabria',
@@ -3026,6 +3220,7 @@ export const Stations = [
   {
     name: 'El Barcenal',
     code: '05644',
+    coordinates: [43.340347, -4.383335],
     location: {
       town: 'San Vicente De La Barquera',
       province: 'Cantabria',
@@ -3035,6 +3230,7 @@ export const Stations = [
   {
     name: 'San Vicente De La Barquera',
     code: '05645',
+    coordinates: [43.367837, -4.404504],
     location: {
       town: 'San Vicente De La Barquera',
       province: 'Cantabria',
@@ -3044,6 +3240,7 @@ export const Stations = [
   {
     name: 'Pesúes',
     code: '05647',
+    coordinates: [43.370289, -4.480174],
     location: {
       town: 'Val De San Vicente',
       province: 'Cantabria',
@@ -3053,6 +3250,7 @@ export const Stations = [
   {
     name: 'Unquera',
     code: '05649',
+    coordinates: [43.37478, -4.51434],
     location: {
       town: 'Val De San Vicente',
       province: 'Cantabria',
@@ -3072,6 +3270,7 @@ export const Stations = [
   {
     name: 'Valle Real',
     code: '05652',
+    coordinates: [43.4275399, -3.8405377],
     location: {
       town: 'Santander',
       province: 'Cantabria',
@@ -3081,6 +3280,7 @@ export const Stations = [
   {
     name: 'Maliaño La Vidriera',
     code: '05655',
+    coordinates: [43.4160163, -3.8411016],
     location: {
       town: 'Camargo',
       province: 'Cantabria',
@@ -3090,6 +3290,7 @@ export const Stations = [
   {
     name: 'Astillero',
     code: '05657',
+    coordinates: [43.4036508, -3.8206798],
     location: {
       town: 'Astillero (EL)',
       province: 'Cantabria',
@@ -3117,6 +3318,7 @@ export const Stations = [
   {
     name: 'Heras',
     code: '05661',
+    coordinates: [43.4008996, -3.7666376],
     location: {
       town: 'Medio Cudeyo',
       province: 'Cantabria',
@@ -3126,6 +3328,7 @@ export const Stations = [
   {
     name: 'Orejo',
     code: '05663',
+    coordinates: [43.3994776, -3.7383974],
     location: {
       town: 'Marina De Cudeyo',
       province: 'Cantabria',
@@ -3171,6 +3374,7 @@ export const Stations = [
   {
     name: 'Puente Agüero',
     code: '05672',
+    coordinates: [43.406489, -3.719342],
     location: {
       town: 'Entrambasaguas',
       province: 'Cantabria',
@@ -3180,6 +3384,7 @@ export const Stations = [
   {
     name: 'Villaverde De Pontones',
     code: '05673',
+    coordinates: [43.411322, -3.703643],
     location: {
       town: 'Ribamontán Al Monte',
       province: 'Cantabria',
@@ -3189,6 +3394,7 @@ export const Stations = [
   {
     name: 'Hoz De Anero',
     code: '05675',
+    coordinates: [43.404885, -3.666883],
     location: {
       town: 'Ribamontán Al Monte',
       province: 'Cantabria',
@@ -3198,6 +3404,7 @@ export const Stations = [
   {
     name: 'Beranga',
     code: '05677',
+    coordinates: [43.41371, -3.57713],
     location: {
       town: 'Hazas De Cesto',
       province: 'Cantabria',
@@ -3207,6 +3414,7 @@ export const Stations = [
   {
     name: 'Gama',
     code: '05679',
+    coordinates: [43.42315, -3.52472],
     location: {
       town: 'Bárcena De Cicero',
       province: 'Cantabria',
@@ -3216,6 +3424,7 @@ export const Stations = [
   {
     name: 'Cicero',
     code: '05681',
+    coordinates: [43.417052, -3.49049],
     location: {
       town: 'Bárcena De Cicero',
       province: 'Cantabria',
@@ -3225,6 +3434,7 @@ export const Stations = [
   {
     name: 'Treto',
     code: '05683',
+    coordinates: [43.39409, -3.4692],
     location: {
       town: 'Bárcena De Cicero',
       province: 'Cantabria',
@@ -3234,6 +3444,7 @@ export const Stations = [
   {
     name: 'Limpias',
     code: '05685',
+    coordinates: [43.35881, -3.43334],
     location: {
       town: 'Limpias',
       province: 'Cantabria',
@@ -3243,6 +3454,7 @@ export const Stations = [
   {
     name: 'Marrón',
     code: '05687',
+    coordinates: [43.34661, -3.420918],
     location: {
       town: 'Ampuero',
       province: 'Cantabria',
@@ -3252,6 +3464,7 @@ export const Stations = [
   {
     name: 'Udalla',
     code: '05689',
+    coordinates: [43.31368, -3.44549],
     location: {
       town: 'Rasines',
       province: 'Cantabria',
@@ -3261,6 +3474,7 @@ export const Stations = [
   {
     name: 'Gibaja',
     code: '05691',
+    coordinates: [43.28219, -3.43831],
     location: {
       town: 'Ramales De La Victoria',
       province: 'Cantabria',
@@ -3270,6 +3484,7 @@ export const Stations = [
   {
     name: 'Arla - Berrón',
     code: '05721',
+    coordinates: [43.166699, -3.227589],
     location: {
       town: 'Valle De Mena',
       province: 'Cantabria',
@@ -3279,6 +3494,7 @@ export const Stations = [
   {
     name: 'Ungo Nava',
     code: '05722',
+    coordinates: [43.142894, -3.264716],
     location: {
       town: 'Valle De Mena',
       province: 'Cantabria',
@@ -3288,6 +3504,7 @@ export const Stations = [
   {
     name: 'Mercadillo - Villasana',
     code: '05724',
+    coordinates: [43.105209, -3.264469],
     location: {
       town: 'Cerezo De Río Tirón',
       province: 'Cantabria',
@@ -3297,6 +3514,7 @@ export const Stations = [
   {
     name: 'Cadagua',
     code: '05727',
+    coordinates: [43.068171, -3.347339],
     location: {
       town: 'Valle De Mena',
       province: 'Cantabria',
@@ -3306,6 +3524,7 @@ export const Stations = [
   {
     name: 'Bercedo Montija',
     code: '05730',
+    coordinates: [43.088479, -3.456],
     location: {
       town: 'Merindad De Sotoscueva',
       province: 'Cantabria',
@@ -3315,6 +3534,7 @@ export const Stations = [
   {
     name: 'Quintana De Los Prados',
     code: '05731',
+    coordinates: [43.08, -3.51],
     location: {
       town: 'Espinosa De Los Monteros',
       province: 'Cantabria',
@@ -3324,6 +3544,7 @@ export const Stations = [
   {
     name: 'Espinosa De Los Monteros',
     code: '05732',
+    coordinates: [43.074252, -3.537116],
     location: {
       town: 'Espinosa De Los Monteros',
       province: 'Cantabria',
@@ -3333,6 +3554,7 @@ export const Stations = [
   {
     name: 'Redondo',
     code: '05733',
+    coordinates: [43.062993, -3.607895],
     location: {
       town: 'Merindad De Sotoscueva',
       province: 'Cantabria',
@@ -3342,6 +3564,7 @@ export const Stations = [
   {
     name: 'Sotoscueva',
     code: '05734',
+    coordinates: [43.045292, -3.688253],
     location: {
       town: 'Merindad De Sotoscueva',
       province: 'Cantabria',
@@ -3351,6 +3574,7 @@ export const Stations = [
   {
     name: 'Pedrosa',
     code: '05735',
+    coordinates: [43.012367, -3.737852],
     location: {
       town: 'Merindad De Valdeporres',
       province: 'Cantabria',
@@ -3360,6 +3584,7 @@ export const Stations = [
   {
     name: 'Dosante Cidad',
     code: '05736',
+    coordinates: [43.00125, -3.74525],
     location: {
       town: 'Merindad De Valdeporres',
       province: 'Cantabria',
@@ -3369,6 +3594,7 @@ export const Stations = [
   {
     name: 'Robredo Ahedo',
     code: '05737',
+    coordinates: [43.019094, -3.809231],
     location: {
       town: 'Merindad De Valdeporres',
       province: 'Cantabria',
@@ -3378,6 +3604,7 @@ export const Stations = [
   {
     name: 'Soncillo',
     code: '05738',
+    coordinates: [43.005809, -3.844888],
     location: {
       town: 'Valle De Valdebezana',
       province: 'Cantabria',
@@ -3387,6 +3614,7 @@ export const Stations = [
   {
     name: 'Cabañas De Virtus',
     code: '05739',
+    coordinates: [42.996397, -3.858466],
     location: {
       town: 'Valle De Valdebezana',
       province: 'Cantabria',
@@ -3396,6 +3624,7 @@ export const Stations = [
   {
     name: 'Arija',
     code: '05740',
+    coordinates: [42.991292, -3.945006],
     location: {
       town: 'Arija',
       province: 'Cantabria',
@@ -3405,6 +3634,7 @@ export const Stations = [
   {
     name: 'Llano',
     code: '05741',
+    coordinates: [42.988062, -3.982357],
     location: {
       town: 'Rozas De Valdearroyo (LAS)',
       province: 'Cantabria',
@@ -3414,6 +3644,7 @@ export const Stations = [
   {
     name: 'Feve - Las Rozas De Valdearroyo',
     code: '05742',
+    coordinates: [42.973605, -4.029864],
     location: {
       town: 'Rozas De Valdearroyo (LAS)',
       province: 'Cantabria',
@@ -3423,6 +3654,7 @@ export const Stations = [
   {
     name: 'Montes Claros',
     code: '05743',
+    coordinates: [42.934323, -4.050073],
     location: {
       town: 'Valdeprado Del Río',
       province: 'Cantabria',
@@ -3432,6 +3664,7 @@ export const Stations = [
   {
     name: 'Los Carabeos',
     code: '05744',
+    coordinates: [42.910329, -4.075211],
     location: {
       town: 'Valdeprado Del Río',
       province: 'Cantabria',
@@ -3441,6 +3674,7 @@ export const Stations = [
   {
     name: 'Cillamayor',
     code: '05747',
+    coordinates: [42.857752, -4.279178],
     location: {
       town: 'Barruelo De Santullán',
       province: 'Palencia',
@@ -3450,6 +3684,7 @@ export const Stations = [
   {
     name: 'Salinas De Pisuerga',
     code: '05748',
+    coordinates: [42.851271, -4.386209],
     location: {
       town: 'Salinas De Pisuerga',
       province: 'Palencia',
@@ -3459,6 +3694,7 @@ export const Stations = [
   {
     name: 'Vado Cervera',
     code: '05749',
+    coordinates: [42.83936, -4.49477],
     location: {
       town: 'Dehesa De Montejo',
       province: 'Palencia',
@@ -3468,6 +3704,7 @@ export const Stations = [
   {
     name: 'Castrejón De La Peña',
     code: '05750',
+    coordinates: [42.81199, -4.60162],
     location: {
       town: 'Castrejón De La Peña',
       province: 'Palencia',
@@ -3477,6 +3714,7 @@ export const Stations = [
   {
     name: 'Villaverde Tarilonte',
     code: '05751',
+    coordinates: [42.818353, -4.685419],
     location: {
       town: 'Santibáñez De La Peña',
       province: 'Palencia',
@@ -3486,6 +3724,7 @@ export const Stations = [
   {
     name: 'Santibañez De La Peña',
     code: '05752',
+    coordinates: [42.80204, -4.74145],
     location: {
       town: 'Santibáñez De La Peña',
       province: 'Palencia',
@@ -3495,6 +3734,7 @@ export const Stations = [
   {
     name: 'Guardo/Apdro.',
     code: '05753',
+    coordinates: [42.7877378, -4.845133],
     location: {
       town: 'Guardo',
       province: 'Palencia',
@@ -3504,6 +3744,7 @@ export const Stations = [
   {
     name: 'Guardo',
     code: '05754',
+    coordinates: [42.790995, -4.8519325],
     location: {
       town: 'Guardo',
       province: 'Palencia',
@@ -3513,6 +3754,7 @@ export const Stations = [
   {
     name: 'La Llama De La Guzpeña',
     code: '05755',
+    coordinates: [42.7702481, -5.0412478],
     location: {
       town: 'Prado De La Guzpeña',
       province: 'León',
@@ -3522,6 +3764,7 @@ export const Stations = [
   {
     name: 'La Espina',
     code: '05756',
+    coordinates: [42.786856, -4.9052025],
     location: {
       town: 'Valderrueda',
       province: 'León',
@@ -3531,6 +3774,7 @@ export const Stations = [
   {
     name: 'Valcuende',
     code: '05757',
+    coordinates: [42.765578, -4.9292558],
     location: {
       town: 'Valderrueda',
       province: 'León',
@@ -3540,6 +3784,7 @@ export const Stations = [
   {
     name: 'Puente Almuhey',
     code: '05758',
+    coordinates: [42.787632, -4.9718992],
     location: {
       town: 'Valderrueda',
       province: 'León',
@@ -3549,6 +3794,7 @@ export const Stations = [
   {
     name: 'Prado De La Guzpeña',
     code: '05759',
+    coordinates: [42.7832347, -5.0270973],
     location: {
       town: 'Prado De La Guzpeña',
       province: 'León',
@@ -3558,6 +3804,7 @@ export const Stations = [
   {
     name: 'Valle De Las Casas',
     code: '05760',
+    coordinates: [42.767772, -5.0713669],
     location: {
       town: 'Cebanico',
       province: 'León',
@@ -3567,6 +3814,7 @@ export const Stations = [
   {
     name: 'Cistierna',
     code: '05761',
+    coordinates: [42.80316, -5.1307925],
     location: {
       town: 'Cistierna',
       province: 'León',
@@ -3585,6 +3833,7 @@ export const Stations = [
   {
     name: 'La Ercina',
     code: '05763',
+    coordinates: [42.808848, -5.2138924],
     location: {
       town: 'Ercina (LA)',
       province: 'León',
@@ -3612,6 +3861,7 @@ export const Stations = [
   {
     name: 'Boñar',
     code: '05766',
+    coordinates: [42.8627875, -5.3285261],
     location: {
       town: 'Boñar',
       province: 'León',
@@ -3621,6 +3871,7 @@ export const Stations = [
   {
     name: 'La Vecilla',
     code: '05767',
+    coordinates: [42.8551158, -5.4121157],
     location: {
       town: 'Vecilla (LA)',
       province: 'León',
@@ -3648,6 +3899,7 @@ export const Stations = [
   {
     name: 'Matallana',
     code: '05770',
+    coordinates: [42.841149, -5.5218718],
     location: {
       town: 'Matallana De Torío',
       province: 'León',
@@ -3702,6 +3954,7 @@ export const Stations = [
   {
     name: 'San Feliz',
     code: '05776',
+    coordinates: [42.6823112, -5.5379086],
     location: {
       town: 'Garrafe De Torío',
       province: 'León',
@@ -3720,6 +3973,7 @@ export const Stations = [
   {
     name: 'Feve - León',
     code: '05778',
+    coordinates: [42.6024918, -5.5749341],
     location: {
       town: 'León',
       province: 'León',
@@ -3783,6 +4037,7 @@ export const Stations = [
   {
     name: 'Sorriba',
     code: '05790',
+    coordinates: [42.786277, -5.1274758],
     location: {
       town: 'Valverde De La Virgen',
       province: 'León',
@@ -3846,6 +4101,7 @@ export const Stations = [
   {
     name: 'Cerezal De La Guzpeña',
     code: '05799',
+    coordinates: [42.7797744, -5.0055719],
     location: {
       town: 'Prado De La Guzpeña',
       province: 'León',
@@ -3864,6 +4120,7 @@ export const Stations = [
   {
     name: 'La Asunción/Universidad',
     code: '05803',
+    coordinates: [42.6160983, -5.5660988],
     location: {
       town: 'León',
       province: 'León',
@@ -4035,6 +4292,7 @@ export const Stations = [
   {
     name: 'Alhama De Murcia',
     code: '06002',
+    coordinates: [37.8494024, -1.4145141],
     location: {
       town: 'Alhama De Murcia',
       province: 'Murcia',
@@ -4044,6 +4302,7 @@ export const Stations = [
   {
     name: 'Totana',
     code: '06003',
+    coordinates: [37.7635424, -1.4956153],
     location: {
       town: 'Totana',
       province: 'Murcia',
@@ -4071,6 +4330,7 @@ export const Stations = [
   {
     name: 'Lorca Sutullena',
     code: '06006',
+    coordinates: [37.6721129, -1.6962305],
     location: {
       town: 'Lorca',
       province: 'Murcia',
@@ -4305,6 +4565,7 @@ export const Stations = [
   {
     name: 'Águilas',
     code: '07004',
+    coordinates: [37.409865, -1.5725342],
     location: {
       town: 'Águilas',
       province: 'Murcia',
@@ -4332,6 +4593,7 @@ export const Stations = [
   {
     name: 'Segovia Guiomar',
     code: '08004',
+    coordinates: [40.910577, -4.094564],
     location: {
       town: 'Segovia',
       province: 'Segovia',
@@ -4341,6 +4603,7 @@ export const Stations = [
   {
     name: 'Vigo Urzaiz',
     code: '08223',
+    coordinates: [42.234189, -8.713728],
     location: {
       town: 'Vigo',
       province: 'Pontevedra',
@@ -4350,6 +4613,7 @@ export const Stations = [
   {
     name: 'Redondela Av',
     code: '08224',
+    coordinates: [42.284509, -8.603573],
     location: {
       town: 'Redondela',
       province: 'Pontevedra',
@@ -4359,6 +4623,7 @@ export const Stations = [
   {
     name: 'Medina Del Campo Alta Velocidad',
     code: '08240',
+    coordinates: [41.317459, -4.910071],
     location: {
       town: 'Medina Del Campo',
       province: 'Valladolid',
@@ -4368,6 +4633,7 @@ export const Stations = [
   {
     name: 'Sanabria Alta Velocidad',
     code: '08247',
+    coordinates: [42.0450532, -6.5631319],
     location: {
       town: 'Puebla De Sanabria',
       province: 'Zamora',
@@ -4377,6 +4643,7 @@ export const Stations = [
   {
     name: 'A Gudiña - Porta De Galicia',
     code: '08251',
+    coordinates: [42.0635401, -7.1355604],
     location: {
       town: 'Gudiña (A)',
       province: 'Ourense',
@@ -4404,6 +4671,7 @@ export const Stations = [
   {
     name: 'Madrid - Principe Pio',
     code: '10000',
+    coordinates: [40.4214895, -3.7189689],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -4413,6 +4681,7 @@ export const Stations = [
   {
     name: 'Aravaca (APD - CGD)',
     code: '10001',
+    coordinates: [40.4484551, -3.7855547],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -4422,6 +4691,7 @@ export const Stations = [
   {
     name: 'Pozuelo',
     code: '10002',
+    coordinates: [40.4474569, -3.8002779],
     location: {
       town: 'Pozuelo De Alarcón',
       province: 'Madrid',
@@ -4449,6 +4719,7 @@ export const Stations = [
   {
     name: 'Las Rozas (APD)',
     code: '10005',
+    coordinates: [40.4942887, -3.8681747],
     location: {
       town: 'Rozas De Madrid (LAS)',
       province: 'Madrid',
@@ -4458,6 +4729,7 @@ export const Stations = [
   {
     name: 'Majadahond',
     code: '10007',
+    coordinates: [40.474347, -3.845334],
     location: {
       town: 'Majadahonda',
       province: 'Madrid',
@@ -4467,6 +4739,7 @@ export const Stations = [
   {
     name: 'El Barrial',
     code: '10010',
+    coordinates: [40.465299, -3.807828],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -4476,6 +4749,7 @@ export const Stations = [
   {
     name: 'Pinar De Las Rozas',
     code: '10100',
+    coordinates: [40.5222672, -3.8822477],
     location: {
       town: 'Rozas De Madrid (LAS)',
       province: 'Madrid',
@@ -4485,6 +4759,7 @@ export const Stations = [
   {
     name: 'Las Matas',
     code: '10101',
+    coordinates: [40.5523869, -3.8967664],
     location: {
       town: 'Rozas De Madrid (LAS)',
       province: 'Madrid',
@@ -4503,6 +4778,7 @@ export const Stations = [
   {
     name: 'Torrelodones',
     code: '10103',
+    coordinates: [40.574554, -3.9566013],
     location: {
       town: 'Torrelodones',
       province: 'Madrid',
@@ -4512,6 +4788,7 @@ export const Stations = [
   {
     name: 'Galapagar - La Navata',
     code: '10104',
+    coordinates: [40.6003138, -3.982259],
     location: {
       town: 'Galapagar',
       province: 'Madrid',
@@ -4521,6 +4798,7 @@ export const Stations = [
   {
     name: 'Villalba De Guadarrama',
     code: '10200',
+    coordinates: [40.6264893, -4.0080301],
     location: {
       town: 'Collado Villalba',
       province: 'Madrid',
@@ -4530,6 +4808,7 @@ export const Stations = [
   {
     name: 'San Yago',
     code: '10201',
+    coordinates: [40.6178953, -4.0310749],
     location: {
       town: 'Galapagar',
       province: 'Madrid',
@@ -4539,6 +4818,7 @@ export const Stations = [
   {
     name: 'Las Zorreras - Navalquejigo',
     code: '10202',
+    coordinates: [40.6093116, -4.0463626],
     location: {
       town: 'San Lorenzo De El Escorial',
       province: 'Madrid',
@@ -4558,6 +4838,7 @@ export const Stations = [
   {
     name: 'Zarzalejo',
     code: '10204',
+    coordinates: [40.5389272, -4.1580662],
     location: {
       town: 'Zarzalejo',
       province: 'Madrid',
@@ -4567,6 +4848,7 @@ export const Stations = [
   {
     name: 'Robledo De Chavela',
     code: '10205',
+    coordinates: [40.5208244, -4.2467592],
     location: {
       town: 'Robledo De Chavela',
       province: 'Madrid',
@@ -4576,6 +4858,7 @@ export const Stations = [
   {
     name: 'Santa María De La Alameda - Peguerinos',
     code: '10206',
+    coordinates: [40.569001, -4.2691255],
     location: {
       town: 'Santa María De La Alameda',
       province: 'Madrid',
@@ -4585,6 +4868,7 @@ export const Stations = [
   {
     name: 'Las Navas Del Marqués',
     code: '10207',
+    coordinates: [40.589205, -4.362259],
     location: {
       town: 'Navas Del Marqués (LAS)',
       province: 'Ávila',
@@ -4594,6 +4878,7 @@ export const Stations = [
   {
     name: 'Navalperal',
     code: '10208',
+    coordinates: [40.591152, -4.408382],
     location: {
       town: 'Navalperal De Pinares',
       province: 'Ávila',
@@ -4603,6 +4888,7 @@ export const Stations = [
   {
     name: 'El Pimpollar',
     code: '10209',
+    coordinates: [40.567587, -4.283541],
     location: {
       town: 'Santa María De La Alameda',
       province: 'Madrid',
@@ -4612,6 +4898,7 @@ export const Stations = [
   {
     name: 'Herradón - La Cañada',
     code: '10300',
+    coordinates: [40.599275, -4.495039],
     location: {
       town: 'Herradón De Pinares',
       province: 'Ávila',
@@ -4630,6 +4917,7 @@ export const Stations = [
   {
     name: 'Guimorcondo',
     code: '10302',
+    coordinates: [40.649062, -4.614987],
     location: {
       town: 'Ávila',
       province: 'Ávila',
@@ -4639,6 +4927,7 @@ export const Stations = [
   {
     name: 'Ávila',
     code: '10400',
+    coordinates: [40.657255, -4.683312],
     location: {
       town: 'Ávila',
       province: 'Ávila',
@@ -4711,6 +5000,7 @@ export const Stations = [
   {
     name: 'Arévalo',
     code: '10409',
+    coordinates: [41.047123, -4.701988],
     location: {
       town: 'Arévalo',
       province: 'Ávila',
@@ -4747,6 +5037,7 @@ export const Stations = [
   {
     name: 'Medina Del Campo',
     code: '10500',
+    coordinates: [41.317617, -4.909923],
     location: {
       town: 'Medina Del Campo',
       province: 'Valladolid',
@@ -4756,6 +5047,7 @@ export const Stations = [
   {
     name: 'Pozaldez',
     code: '10501',
+    coordinates: [41.36792, -4.836001],
     location: {
       town: 'Pozaldez',
       province: 'Valladolid',
@@ -4765,6 +5057,7 @@ export const Stations = [
   {
     name: 'Matapozuelos',
     code: '10502',
+    coordinates: [41.422794, -4.801025],
     location: {
       town: 'Matapozuelos',
       province: 'Valladolid',
@@ -4774,6 +5067,7 @@ export const Stations = [
   {
     name: 'Valdestillas',
     code: '10503',
+    coordinates: [41.488729, -4.772937],
     location: {
       town: 'Valdestillas',
       province: 'Valladolid',
@@ -4783,6 +5077,7 @@ export const Stations = [
   {
     name: 'Viana',
     code: '10504',
+    coordinates: [41.52407, -4.754489],
     location: {
       town: 'Viana De Cega',
       province: 'Valladolid',
@@ -4801,6 +5096,7 @@ export const Stations = [
   {
     name: 'Valladolid',
     code: '10600',
+    coordinates: [41.642167, -4.726986],
     location: {
       town: 'Valladolid',
       province: 'Valladolid',
@@ -4810,6 +5106,7 @@ export const Stations = [
   {
     name: 'Cabezón Del Pisuerga',
     code: '10602',
+    coordinates: [41.737276, -4.651294],
     location: {
       town: 'Cabezón De Pisuerga',
       province: 'Valladolid',
@@ -4819,6 +5116,7 @@ export const Stations = [
   {
     name: 'Corcos - Aguilarejo',
     code: '10603',
+    coordinates: [41.766446, -4.623485],
     location: {
       town: 'Corcos',
       province: 'Valladolid',
@@ -4828,6 +5126,7 @@ export const Stations = [
   {
     name: 'Cubillas De Santa Marta',
     code: '10604',
+    coordinates: [41.808861, -4.579754],
     location: {
       town: 'Cubillas De Santa Marta',
       province: 'Valladolid',
@@ -4837,6 +5136,7 @@ export const Stations = [
   {
     name: 'Dueñas',
     code: '10605',
+    coordinates: [41.87048, -4.541216],
     location: {
       town: 'Dueñas',
       province: 'Palencia',
@@ -4846,6 +5146,7 @@ export const Stations = [
   {
     name: 'Valladolid - Universidad',
     code: '10610',
+    coordinates: [41.660257, -4.704037],
     location: {
       town: 'Valladolid',
       province: 'Valladolid',
@@ -4855,6 +5156,7 @@ export const Stations = [
   {
     name: 'Venta De Baños',
     code: '11000',
+    coordinates: [41.91736, -4.495844],
     location: {
       town: 'Venta De Baños',
       province: 'Palencia',
@@ -4864,6 +5166,7 @@ export const Stations = [
   {
     name: 'Magaz',
     code: '11004',
+    coordinates: [41.976561, -4.432114],
     location: {
       town: 'Magaz De Pisuerga',
       province: 'Palencia',
@@ -4882,6 +5185,7 @@ export const Stations = [
   {
     name: 'Quintana Del Puente',
     code: '11006',
+    coordinates: [42.079974, -4.19858],
     location: {
       town: 'Quintana Del Puente',
       province: 'Palencia',
@@ -4909,6 +5213,7 @@ export const Stations = [
   {
     name: 'Villaquirán',
     code: '11009',
+    coordinates: [42.215717, -3.999396],
     location: {
       town: 'Villaquirán De Los Infantes',
       province: 'Burgos',
@@ -4945,6 +5250,7 @@ export const Stations = [
   {
     name: 'Burgos Rosa Manzano',
     code: '11014',
+    coordinates: [42.371197, -3.666308],
     location: {
       town: 'Burgos',
       province: 'Burgos',
@@ -5008,6 +5314,7 @@ export const Stations = [
   {
     name: 'Briviesca',
     code: '11109',
+    coordinates: [42.542765, -3.319287],
     location: {
       town: 'Briviesca',
       province: 'Burgos',
@@ -5026,6 +5333,7 @@ export const Stations = [
   {
     name: 'Pancorbo',
     code: '11111',
+    coordinates: [42.630486, -3.112307],
     location: {
       town: 'Pancorbo',
       province: 'Burgos',
@@ -5044,6 +5352,7 @@ export const Stations = [
   {
     name: 'Miranda De Ebro',
     code: '11200',
+    coordinates: [42.691024, -2.940366],
     location: {
       town: 'Miranda De Ebro',
       province: 'Burgos',
@@ -5053,6 +5362,7 @@ export const Stations = [
   {
     name: 'Manzanos',
     code: '11203',
+    coordinates: [42.742899, -2.867501],
     location: {
       town: 'Ribera Baja/Erribera Beitia',
       province: 'Araba/Álava',
@@ -5062,6 +5372,7 @@ export const Stations = [
   {
     name: 'La Puebla De Arganzón',
     code: '11204',
+    coordinates: [42.765245, -2.830385],
     location: {
       town: 'Puebla De Arganzón (LA)',
       province: 'Burgos',
@@ -5071,6 +5382,7 @@ export const Stations = [
   {
     name: 'Nanclares/Langraiz',
     code: '11205',
+    coordinates: [42.816216, -2.804942],
     location: {
       town: 'Iruña Oka/Iruña De Oca',
       province: 'Araba/Álava',
@@ -5089,6 +5401,7 @@ export const Stations = [
   {
     name: 'Vitoria/Gasteiz',
     code: '11208',
+    coordinates: [42.841517, -2.672601],
     location: {
       town: 'Vitoria - Gasteiz',
       province: 'Araba/Álava',
@@ -5107,6 +5420,7 @@ export const Stations = [
   {
     name: 'Alegría De Álava - Dulantzi',
     code: '11210',
+    coordinates: [42.848723, -2.514668],
     location: {
       town: 'Alegría - Dulantzi',
       province: 'Araba/Álava',
@@ -5125,6 +5439,7 @@ export const Stations = [
   {
     name: 'Salvatierra/Agurain',
     code: '11212',
+    coordinates: [42.84643, -2.38921],
     location: {
       town: 'Salvatierra/Agurain',
       province: 'Araba/Álava',
@@ -5134,6 +5449,7 @@ export const Stations = [
   {
     name: 'Araia',
     code: '11213',
+    coordinates: [42.869599, -2.306807],
     location: {
       town: 'Zalduondo',
       province: 'Araba/Álava',
@@ -5170,6 +5486,7 @@ export const Stations = [
   {
     name: 'Altsasu/Alsasua - Estación',
     code: '11300',
+    coordinates: [42.894847, -2.181237],
     location: {
       town: 'Altsasu/Alsasua',
       province: 'Navarra',
@@ -5197,6 +5514,7 @@ export const Stations = [
   {
     name: 'Brinkola - Oñati',
     code: '11305',
+    coordinates: [43.0189865, -2.3346811],
     location: {
       town: 'Legazpi',
       province: 'Gipuzkoa',
@@ -5206,6 +5524,7 @@ export const Stations = [
   {
     name: 'Legazpi',
     code: '11306',
+    coordinates: [43.0510385, -2.3306103],
     location: {
       town: 'Legazpi',
       province: 'Gipuzkoa',
@@ -5215,6 +5534,7 @@ export const Stations = [
   {
     name: 'Zumarraga',
     code: '11400',
+    coordinates: [43.0870824, -2.3202298],
     location: {
       town: 'Zumarraga',
       province: 'Gipuzkoa',
@@ -5233,6 +5553,7 @@ export const Stations = [
   {
     name: 'Ormaiztegi',
     code: '11402',
+    coordinates: [43.0402752, -2.256462],
     location: {
       town: 'Ormaiztegi',
       province: 'Gipuzkoa',
@@ -5251,6 +5572,7 @@ export const Stations = [
   {
     name: 'Beasain',
     code: '11404',
+    coordinates: [43.0462687, -2.2022994],
     location: {
       town: 'Beasain',
       province: 'Gipuzkoa',
@@ -5260,6 +5582,7 @@ export const Stations = [
   {
     name: 'Ordizia/Ordicia',
     code: '11405',
+    coordinates: [43.0527547, -2.1791923],
     location: {
       town: 'Ordizia',
       province: 'Gipuzkoa',
@@ -5305,6 +5628,7 @@ export const Stations = [
   {
     name: 'Tolosa',
     code: '11500',
+    coordinates: [43.1354472, -2.0790886],
     location: {
       town: 'Tolosa',
       province: 'Gipuzkoa',
@@ -5314,6 +5638,7 @@ export const Stations = [
   {
     name: 'Tolosa Centro',
     code: '11501',
+    coordinates: [43.1393963, -2.0741122],
     location: {
       town: 'Tolosa',
       province: 'Gipuzkoa',
@@ -5332,6 +5657,7 @@ export const Stations = [
   {
     name: 'Villabona - Zizurkil',
     code: '11503',
+    coordinates: [43.1891906, -2.0553722],
     location: {
       town: 'Villabona',
       province: 'Gipuzkoa',
@@ -5341,6 +5667,7 @@ export const Stations = [
   {
     name: 'Andoain - Centro',
     code: '11504',
+    coordinates: [43.2155738, -2.0204595],
     location: {
       town: 'Andoain',
       province: 'Gipuzkoa',
@@ -5368,6 +5695,7 @@ export const Stations = [
   {
     name: 'Hernani - Centro',
     code: '11507',
+    coordinates: [43.2664779, -1.9726232],
     location: {
       town: 'Hernani',
       province: 'Gipuzkoa',
@@ -5404,6 +5732,7 @@ export const Stations = [
   {
     name: 'San Sebastián/Donostia',
     code: '11511',
+    coordinates: [43.3176961, -1.9767172],
     location: {
       town: 'Donostia/San Sebastián',
       province: 'Gipuzkoa',
@@ -5440,6 +5769,7 @@ export const Stations = [
   {
     name: 'Pasaia',
     code: '11515',
+    coordinates: [43.3189428, -1.9171727],
     location: {
       town: 'Pasaia',
       province: 'Gipuzkoa',
@@ -5449,6 +5779,7 @@ export const Stations = [
   {
     name: 'Lezo - Errenteria',
     code: '11516',
+    coordinates: [43.3159364, -1.8994386],
     location: {
       town: 'Lezo',
       province: 'Gipuzkoa',
@@ -5485,6 +5816,7 @@ export const Stations = [
   {
     name: 'Irun',
     code: '11600',
+    coordinates: [43.3395365, -1.8012519],
     location: {
       town: 'Irun',
       province: 'Gipuzkoa',
@@ -5503,6 +5835,7 @@ export const Stations = [
   {
     name: 'Los Negrales',
     code: '12001',
+    coordinates: [40.638567, -4.0218746],
     location: {
       town: 'Alpedrete',
       province: 'Madrid',
@@ -5512,6 +5845,7 @@ export const Stations = [
   {
     name: 'Alpedrete - Mataespesa',
     code: '12002',
+    coordinates: [40.6581044, -4.0349719],
     location: {
       town: 'Alpedrete',
       province: 'Madrid',
@@ -5521,6 +5855,7 @@ export const Stations = [
   {
     name: 'Collado Mediano',
     code: '12004',
+    coordinates: [40.6928982, -4.0359271],
     location: {
       town: 'Collado Mediano',
       province: 'Madrid',
@@ -5530,6 +5865,7 @@ export const Stations = [
   {
     name: 'Los Molinos - Guadarrama',
     code: '12005',
+    coordinates: [40.7066407, -4.0671991],
     location: {
       town: 'Molinos ',
       province: 'Madrid',
@@ -5539,6 +5875,7 @@ export const Stations = [
   {
     name: 'Cercedilla',
     code: '12006',
+    coordinates: [40.7376129, -4.0662985],
     location: {
       town: 'Cercedilla',
       province: 'Madrid',
@@ -5548,6 +5885,7 @@ export const Stations = [
   {
     name: 'Tablada',
     code: '12007',
+    coordinates: [40.705648, -4.12531],
     location: {
       town: 'Guadarrama',
       province: 'Madrid',
@@ -5557,6 +5895,7 @@ export const Stations = [
   {
     name: 'Gudillos',
     code: '12008',
+    coordinates: [40.716914, -4.157681],
     location: {
       town: 'Espinar (EL)',
       province: 'Segovia',
@@ -5566,6 +5905,7 @@ export const Stations = [
   {
     name: 'San Rafael',
     code: '12009',
+    coordinates: [40.714944, -4.18143],
     location: {
       town: 'Castro Del Río',
       province: 'Segovia',
@@ -5575,6 +5915,7 @@ export const Stations = [
   {
     name: 'El Espinar',
     code: '12010',
+    coordinates: [40.740852, -4.189482],
     location: {
       town: 'Castro Del Río',
       province: 'Segovia',
@@ -5584,6 +5925,7 @@ export const Stations = [
   {
     name: 'Los Ángeles De San Rafael',
     code: '12011',
+    coordinates: [40.777909, -4.206933],
     location: {
       town: 'Castro Del Río',
       province: 'Segovia',
@@ -5593,6 +5935,7 @@ export const Stations = [
   {
     name: 'Otero - Herreros',
     code: '12012',
+    coordinates: [40.80097, -4.203504],
     location: {
       town: 'Otero De Herreros',
       province: 'Segovia',
@@ -5602,6 +5945,7 @@ export const Stations = [
   {
     name: 'Ortigosa Del Monte',
     code: '12013',
+    coordinates: [40.832771, -4.168094],
     location: {
       town: 'Ortigosa Del Monte',
       province: 'Segovia',
@@ -5611,6 +5955,7 @@ export const Stations = [
   {
     name: 'Navas De Riofrío - La Losa',
     code: '12014',
+    coordinates: [40.856673, -4.141103],
     location: {
       town: 'Navas De Riofrío',
       province: 'Segovia',
@@ -5665,6 +6010,7 @@ export const Stations = [
   {
     name: 'Puerto Navacerrada (APT)',
     code: '12020',
+    coordinates: [40.7844678, -4.0047744],
     location: {
       town: 'Cercedilla',
       province: 'Madrid',
@@ -5692,6 +6038,7 @@ export const Stations = [
   {
     name: 'Los Cotos (APT)',
     code: '12023',
+    coordinates: [40.8223419, -3.9644961],
     location: {
       town: 'Real Sitio De San Ildefonso',
       province: 'Madrid',
@@ -5701,6 +6048,7 @@ export const Stations = [
   {
     name: 'Segovia',
     code: '12100',
+    coordinates: [40.93403, -4.11365],
     location: {
       town: 'Segovia',
       province: 'Segovia',
@@ -5926,6 +6274,7 @@ export const Stations = [
   {
     name: 'Llodio',
     code: '13106',
+    coordinates: [43.1423514, -2.9606511],
     location: {
       town: 'Laudio/Llodio',
       province: 'Araba/Álava',
@@ -6070,6 +6419,7 @@ export const Stations = [
   {
     name: 'Bilbao - Abando Indalecio Prieto',
     code: '13200',
+    coordinates: [43.2601304, -2.9285592],
     location: {
       town: 'Bilbao',
       province: 'Bizkaia',
@@ -6088,6 +6438,7 @@ export const Stations = [
   {
     name: 'Ametzola',
     code: '13206',
+    coordinates: [43.2547065, -2.9436598],
     location: {
       town: 'Bilbao',
       province: 'Bizkaia',
@@ -6295,6 +6646,7 @@ export const Stations = [
   {
     name: 'Palencia',
     code: '14100',
+    coordinates: [42.015711, -4.534135],
     location: {
       town: 'Palencia',
       province: 'Palencia',
@@ -6304,6 +6656,7 @@ export const Stations = [
   {
     name: 'Monzón De Campos',
     code: '14101',
+    coordinates: [42.105538, -4.501677],
     location: {
       town: 'Monzón De Campos',
       province: 'Palencia',
@@ -6313,6 +6666,7 @@ export const Stations = [
   {
     name: 'Amusco',
     code: '14102',
+    coordinates: [42.178019, -4.480743],
     location: {
       town: 'Amusco',
       province: 'Palencia',
@@ -6322,6 +6676,7 @@ export const Stations = [
   {
     name: 'Piña',
     code: '14103',
+    coordinates: [42.211747, -4.434689],
     location: {
       town: 'Piña De Campos',
       province: 'Palencia',
@@ -6331,6 +6686,7 @@ export const Stations = [
   {
     name: 'Fromista',
     code: '14104',
+    coordinates: [42.2649, -4.402433],
     location: {
       town: 'Frómista',
       province: 'Palencia',
@@ -6358,6 +6714,7 @@ export const Stations = [
   {
     name: 'Osorno',
     code: '14107',
+    coordinates: [42.415077, -4.357367],
     location: {
       town: 'Osorno La Mayor',
       province: 'Palencia',
@@ -6367,6 +6724,7 @@ export const Stations = [
   {
     name: 'Espinosa De Villagonzalo (APD)',
     code: '14108',
+    coordinates: [42.452373, -4.367811],
     location: {
       town: 'Espinosa De Villagonzalo',
       province: 'Palencia',
@@ -6394,6 +6752,7 @@ export const Stations = [
   {
     name: 'Herrera De Pisuerga',
     code: '14111',
+    coordinates: [42.598477, -4.316683],
     location: {
       town: 'Herrera De Pisuerga',
       province: 'Palencia',
@@ -6403,6 +6762,7 @@ export const Stations = [
   {
     name: 'Alar Del Rey - San Quirce',
     code: '14112',
+    coordinates: [42.656837, -4.311372],
     location: {
       town: 'Alar Del Rey',
       province: 'Palencia',
@@ -6412,6 +6772,7 @@ export const Stations = [
   {
     name: 'Mave',
     code: '14113',
+    coordinates: [42.723726, -4.27616],
     location: {
       town: 'Aguilar De Campoo',
       province: 'Palencia',
@@ -6421,6 +6782,7 @@ export const Stations = [
   {
     name: 'Aguilar De Campoo',
     code: '14114',
+    coordinates: [42.785362, -4.233899],
     location: {
       town: 'Aguilar De Campoo',
       province: 'Palencia',
@@ -6430,6 +6792,7 @@ export const Stations = [
   {
     name: 'Quintanilla De Las Torres',
     code: '14115',
+    coordinates: [42.81903, -4.202753],
     location: {
       town: 'Pomar De Valdivia',
       province: 'Palencia',
@@ -6448,6 +6811,7 @@ export const Stations = [
   {
     name: 'El Carrión',
     code: '14117',
+    coordinates: [42.1166417, -4.500692],
     location: {
       town: 'Monzón De Campos',
       province: 'Palencia',
@@ -6457,6 +6821,7 @@ export const Stations = [
   {
     name: 'Mataporquera',
     code: '14200',
+    coordinates: [42.870901, -4.165406],
     location: {
       town: 'Valdeolea',
       province: 'Cantabria',
@@ -6475,6 +6840,7 @@ export const Stations = [
   {
     name: 'Reinosa',
     code: '14202',
+    coordinates: [42.9944991, -4.1409454],
     location: {
       town: 'Reinosa',
       province: 'Cantabria',
@@ -6511,6 +6877,7 @@ export const Stations = [
   {
     name: 'Bárcena',
     code: '14206',
+    coordinates: [43.1287054, -4.053473],
     location: {
       town: 'Bárcena De Pie De Concha',
       province: 'Cantabria',
@@ -6547,6 +6914,7 @@ export const Stations = [
   {
     name: 'Los Corrales De Buelna',
     code: '14210',
+    coordinates: [43.2551009, -4.0639472],
     location: {
       town: 'Corrales De Buelna ',
       province: 'Cantabria',
@@ -6574,6 +6942,7 @@ export const Stations = [
   {
     name: 'Torrelavega/Tanos',
     code: '14213',
+    coordinates: [43.3276776, -4.0426871],
     location: {
       town: 'Torrelavega',
       province: 'Cantabria',
@@ -6602,6 +6971,7 @@ export const Stations = [
   {
     name: 'Renedo',
     code: '14216',
+    coordinates: [43.3531069, -3.9496471],
     location: {
       town: 'Piélagos',
       province: 'Cantabria',
@@ -6638,6 +7008,7 @@ export const Stations = [
   {
     name: 'Maliaño',
     code: '14220',
+    coordinates: [43.4161415, -3.8410762],
     location: {
       town: 'Camargo',
       province: 'Cantabria',
@@ -6656,6 +7027,7 @@ export const Stations = [
   {
     name: 'Santander',
     code: '14223',
+    coordinates: [43.4583981, -3.8109529],
     location: {
       town: 'Santander',
       province: 'Cantabria',
@@ -6665,6 +7037,7 @@ export const Stations = [
   {
     name: 'Valdecilla',
     code: '14230',
+    coordinates: [43.4540888, -3.8277628],
     location: {
       town: 'Santander',
       province: 'Cantabria',
@@ -6756,6 +7129,7 @@ export const Stations = [
   {
     name: 'Grijota',
     code: '15001',
+    coordinates: [42.049225, -4.583954],
     location: {
       town: 'Grijota',
       province: 'Palencia',
@@ -6774,6 +7148,7 @@ export const Stations = [
   {
     name: 'Becerril',
     code: '15003',
+    coordinates: [42.104706, -4.64712],
     location: {
       town: 'Becerril De Campos',
       province: 'Palencia',
@@ -6783,6 +7158,7 @@ export const Stations = [
   {
     name: 'Paredes De Nava',
     code: '15004',
+    coordinates: [42.150694, -4.697599],
     location: {
       town: 'Paredes De Nava',
       province: 'Palencia',
@@ -6801,6 +7177,7 @@ export const Stations = [
   {
     name: 'Cisneros',
     code: '15006',
+    coordinates: [42.19112, -4.850249],
     location: {
       town: 'Cisneros',
       province: 'Palencia',
@@ -6810,6 +7187,7 @@ export const Stations = [
   {
     name: 'Villada',
     code: '15007',
+    coordinates: [42.245238, -4.970589],
     location: {
       town: 'Villada',
       province: 'Palencia',
@@ -6819,6 +7197,7 @@ export const Stations = [
   {
     name: 'Grajal',
     code: '15008',
+    coordinates: [42.323246, -5.013381],
     location: {
       town: 'Grajal De Campos',
       province: 'León',
@@ -6828,6 +7207,7 @@ export const Stations = [
   {
     name: 'Sahagún',
     code: '15009',
+    coordinates: [42.369329, -5.022667],
     location: {
       town: 'Sahagún',
       province: 'León',
@@ -6855,6 +7235,7 @@ export const Stations = [
   {
     name: 'El Burgo Ranero',
     code: '15012',
+    coordinates: [42.425753, -5.208592],
     location: {
       town: 'Burgo Ranero (EL)',
       province: 'León',
@@ -6873,6 +7254,7 @@ export const Stations = [
   {
     name: 'Santas Martas',
     code: '15014',
+    coordinates: [42.460004, -5.386777],
     location: {
       town: 'Santas Martas',
       province: 'León',
@@ -6882,6 +7264,7 @@ export const Stations = [
   {
     name: 'Palanquinos',
     code: '15015',
+    coordinates: [42.460716, -5.497584],
     location: {
       town: 'Villanueva De Las Manzanas',
       province: 'León',
@@ -6909,6 +7292,7 @@ export const Stations = [
   {
     name: 'León',
     code: '15100',
+    coordinates: [42.596048, -5.582428],
     location: {
       town: 'León',
       province: 'León',
@@ -6945,6 +7329,7 @@ export const Stations = [
   {
     name: 'La Robla',
     code: '15106',
+    coordinates: [42.804454, -5.626255],
     location: {
       town: 'Robla (LA)',
       province: 'León',
@@ -6963,6 +7348,7 @@ export const Stations = [
   {
     name: 'La Pola De Gordón',
     code: '15108',
+    coordinates: [42.854099, -5.674524],
     location: {
       town: 'Pola De Gordón (LA)',
       province: 'León',
@@ -6972,6 +7358,7 @@ export const Stations = [
   {
     name: 'Santa Lucía',
     code: '15109',
+    coordinates: [42.87515, -5.639613],
     location: {
       town: 'Pola De Gordón (LA)',
       province: 'León',
@@ -6999,6 +7386,7 @@ export const Stations = [
   {
     name: 'Villamanín',
     code: '15112',
+    coordinates: [42.93671, -5.657637],
     location: {
       town: 'Villamanín',
       province: 'León',
@@ -7008,6 +7396,7 @@ export const Stations = [
   {
     name: 'Busdongo',
     code: '15113',
+    coordinates: [42.984495, -5.705391],
     location: {
       town: 'Villamanín',
       province: 'León',
@@ -7035,6 +7424,7 @@ export const Stations = [
   {
     name: 'Linares - Congostinas',
     code: '15116',
+    coordinates: [43.101743, -5.772162],
     location: {
       town: 'Lena',
       province: 'Asturias',
@@ -7053,6 +7443,7 @@ export const Stations = [
   {
     name: 'Fierros',
     code: '15118',
+    coordinates: [43.0715986, -5.769465],
     location: {
       town: 'Lena',
       province: 'Asturias',
@@ -7071,6 +7462,7 @@ export const Stations = [
   {
     name: 'Campumanes',
     code: '15120',
+    coordinates: [43.1100681, -5.8164466],
     location: {
       town: 'Lena',
       province: 'Asturias',
@@ -7089,6 +7481,7 @@ export const Stations = [
   {
     name: 'La Pola',
     code: '15122',
+    coordinates: [43.15872, -5.8310263],
     location: {
       town: 'Lena',
       province: 'Asturias',
@@ -7107,6 +7500,7 @@ export const Stations = [
   {
     name: 'Uxo',
     code: '15200',
+    coordinates: [43.2046962, -5.7926422],
     location: {
       town: 'Mieres',
       province: 'Asturias',
@@ -7125,6 +7519,7 @@ export const Stations = [
   {
     name: 'Mieres Del Camín',
     code: '15203',
+    coordinates: [43.2500266, -5.7822622],
     location: {
       town: 'Mieres',
       province: 'Asturias',
@@ -7197,6 +7592,7 @@ export const Stations = [
   {
     name: 'Oviedo/Uviéu',
     code: '15211',
+    coordinates: [43.3663577, -5.854838],
     location: {
       town: 'Oviedo',
       province: 'Asturias',
@@ -7215,6 +7611,7 @@ export const Stations = [
   {
     name: 'La Corredoria',
     code: '15217',
+    coordinates: [43.388108, -5.8272527],
     location: {
       town: 'Oviedo',
       province: 'Asturias',
@@ -7224,6 +7621,7 @@ export const Stations = [
   {
     name: 'Llamaquique',
     code: '15218',
+    coordinates: [43.3588282, -5.8573201],
     location: {
       town: 'Oviedo',
       province: 'Asturias',
@@ -7287,6 +7685,7 @@ export const Stations = [
   {
     name: 'La Calzada',
     code: '15401',
+    coordinates: [43.5353848, -5.6971507],
     location: {
       town: 'Gijón',
       province: 'Asturias',
@@ -7296,6 +7695,7 @@ export const Stations = [
   {
     name: 'Gijón - Sanz Crespo',
     code: '15410',
+    coordinates: [43.5377329, -5.6758089],
     otherCodes: ['15403', '15402'],
     location: {
       town: 'Gijón',
@@ -7441,6 +7841,7 @@ export const Stations = [
   {
     name: 'Avilés',
     code: '16403',
+    coordinates: [43.561339, -5.9228329],
     location: {
       town: 'Avilés',
       province: 'Asturias',
@@ -7478,6 +7879,7 @@ export const Stations = [
   {
     name: 'Madrid - Chamartín - Clara Campoamor',
     code: '17000',
+    coordinates: [40.4711789, -3.6829524],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -7487,6 +7889,7 @@ export const Stations = [
   {
     name: 'Fuencarral (APT)',
     code: '17001',
+    coordinates: [40.501523, -3.682174],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -7559,6 +7962,7 @@ export const Stations = [
   {
     name: 'Universidad Canto Blanco',
     code: '17009',
+    coordinates: [40.543818, -3.700217],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -7829,6 +8233,7 @@ export const Stations = [
   {
     name: 'Madrid - Atocha Cercanías',
     code: '18000',
+    coordinates: [40.4066191, -3.6894391],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -7838,6 +8243,7 @@ export const Stations = [
   {
     name: 'Madrid - Recoletos',
     code: '18001',
+    coordinates: [40.4233731, -3.690931],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -7847,6 +8253,7 @@ export const Stations = [
   {
     name: 'Madrid - Nuevos Ministerios',
     code: '18002',
+    coordinates: [40.4466271, -3.6923468],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -7856,6 +8263,7 @@ export const Stations = [
   {
     name: 'M.Alvaro - P',
     code: '18003',
+    coordinates: [40.395419, -3.678137],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -7865,6 +8273,7 @@ export const Stations = [
   {
     name: 'Delicias',
     code: '18004',
+    coordinates: [40.400381, -3.692712],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -7883,6 +8292,7 @@ export const Stations = [
   {
     name: 'Madrid - Sol',
     code: '18101',
+    coordinates: [40.416856, -3.702904],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -7901,6 +8311,7 @@ export const Stations = [
   {
     name: 'Valdelasfu',
     code: '19002',
+    coordinates: [40.547425, -3.654149],
     location: {
       town: 'Alcobendas',
       province: 'Madrid',
@@ -7910,6 +8321,7 @@ export const Stations = [
   {
     name: 'Alcob.Sseb',
     code: '19003',
+    coordinates: [40.546744, -3.635149],
     location: {
       town: 'Alcobendas',
       province: 'Madrid',
@@ -7919,6 +8331,7 @@ export const Stations = [
   {
     name: 'Quintana - Raneros',
     code: '20002',
+    coordinates: [42.550085, -5.637789],
     location: {
       town: 'Santovenia De La Valdoncina',
       province: 'León',
@@ -7946,6 +8359,7 @@ export const Stations = [
   {
     name: 'Veguellina',
     code: '20005',
+    coordinates: [42.4335, -5.88756],
     location: {
       town: 'Villarejo De Órbigo',
       province: 'León',
@@ -7955,6 +8369,7 @@ export const Stations = [
   {
     name: 'Barrientos',
     code: '20006',
+    coordinates: [42.414301, -5.963988],
     location: {
       town: 'Valderrey',
       province: 'León',
@@ -7964,6 +8379,7 @@ export const Stations = [
   {
     name: 'Nistal',
     code: '20007',
+    coordinates: [42.424462, -6.00803],
     location: {
       town: 'San Justo De La Vega',
       province: 'León',
@@ -7973,6 +8389,7 @@ export const Stations = [
   {
     name: 'Villavante',
     code: '20008',
+    coordinates: [42.46458, -5.838914],
     location: {
       town: 'Santa Marina Del Rey',
       province: 'León',
@@ -7991,6 +8408,7 @@ export const Stations = [
   {
     name: 'Astorga',
     code: '20100',
+    coordinates: [42.459489, -6.047212],
     location: {
       town: 'Astorga',
       province: 'León',
@@ -8009,6 +8427,7 @@ export const Stations = [
   {
     name: 'Vega - Magaz',
     code: '20102',
+    coordinates: [42.55376, -6.068267],
     location: {
       town: 'Magaz De Cepeda',
       province: 'León',
@@ -8018,6 +8437,7 @@ export const Stations = [
   {
     name: 'Porqueros',
     code: '20103',
+    coordinates: [42.598935, -6.108238],
     location: {
       town: 'Magaz De Cepeda',
       province: 'León',
@@ -8027,6 +8447,7 @@ export const Stations = [
   {
     name: 'Brañuelas',
     code: '20104',
+    coordinates: [42.632631, -6.201002],
     location: {
       town: 'Villagatón',
       province: 'León',
@@ -8045,6 +8466,7 @@ export const Stations = [
   {
     name: 'La Granja De San Vicente',
     code: '20106',
+    coordinates: [42.614874, -6.282495],
     location: {
       town: 'Torre Del Bierzo',
       province: 'León',
@@ -8063,6 +8485,7 @@ export const Stations = [
   {
     name: 'Torre Del Bierzo',
     code: '20109',
+    coordinates: [42.595578, -6.329083],
     location: {
       town: 'Torre Del Bierzo',
       province: 'León',
@@ -8072,6 +8495,7 @@ export const Stations = [
   {
     name: 'Bembibre',
     code: '20111',
+    coordinates: [42.609558, -6.422048],
     location: {
       town: 'Bembibre',
       province: 'León',
@@ -8090,6 +8514,7 @@ export const Stations = [
   {
     name: 'San Miguel De Las Dueñas',
     code: '20113',
+    coordinates: [42.586392, -6.523776],
     location: {
       town: 'Congosto',
       province: 'León',
@@ -8099,6 +8524,7 @@ export const Stations = [
   {
     name: 'Ponferrada',
     code: '20200',
+    coordinates: [42.545429, -6.602376],
     location: {
       town: 'Ponferrada',
       province: 'León',
@@ -8126,6 +8552,7 @@ export const Stations = [
   {
     name: 'Villadepalos',
     code: '20203',
+    coordinates: [42.53686, -6.751109],
     location: {
       town: 'Carracedelo',
       province: 'León',
@@ -8135,6 +8562,7 @@ export const Stations = [
   {
     name: 'Toral De Los Vados',
     code: '20204',
+    coordinates: [42.541052, -6.776703],
     location: {
       town: 'Toral De Los Vados',
       province: 'León',
@@ -8153,6 +8581,7 @@ export const Stations = [
   {
     name: 'Covas',
     code: '20207',
+    coordinates: [42.475326, -6.830878],
     location: {
       town: 'Rubiá',
       province: 'Ourense',
@@ -8162,6 +8591,7 @@ export const Stations = [
   {
     name: 'Quereño',
     code: '20208',
+    coordinates: [42.420704, -6.829486],
     location: {
       town: 'Rubiá',
       province: 'Ourense',
@@ -8180,6 +8610,7 @@ export const Stations = [
   {
     name: 'Sobradelo',
     code: '20210',
+    coordinates: [42.414859, -6.911951],
     location: {
       town: 'Carballeda De Valdeorras',
       province: 'Ourense',
@@ -8189,6 +8620,7 @@ export const Stations = [
   {
     name: 'O Barco De Valdeorras',
     code: '20211',
+    coordinates: [42.418301, -6.98503],
     location: {
       town: 'Barco De Valdeorras (O)',
       province: 'Ourense',
@@ -8198,6 +8630,7 @@ export const Stations = [
   {
     name: 'Vilamartín De Valdeorras',
     code: '20212',
+    coordinates: [42.411829, -7.061185],
     location: {
       town: 'Vilamartín De Valdeorras',
       province: 'Ourense',
@@ -8207,6 +8640,7 @@ export const Stations = [
   {
     name: 'A Rúa - Petín',
     code: '20213',
+    coordinates: [42.39276, -7.113284],
     location: {
       town: 'Rúa (A)',
       province: 'Ourense',
@@ -8216,6 +8650,7 @@ export const Stations = [
   {
     name: 'Montefurado',
     code: '20214',
+    coordinates: [42.39402, -7.1984],
     location: {
       town: 'Quiroga',
       province: 'Lugo',
@@ -8234,6 +8669,7 @@ export const Stations = [
   {
     name: 'San Clodio - Quiroga',
     code: '20216',
+    coordinates: [42.465271, -7.287198],
     location: {
       town: 'Ribas De Sil',
       province: 'Lugo',
@@ -8252,6 +8688,7 @@ export const Stations = [
   {
     name: 'A Pobra Do Brollon',
     code: '20218',
+    coordinates: [42.533682, -7.400088],
     location: {
       town: 'Pobra Do Brollón (A)',
       province: 'Lugo',
@@ -8261,6 +8698,7 @@ export const Stations = [
   {
     name: 'Monforte De Lemos',
     code: '20300',
+    coordinates: [42.529682, -7.503589],
     location: {
       town: 'Monforte De Lemos',
       province: 'Lugo',
@@ -8297,6 +8735,7 @@ export const Stations = [
   {
     name: 'Sarria',
     code: '20305',
+    coordinates: [42.784049, -7.418822],
     location: {
       town: 'Sarria',
       province: 'Lugo',
@@ -8306,6 +8745,7 @@ export const Stations = [
   {
     name: 'Pedrelo - Céltigos',
     code: '20306',
+    coordinates: [42.832934, -7.393329],
     location: {
       town: 'Sarria',
       province: 'Lugo',
@@ -8333,6 +8773,7 @@ export const Stations = [
   {
     name: 'Lugo',
     code: '20309',
+    coordinates: [43.015222, -7.552176],
     location: {
       town: 'Lugo',
       province: 'Lugo',
@@ -8342,6 +8783,7 @@ export const Stations = [
   {
     name: 'Rábade',
     code: '20310',
+    coordinates: [43.121378, -7.624835],
     location: {
       town: 'Rábade',
       province: 'Lugo',
@@ -8360,6 +8802,7 @@ export const Stations = [
   {
     name: 'Baamonde',
     code: '20312',
+    coordinates: [43.173405, -7.756128],
     location: {
       town: 'Begonte',
       province: 'Lugo',
@@ -8369,6 +8812,7 @@ export const Stations = [
   {
     name: 'Parga',
     code: '20313',
+    coordinates: [43.163644, -7.837383],
     location: {
       town: 'Guitiriz',
       province: 'Lugo',
@@ -8378,6 +8822,7 @@ export const Stations = [
   {
     name: 'Guitiriz',
     code: '20314',
+    coordinates: [43.179058, -7.895039],
     location: {
       town: 'Guitiriz',
       province: 'Lugo',
@@ -8396,6 +8841,7 @@ export const Stations = [
   {
     name: 'Teixeiro',
     code: '20316',
+    coordinates: [43.141411, -8.03769],
     location: {
       town: 'Curtis',
       province: 'A Coruña',
@@ -8405,6 +8851,7 @@ export const Stations = [
   {
     name: 'Curtis',
     code: '20317',
+    coordinates: [43.127232, -8.143155],
     location: {
       town: 'Curtis',
       province: 'A Coruña',
@@ -8414,6 +8861,7 @@ export const Stations = [
   {
     name: 'Piñoi',
     code: '20318',
+    coordinates: [43.127922, -8.163498],
     location: {
       town: 'Cesuras',
       province: 'A Coruña',
@@ -8423,6 +8871,7 @@ export const Stations = [
   {
     name: 'Cesuras',
     code: '20319',
+    coordinates: [43.173073, -8.2005],
     location: {
       town: 'Cesuras',
       province: 'A Coruña',
@@ -8432,6 +8881,7 @@ export const Stations = [
   {
     name: 'Oza Dos Ríos',
     code: '20320',
+    coordinates: [43.21877, -8.187111],
     location: {
       town: 'Oza Dos Ríos',
       province: 'A Coruña',
@@ -8441,6 +8891,7 @@ export const Stations = [
   {
     name: 'Betanzos - Infesta',
     code: '20400',
+    coordinates: [43.270698, -8.225847],
     location: {
       town: 'Betanzos',
       province: 'A Coruña',
@@ -8459,6 +8910,7 @@ export const Stations = [
   {
     name: 'Cecebre',
     code: '20402',
+    coordinates: [43.287913, -8.307767],
     location: {
       town: 'Cambre',
       province: 'A Coruña',
@@ -8468,6 +8920,7 @@ export const Stations = [
   {
     name: 'Cambre',
     code: '20403',
+    coordinates: [43.290502, -8.352104],
     location: {
       town: 'Cambre',
       province: 'A Coruña',
@@ -8477,6 +8930,7 @@ export const Stations = [
   {
     name: 'O Burgo Santiago',
     code: '20404',
+    coordinates: [43.317841, -8.36875],
     location: {
       town: 'Culleredo',
       province: 'A Coruña',
@@ -8495,6 +8949,7 @@ export const Stations = [
   {
     name: 'Elviña - Universidade',
     code: '20410',
+    coordinates: [43.335222, -8.413061],
     location: {
       town: 'Coruña (A)',
       province: 'A Coruña',
@@ -8504,6 +8959,7 @@ export const Stations = [
   {
     name: 'Betanzos - Cidade',
     code: '21001',
+    coordinates: [43.284137, -8.215874],
     location: {
       town: 'Betanzos',
       province: 'A Coruña',
@@ -8513,6 +8969,7 @@ export const Stations = [
   {
     name: 'Miño',
     code: '21002',
+    coordinates: [43.349431, -8.207313],
     location: {
       town: 'Miño',
       province: 'A Coruña',
@@ -8522,6 +8979,7 @@ export const Stations = [
   {
     name: 'Perbes',
     code: '21003',
+    coordinates: [43.378197, -8.201106],
     location: {
       town: 'Miño',
       province: 'A Coruña',
@@ -8531,6 +8989,7 @@ export const Stations = [
   {
     name: 'Pontedeume',
     code: '21004',
+    coordinates: [43.411797, -8.180416],
     location: {
       town: 'Pontedeume',
       province: 'A Coruña',
@@ -8540,6 +8999,7 @@ export const Stations = [
   {
     name: 'Cabanas - Areal',
     code: '21005',
+    coordinates: [43.415585, -8.168828],
     location: {
       town: 'Cabanas',
       province: 'A Coruña',
@@ -8558,6 +9018,7 @@ export const Stations = [
   {
     name: 'Barallobre',
     code: '21007',
+    coordinates: [43.462899, -8.188586],
     location: {
       town: 'Fene',
       province: 'A Coruña',
@@ -8567,6 +9028,7 @@ export const Stations = [
   {
     name: 'Perlio',
     code: '21008',
+    coordinates: [43.472309, -8.174837],
     location: {
       town: 'Fene',
       province: 'A Coruña',
@@ -8576,6 +9038,7 @@ export const Stations = [
   {
     name: 'Neda',
     code: '21009',
+    coordinates: [43.495351, -8.160967],
     location: {
       town: 'Neda',
       province: 'A Coruña',
@@ -8585,6 +9048,7 @@ export const Stations = [
   {
     name: 'Ferrol',
     code: '21010',
+    coordinates: [43.4880467, -8.2310664],
     location: {
       town: 'Ferrol',
       province: 'A Coruña',
@@ -8594,6 +9058,7 @@ export const Stations = [
   {
     name: 'Poligon Industrial Del Segre',
     code: '21913',
+    coordinates: [41.6157446, 0.6269556],
     location: {
       town: 'Lleida',
       province: 'Lleida',
@@ -8603,6 +9068,7 @@ export const Stations = [
   {
     name: 'Canabal',
     code: '22001',
+    coordinates: [42.482882, -7.587733],
     location: {
       town: 'Sober',
       province: 'Lugo',
@@ -8612,6 +9078,7 @@ export const Stations = [
   {
     name: 'Areas',
     code: '22002',
+    coordinates: [42.457799, -7.62879],
     location: {
       town: 'Sober',
       province: 'Lugo',
@@ -8621,6 +9088,7 @@ export const Stations = [
   {
     name: 'San Estevo Do Sil',
     code: '22003',
+    coordinates: [42.426921, -7.661676],
     location: {
       town: 'Pantón',
       province: 'Lugo',
@@ -8630,6 +9098,7 @@ export const Stations = [
   {
     name: 'San Pedro Do Sil',
     code: '22004',
+    coordinates: [42.441353, -7.70412],
     location: {
       town: 'Pantón',
       province: 'Lugo',
@@ -8639,6 +9108,7 @@ export const Stations = [
   {
     name: 'Os Peares',
     code: '22005',
+    coordinates: [42.451439, -7.735523],
     location: {
       town: 'Peroxa (A)',
       province: 'Ourense',
@@ -8648,6 +9118,7 @@ export const Stations = [
   {
     name: 'Barra De Miño',
     code: '22006',
+    coordinates: [42.401095, -7.802567],
     location: {
       town: 'Coles',
       province: 'Ourense',
@@ -8657,6 +9128,7 @@ export const Stations = [
   {
     name: 'Ourense',
     code: '22100',
+    coordinates: [42.350389, -7.872777],
     location: {
       town: 'Ourense',
       province: 'Ourense',
@@ -8666,6 +9138,7 @@ export const Stations = [
   {
     name: 'Barbantes',
     code: '22101',
+    coordinates: [42.338376, -8.011721],
     location: {
       town: 'Cenlle',
       province: 'Ourense',
@@ -8675,6 +9148,7 @@ export const Stations = [
   {
     name: 'Ribadavia',
     code: '22102',
+    coordinates: [42.2931, -8.139261],
     location: {
       town: 'Ribadavia',
       province: 'Ourense',
@@ -8684,6 +9158,7 @@ export const Stations = [
   {
     name: 'Filgueira',
     code: '22103',
+    coordinates: [42.219917, -8.184788],
     location: {
       town: 'Crecente',
       province: 'Pontevedra',
@@ -8693,6 +9168,7 @@ export const Stations = [
   {
     name: 'Frieira',
     code: '22104',
+    coordinates: [42.154882, -8.201036],
     location: {
       town: 'Crecente',
       province: 'Pontevedra',
@@ -8702,6 +9178,7 @@ export const Stations = [
   {
     name: 'Pousa - Crecente',
     code: '22105',
+    coordinates: [42.136705, -8.234889],
     location: {
       town: 'Crecente',
       province: 'Pontevedra',
@@ -8711,6 +9188,7 @@ export const Stations = [
   {
     name: 'Arbo',
     code: '22106',
+    coordinates: [42.107058, -8.300247],
     location: {
       town: 'Arbo',
       province: 'Pontevedra',
@@ -8720,6 +9198,7 @@ export const Stations = [
   {
     name: 'Sela',
     code: '22107',
+    coordinates: [42.092092, -8.355998],
     location: {
       town: 'Arbo',
       province: 'Pontevedra',
@@ -8729,6 +9208,7 @@ export const Stations = [
   {
     name: 'As Neves',
     code: '22108',
+    coordinates: [42.075462, -8.420074],
     location: {
       town: 'Neves (AS)',
       province: 'Pontevedra',
@@ -8738,6 +9218,7 @@ export const Stations = [
   {
     name: 'Salvaterra De Miño',
     code: '22109',
+    coordinates: [42.08164, -8.495141],
     location: {
       town: 'Salvaterra De Miño',
       province: 'Pontevedra',
@@ -8747,6 +9228,7 @@ export const Stations = [
   {
     name: 'Caldelas',
     code: '22110',
+    coordinates: [42.055813, -8.566343],
     location: {
       town: 'Tui',
       province: 'Pontevedra',
@@ -8756,6 +9238,7 @@ export const Stations = [
   {
     name: 'Guillarei',
     code: '22200',
+    coordinates: [42.065663, -8.62253],
     location: {
       town: 'Tui',
       province: 'Pontevedra',
@@ -8765,6 +9248,7 @@ export const Stations = [
   {
     name: 'O Porriño',
     code: '22201',
+    coordinates: [42.16419, -8.62202],
     location: {
       town: 'Porriño (O)',
       province: 'Pontevedra',
@@ -8783,6 +9267,7 @@ export const Stations = [
   {
     name: 'Redondela',
     code: '22300',
+    coordinates: [42.286005, -8.619402],
     location: {
       town: 'Redondela',
       province: 'Pontevedra',
@@ -8810,6 +9295,7 @@ export const Stations = [
   {
     name: 'Vigo Guixar',
     code: '22308',
+    coordinates: [42.2392656, -8.7146089],
     location: {
       town: 'Vigo',
       province: 'Pontevedra',
@@ -8819,6 +9305,7 @@ export const Stations = [
   {
     name: 'Tui /Tuy',
     code: '22401',
+    coordinates: [42.056534, -8.642884],
     location: {
       town: 'Tui',
       province: 'Pontevedra',
@@ -8828,6 +9315,7 @@ export const Stations = [
   {
     name: 'Valença Do Minho',
     code: '22402',
+    coordinates: [42.024734, -8.639745],
     location: {
       town: 'Tui',
       province: 'Pontevedra',
@@ -8846,6 +9334,7 @@ export const Stations = [
   {
     name: 'Redondela - Picota',
     code: '23000',
+    coordinates: [42.286866, -8.607118],
     location: {
       town: 'Redondela',
       province: 'Pontevedra',
@@ -8855,6 +9344,7 @@ export const Stations = [
   {
     name: 'Cesantes',
     code: '23001',
+    coordinates: [42.310258, -8.616541],
     location: {
       town: 'Redondela',
       province: 'Pontevedra',
@@ -8864,6 +9354,7 @@ export const Stations = [
   {
     name: 'Arcade',
     code: '23002',
+    coordinates: [42.340549, -8.611178],
     location: {
       town: 'Soutomaior',
       province: 'Pontevedra',
@@ -8882,6 +9373,7 @@ export const Stations = [
   {
     name: 'Pontevedra',
     code: '23004',
+    coordinates: [42.421969, -8.635546],
     location: {
       town: 'Pontevedra',
       province: 'Pontevedra',
@@ -8891,6 +9383,7 @@ export const Stations = [
   {
     name: 'Portela',
     code: '23005',
+    coordinates: [42.517801, -8.654609],
     location: {
       town: 'Barro',
       province: 'Pontevedra',
@@ -8918,6 +9411,7 @@ export const Stations = [
   {
     name: 'Vilagarcia De Arousa',
     code: '23008',
+    coordinates: [42.602189, -8.762523],
     location: {
       town: 'Vilagarcía De Arousa',
       province: 'Pontevedra',
@@ -8927,6 +9421,7 @@ export const Stations = [
   {
     name: 'Catoira',
     code: '23009',
+    coordinates: [42.672166, -8.725291],
     location: {
       town: 'Catoira',
       province: 'Pontevedra',
@@ -8936,6 +9431,7 @@ export const Stations = [
   {
     name: 'Pontecesures',
     code: '23010',
+    coordinates: [42.722985, -8.65213],
     location: {
       town: 'Pontecesures',
       province: 'Pontevedra',
@@ -8945,6 +9441,7 @@ export const Stations = [
   {
     name: 'Padrón',
     code: '23011',
+    coordinates: [42.738967, -8.652614],
     location: {
       town: 'Padrón',
       province: 'A Coruña',
@@ -8963,6 +9460,7 @@ export const Stations = [
   {
     name: 'Osebe',
     code: '23013',
+    coordinates: [42.825298, -8.61584],
     location: {
       town: 'Teo',
       province: 'A Coruña',
@@ -8990,6 +9488,7 @@ export const Stations = [
   {
     name: 'Pontevedra - Universidad',
     code: '23018',
+    coordinates: [42.4387499, -8.6304812],
     location: {
       town: 'Pontevedra',
       province: 'Pontevedra',
@@ -8999,6 +9498,7 @@ export const Stations = [
   {
     name: 'Padrón - Barbanza',
     code: '23021',
+    coordinates: [42.738967, -8.652614],
     location: {
       town: 'Padrón',
       province: 'A Coruña',
@@ -9058,6 +9558,7 @@ export const Stations = [
   {
     name: 'Monfragüe - Plasencia',
     code: '30000',
+    coordinates: [39.937464, -6.10091],
     location: {
       town: 'Malpartida De Plasencia',
       province: 'Cáceres',
@@ -9067,6 +9568,7 @@ export const Stations = [
   {
     name: 'Plasencia',
     code: '30002',
+    coordinates: [40.022282, -6.099397],
     location: {
       town: 'Plasencia',
       province: 'Cáceres',
@@ -9247,6 +9749,7 @@ export const Stations = [
   {
     name: 'Salamanca',
     code: '30100',
+    coordinates: [40.972235, -5.64899],
     location: {
       town: 'Salamanca',
       province: 'Salamanca',
@@ -9310,6 +9813,7 @@ export const Stations = [
   {
     name: 'Salamanca - La Alamedilla',
     code: '30110',
+    coordinates: [40.966763, -5.656366],
     location: {
       town: 'Salamanca',
       province: 'Salamanca',
@@ -9319,6 +9823,7 @@ export const Stations = [
   {
     name: 'Zamora',
     code: '30200',
+    coordinates: [41.515892, -5.739675],
     location: {
       town: 'Zamora',
       province: 'Zamora',
@@ -9490,6 +9995,7 @@ export const Stations = [
   {
     name: 'Nava Del Rey',
     code: '31002',
+    coordinates: [41.334716, -5.076818],
     location: {
       town: 'Nava Del Rey',
       province: 'Valladolid',
@@ -9526,6 +10032,7 @@ export const Stations = [
   {
     name: 'Toro',
     code: '31006',
+    coordinates: [41.512201, -5.384953],
     location: {
       town: 'Toro',
       province: 'Zamora',
@@ -9589,6 +10096,7 @@ export const Stations = [
   {
     name: 'Carbajales De Alba',
     code: '31104',
+    coordinates: [41.681542, -5.971906],
     location: {
       town: 'Carbajales De Alba',
       province: 'Zamora',
@@ -9607,6 +10115,7 @@ export const Stations = [
   {
     name: 'Ferreruela De Tábara',
     code: '31106',
+    coordinates: [41.764106, -6.0739],
     location: {
       town: 'Ferreruela De Huerva',
       province: 'Zamora',
@@ -9616,6 +10125,7 @@ export const Stations = [
   {
     name: 'Abejera',
     code: '31107',
+    coordinates: [41.80942, -6.141851],
     location: {
       town: 'Riofrío De Aliste',
       province: 'Zamora',
@@ -9625,6 +10135,7 @@ export const Stations = [
   {
     name: 'Sarracín De Aliste',
     code: '31108',
+    coordinates: [41.848497, -6.20513],
     location: {
       town: 'Riofrío De Aliste',
       province: 'Zamora',
@@ -9634,6 +10145,7 @@ export const Stations = [
   {
     name: 'Cabañas De Aliste',
     code: '31109',
+    coordinates: [41.854595, -6.24635],
     location: {
       town: 'San Vicente De La Cabeza',
       province: 'Zamora',
@@ -9661,6 +10173,7 @@ export const Stations = [
   {
     name: 'Linarejos - Pedroso',
     code: '31112',
+    coordinates: [41.946963, -6.484541],
     location: {
       town: 'Manzanal De Arriba',
       province: 'Zamora',
@@ -9679,6 +10192,7 @@ export const Stations = [
   {
     name: 'Puebla De Sanabria',
     code: '31200',
+    coordinates: [42.045763, -6.626848],
     location: {
       town: 'Puebla De Sanabria',
       province: 'Zamora',
@@ -9841,6 +10355,7 @@ export const Stations = [
   {
     name: 'A Friela - Maside',
     code: '31303',
+    coordinates: [42.411401, -8.028967],
     location: {
       town: 'Maside',
       province: 'Ourense',
@@ -9850,6 +10365,7 @@ export const Stations = [
   {
     name: 'O Carballiño',
     code: '31304',
+    coordinates: [42.43134, -8.068874],
     location: {
       town: 'Carballiño (O)',
       province: 'Ourense',
@@ -9868,6 +10384,7 @@ export const Stations = [
   {
     name: 'O Irixo',
     code: '31306',
+    coordinates: [42.519719, -8.105174],
     location: {
       town: 'Irixo (O)',
       province: 'Ourense',
@@ -9886,6 +10403,7 @@ export const Stations = [
   {
     name: 'Lalín',
     code: '31308',
+    coordinates: [42.63253, -8.142715],
     location: {
       town: 'Lalín',
       province: 'Pontevedra',
@@ -9940,6 +10458,7 @@ export const Stations = [
   {
     name: 'Santiago De Compostela',
     code: '31400',
+    coordinates: [42.870842, -8.544697],
     location: {
       town: 'Santiago De Compostela',
       province: 'A Coruña',
@@ -10039,6 +10558,7 @@ export const Stations = [
   {
     name: 'Uxes',
     code: '31411',
+    coordinates: [43.297374, -8.444404],
     location: {
       town: 'Arteixo',
       province: 'A Coruña',
@@ -10048,6 +10568,7 @@ export const Stations = [
   {
     name: 'A Coruña',
     code: '31412',
+    coordinates: [43.3496932, -8.4155629],
     location: {
       town: 'Coruña (A)',
       province: 'A Coruña',
@@ -10057,6 +10578,7 @@ export const Stations = [
   {
     name: 'Ordes',
     code: '31415',
+    coordinates: [43.037544, -8.448447],
     location: {
       town: 'Ordes',
       province: 'A Coruña',
@@ -10066,6 +10588,7 @@ export const Stations = [
   {
     name: 'Cerceda - Meirama',
     code: '31416',
+    coordinates: [43.2078791, -8.4467723],
     location: {
       town: 'Cerceda',
       province: 'A Coruña',
@@ -10075,6 +10598,7 @@ export const Stations = [
   {
     name: 'Campillo',
     code: '32001',
+    coordinates: [41.259509, -5.017791],
     location: {
       town: 'Campillo (EL)',
       province: 'Valladolid',
@@ -10084,6 +10608,7 @@ export const Stations = [
   {
     name: 'El Carpio',
     code: '32002',
+    coordinates: [41.215464, -5.114466],
     location: {
       town: 'Carpio',
       province: 'Valladolid',
@@ -10093,6 +10618,7 @@ export const Stations = [
   {
     name: 'Fresno El Viejo',
     code: '32003',
+    coordinates: [41.191351, -5.138061],
     location: {
       town: 'Fresno El Viejo',
       province: 'Valladolid',
@@ -10102,6 +10628,7 @@ export const Stations = [
   {
     name: 'Cantalapiedra',
     code: '32004',
+    coordinates: [41.133585, -5.182961],
     location: {
       town: 'Cantalapiedra',
       province: 'Salamanca',
@@ -10120,6 +10647,7 @@ export const Stations = [
   {
     name: 'El Pedroso De La Armuña',
     code: '32006',
+    coordinates: [41.079901, -5.406019],
     location: {
       town: 'Pedroso De La Armuña (EL)',
       province: 'Salamanca',
@@ -10129,6 +10657,7 @@ export const Stations = [
   {
     name: 'Pitiegua',
     code: '32007',
+    coordinates: [41.063741, -5.474174],
     location: {
       town: 'Pitiegua',
       province: 'Salamanca',
@@ -10138,6 +10667,7 @@ export const Stations = [
   {
     name: 'Gomecello',
     code: '32008',
+    coordinates: [41.041859, -5.541551],
     location: {
       town: 'Gomecello',
       province: 'Salamanca',
@@ -10147,6 +10677,7 @@ export const Stations = [
   {
     name: 'Moriscos',
     code: '32009',
+    coordinates: [41.011633, -5.584713],
     location: {
       town: 'Moriscos',
       province: 'Salamanca',
@@ -10381,6 +10912,7 @@ export const Stations = [
   {
     name: 'Cardeñosa De Avila',
     code: '34002',
+    coordinates: [40.73912, -4.75075],
     location: {
       town: 'Cardeñosa',
       province: 'Ávila',
@@ -10408,6 +10940,7 @@ export const Stations = [
   {
     name: 'San Pedro Del Arroyo',
     code: '34005',
+    coordinates: [40.803841, -4.871407],
     location: {
       town: 'San Pedro Del Arroyo',
       province: 'Ávila',
@@ -10417,6 +10950,7 @@ export const Stations = [
   {
     name: 'Crespos',
     code: '34007',
+    coordinates: [40.87011, -4.96803],
     location: {
       town: 'Crespos',
       province: 'Ávila',
@@ -10426,6 +10960,7 @@ export const Stations = [
   {
     name: 'Narros Del Castillo',
     code: '34008',
+    coordinates: [40.866641, -5.052869],
     location: {
       town: 'Narros Del Castillo',
       province: 'Ávila',
@@ -10435,6 +10970,7 @@ export const Stations = [
   {
     name: 'Peñaranda De Bracamonte',
     code: '34010',
+    coordinates: [40.898138, -5.206361],
     location: {
       town: 'Peñaranda De Bracamonte',
       province: 'Salamanca',
@@ -10444,6 +10980,7 @@ export const Stations = [
   {
     name: 'Villar De Gallimazo',
     code: '34011',
+    coordinates: [40.951981, -5.296183],
     location: {
       town: 'Villar De Gallimazo',
       province: 'Salamanca',
@@ -10453,6 +10990,7 @@ export const Stations = [
   {
     name: 'Babilafuente',
     code: '34012',
+    coordinates: [40.972426, -5.430593],
     location: {
       town: 'Babilafuente',
       province: 'Salamanca',
@@ -10462,6 +11000,7 @@ export const Stations = [
   {
     name: 'San Morales',
     code: '34013',
+    coordinates: [40.984243, -5.492955],
     location: {
       town: 'San Morales',
       province: 'Salamanca',
@@ -10471,6 +11010,7 @@ export const Stations = [
   {
     name: 'Aldealengua',
     code: '34014',
+    coordinates: [40.97989, -5.552951],
     location: {
       town: 'Aldealengua',
       province: 'Salamanca',
@@ -10480,6 +11020,7 @@ export const Stations = [
   {
     name: 'Leganés',
     code: '35001',
+    coordinates: [40.328643, -3.7713161],
     location: {
       town: 'Leganés',
       province: 'Madrid',
@@ -10489,6 +11030,7 @@ export const Stations = [
   {
     name: 'Fuenlabrada',
     code: '35002',
+    coordinates: [40.2833784, -3.7994429],
     location: {
       town: 'Fuenlabrada',
       province: 'Madrid',
@@ -10516,6 +11058,7 @@ export const Stations = [
   {
     name: 'Illescas',
     code: '35005',
+    coordinates: [40.12088, -3.842262],
     location: {
       town: 'Illescas',
       province: 'Toledo',
@@ -10570,6 +11113,7 @@ export const Stations = [
   {
     name: 'Humanes',
     code: '35012',
+    coordinates: [40.2558101, -3.8287055],
     location: {
       town: 'Humanes De Madrid',
       province: 'Madrid',
@@ -10624,6 +11168,7 @@ export const Stations = [
   {
     name: 'Torrijos',
     code: '35105',
+    coordinates: [39.979003, -4.283037],
     location: {
       town: 'Torrijos',
       province: 'Toledo',
@@ -10660,6 +11205,7 @@ export const Stations = [
   {
     name: 'Montearagón',
     code: '35109',
+    coordinates: [39.960996, -4.647093],
     location: {
       town: 'Montearagón',
       province: 'Toledo',
@@ -10669,6 +11215,7 @@ export const Stations = [
   {
     name: 'Talavera De La Reina',
     code: '35200',
+    coordinates: [39.970674, -4.826512],
     location: {
       town: 'Talavera De La Reina',
       province: 'Toledo',
@@ -10696,6 +11243,7 @@ export const Stations = [
   {
     name: 'Oropesa De Toledo',
     code: '35203',
+    coordinates: [39.921746, -5.186137],
     location: {
       town: 'Oropesa',
       province: 'Toledo',
@@ -10714,6 +11262,7 @@ export const Stations = [
   {
     name: 'Navalmoral De La Mata',
     code: '35206',
+    coordinates: [39.894913, -5.545607],
     location: {
       town: 'Navalmoral De La Mata',
       province: 'Cáceres',
@@ -10723,6 +11272,7 @@ export const Stations = [
   {
     name: 'Casatejada',
     code: '35207',
+    coordinates: [39.891909, -5.677732],
     location: {
       town: 'Casatejada',
       province: 'Cáceres',
@@ -10750,6 +11300,7 @@ export const Stations = [
   {
     name: 'Mirabel',
     code: '35301',
+    coordinates: [39.866229, -6.228969],
     location: {
       town: 'Mirabel',
       province: 'Cáceres',
@@ -10759,6 +11310,7 @@ export const Stations = [
   {
     name: 'Casas De Millán',
     code: '35302',
+    coordinates: [39.811866, -6.326045],
     location: {
       town: 'Casas De Millán',
       province: 'Cáceres',
@@ -10768,6 +11320,7 @@ export const Stations = [
   {
     name: 'Cañaveral',
     code: '35303',
+    coordinates: [39.789124, -6.375031],
     location: {
       town: 'Cañaveral',
       province: 'Cáceres',
@@ -10804,6 +11357,7 @@ export const Stations = [
   {
     name: 'Cáceres',
     code: '35400',
+    coordinates: [39.461131, -6.385679],
     location: {
       town: 'Cáceres',
       province: 'Cáceres',
@@ -10822,6 +11376,7 @@ export const Stations = [
   {
     name: 'Arroyo - Malpartida',
     code: '35402',
+    coordinates: [39.468078, -6.533634],
     location: {
       town: 'Cáceres',
       province: 'Cáceres',
@@ -10849,6 +11404,7 @@ export const Stations = [
   {
     name: 'San Vicente De Alcántara',
     code: '35405',
+    coordinates: [39.381561, -7.117075],
     location: {
       town: 'San Vicente De Alcántara',
       province: 'Badajoz',
@@ -10858,6 +11414,7 @@ export const Stations = [
   {
     name: 'Valencia De Alcántara',
     code: '35406',
+    coordinates: [39.426928, -7.230688],
     location: {
       town: 'Valencia De Alcántara',
       province: 'Cáceres',
@@ -10984,6 +11541,7 @@ export const Stations = [
   {
     name: 'Mendez Alvaro',
     code: '35701',
+    coordinates: [40.395735, -3.677847],
     otherCodes: ['3586F'],
     location: {
       town: 'Madrid',
@@ -11058,6 +11616,7 @@ export const Stations = [
   {
     name: 'Madrid - Villaverde Alto',
     code: '37001',
+    coordinates: [40.341622, -3.712565],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -11067,6 +11626,7 @@ export const Stations = [
   {
     name: 'Getafe Centro',
     code: '37002',
+    coordinates: [40.309974, -3.733989],
     location: {
       town: 'Getafe',
       province: 'Madrid',
@@ -11130,6 +11690,7 @@ export const Stations = [
   {
     name: 'Margaritas',
     code: '37010',
+    coordinates: [40.323041, -3.727278],
     location: {
       town: 'Getafe',
       province: 'Madrid',
@@ -11139,6 +11700,7 @@ export const Stations = [
   {
     name: 'Getafe S - 3',
     code: '37011',
+    coordinates: [40.288252, -3.737529],
     location: {
       town: 'Getafe',
       province: 'Madrid',
@@ -11148,6 +11710,7 @@ export const Stations = [
   {
     name: 'Parla',
     code: '37012',
+    coordinates: [40.241032, -3.769312],
     location: {
       town: 'Parla',
       province: 'Madrid',
@@ -11265,6 +11828,7 @@ export const Stations = [
   {
     name: 'Ciudad Real',
     code: '37200',
+    coordinates: [38.9853, -3.913633],
     location: {
       town: 'Ciudad Real',
       province: 'Ciudad Real',
@@ -11310,6 +11874,7 @@ export const Stations = [
   {
     name: 'Puertollano',
     code: '37700',
+    coordinates: [38.691415, -4.111612],
     otherCodes: ['37300'],
     location: {
       town: 'Puertollano',
@@ -11329,6 +11894,7 @@ export const Stations = [
   {
     name: 'Brazatortas - Veredas',
     code: '37302',
+    coordinates: [38.668758, -4.316468],
     location: {
       town: 'Brazatortas',
       province: 'Ciudad Real',
@@ -11356,6 +11922,7 @@ export const Stations = [
   {
     name: 'Almadenejos - Almadén',
     code: '37305',
+    coordinates: [38.740578, -4.730387],
     location: {
       town: 'Almadenejos',
       province: 'Ciudad Real',
@@ -11383,6 +11950,7 @@ export const Stations = [
   {
     name: 'Guadalmez - Los Pedroches',
     code: '37308',
+    coordinates: [38.69921, -4.929771],
     location: {
       town: 'Guadalmez',
       province: 'Ciudad Real',
@@ -11401,6 +11969,7 @@ export const Stations = [
   {
     name: 'Cabeza Del Buey',
     code: '37311',
+    coordinates: [38.72389, -5.227067],
     location: {
       town: 'Cabeza Del Buey',
       province: 'Badajoz',
@@ -11410,6 +11979,7 @@ export const Stations = [
   {
     name: 'Almorchón',
     code: '37400',
+    coordinates: [38.696631, -5.290496],
     location: {
       town: 'Cabeza Del Buey',
       province: 'Badajoz',
@@ -11419,6 +11989,7 @@ export const Stations = [
   {
     name: 'Castuera',
     code: '37402',
+    coordinates: [38.735021, -5.541637],
     location: {
       town: 'Castuera',
       province: 'Badajoz',
@@ -11437,6 +12008,7 @@ export const Stations = [
   {
     name: 'Campanario',
     code: '37404',
+    coordinates: [38.853395, -5.641415],
     location: {
       town: 'Campanario',
       province: 'Badajoz',
@@ -11455,6 +12027,7 @@ export const Stations = [
   {
     name: 'Villanueva De La Serena',
     code: '37406',
+    coordinates: [38.96886, -5.7965],
     location: {
       town: 'Villanueva De La Serena',
       province: 'Badajoz',
@@ -11464,6 +12037,7 @@ export const Stations = [
   {
     name: 'Don Benito',
     code: '37407',
+    coordinates: [38.96695, -5.862923],
     location: {
       town: 'Don Benito',
       province: 'Badajoz',
@@ -11482,6 +12056,7 @@ export const Stations = [
   {
     name: 'Valdetorres',
     code: '37409',
+    coordinates: [38.913301, -6.069407],
     location: {
       town: 'Valdetorres',
       province: 'Badajoz',
@@ -11491,6 +12066,7 @@ export const Stations = [
   {
     name: 'Guareña',
     code: '37410',
+    coordinates: [38.896749, -6.128842],
     location: {
       town: 'Guareña',
       province: 'Badajoz',
@@ -11527,6 +12103,7 @@ export const Stations = [
   {
     name: 'Mérida',
     code: '37500',
+    coordinates: [38.921503, -6.343794],
     location: {
       town: 'Mérida',
       province: 'Badajoz',
@@ -11536,6 +12113,7 @@ export const Stations = [
   {
     name: 'Aljucén',
     code: '37600',
+    coordinates: [38.936409, -6.407883],
     location: {
       town: 'Mérida',
       province: 'Badajoz',
@@ -11563,6 +12141,7 @@ export const Stations = [
   {
     name: 'Montijo',
     code: '37603',
+    coordinates: [38.913539, -6.598577],
     location: {
       town: 'Montijo',
       province: 'Badajoz',
@@ -11572,6 +12151,7 @@ export const Stations = [
   {
     name: 'Guadiana',
     code: '37604',
+    coordinates: [38.922099, -6.689998],
     location: {
       town: 'Guadiana Del Caudillo',
       province: 'Badajoz',
@@ -11590,6 +12170,7 @@ export const Stations = [
   {
     name: 'Badajoz',
     code: '37606',
+    coordinates: [38.890696, -6.981753],
     location: {
       town: 'Badajoz',
       province: 'Badajoz',
@@ -11608,6 +12189,7 @@ export const Stations = [
   {
     name: 'Montijo - El Molino',
     code: '37608',
+    coordinates: [38.913973, -6.618281],
     location: {
       town: 'Montijo',
       province: 'Badajoz',
@@ -11617,6 +12199,7 @@ export const Stations = [
   {
     name: 'Garrovilla - Las Vegas',
     code: '37611',
+    coordinates: [38.915763, -6.47408],
     location: {
       town: 'Garrovilla (LA)',
       province: 'Badajoz',
@@ -11626,6 +12209,7 @@ export const Stations = [
   {
     name: 'Villanueva De Córdoba - Los Pedroches',
     code: '37704',
+    coordinates: [38.2554049, -4.570952],
     location: {
       town: 'Villanueva De Córdoba',
       province: 'Córdoba',
@@ -11635,6 +12219,7 @@ export const Stations = [
   {
     name: 'Calamonte',
     code: '40002',
+    coordinates: [38.886931, -6.382965],
     location: {
       town: 'Calamonte',
       province: 'Badajoz',
@@ -11653,6 +12238,7 @@ export const Stations = [
   {
     name: 'Almendralejo',
     code: '40004',
+    coordinates: [38.684662, -6.399815],
     location: {
       town: 'Almendralejo',
       province: 'Badajoz',
@@ -11662,6 +12248,7 @@ export const Stations = [
   {
     name: 'Villafranca De Los Barros',
     code: '40005',
+    coordinates: [38.564402, -6.352048],
     location: {
       town: 'Villafranca De Los Barros',
       province: 'Badajoz',
@@ -11671,6 +12258,7 @@ export const Stations = [
   {
     name: 'Los Santos De Maimona',
     code: '40006',
+    coordinates: [38.449724, -6.361749],
     location: {
       town: 'Santos De Maimona ',
       province: 'Badajoz',
@@ -11680,6 +12268,7 @@ export const Stations = [
   {
     name: 'Zafra Feria',
     code: '40008',
+    coordinates: [38.424403, -6.410084],
     location: {
       town: 'Zafra',
       province: 'Badajoz',
@@ -11689,6 +12278,7 @@ export const Stations = [
   {
     name: 'Zafra',
     code: '40100',
+    coordinates: [38.413635, -6.405083],
     location: {
       town: 'Zafra',
       province: 'Badajoz',
@@ -11725,6 +12315,7 @@ export const Stations = [
   {
     name: 'Llerena',
     code: '40105',
+    coordinates: [38.237, -6.009017],
     location: {
       town: 'Llerena',
       province: 'Badajoz',
@@ -11743,6 +12334,7 @@ export const Stations = [
   {
     name: 'Fuente Del Arco',
     code: '40107',
+    coordinates: [38.16353, -5.900484],
     location: {
       town: 'Fuente Del Arco',
       province: 'Badajoz',
@@ -11752,6 +12344,7 @@ export const Stations = [
   {
     name: 'Guadalcanal',
     code: '40108',
+    coordinates: [38.090197, -5.803388],
     location: {
       town: 'Guadalcanal',
       province: 'Sevilla',
@@ -11779,6 +12372,7 @@ export const Stations = [
   {
     name: 'Cazalla - Constantina',
     code: '40113',
+    coordinates: [37.9328637, -5.704433],
     location: {
       town: 'Constantina',
       province: 'Sevilla',
@@ -11797,6 +12391,7 @@ export const Stations = [
   {
     name: 'Pedroso',
     code: '40115',
+    coordinates: [37.8373919, -5.7624522],
     location: {
       town: 'Pedroso (EL)',
       province: 'Sevilla',
@@ -11815,6 +12410,7 @@ export const Stations = [
   {
     name: 'Villanueva Del Río - Minas',
     code: '40119',
+    coordinates: [37.6617048, -5.7121543],
     location: {
       town: 'Villanueva Del Río Y Minas',
       province: 'Sevilla',
@@ -11833,6 +12429,7 @@ export const Stations = [
   {
     name: 'Tocina',
     code: '40122',
+    coordinates: [37.6093044, -5.7316939],
     location: {
       town: 'Tocina',
       province: 'Sevilla',
@@ -11878,6 +12475,7 @@ export const Stations = [
   {
     name: 'Fregenal De La Sierra',
     code: '42005',
+    coordinates: [38.167613, -6.637909],
     location: {
       town: 'Fregenal De La Sierra',
       province: 'Badajoz',
@@ -11887,6 +12485,7 @@ export const Stations = [
   {
     name: 'Cumbres Mayores',
     code: '42006',
+    coordinates: [38.053126, -6.631553],
     location: {
       town: 'Cumbres Mayores',
       province: 'Huelva',
@@ -11905,6 +12504,7 @@ export const Stations = [
   {
     name: 'Jabugo - Galaroza',
     code: '42008',
+    coordinates: [37.928243, -6.773908],
     location: {
       town: 'Jabugo',
       province: 'Huelva',
@@ -11914,6 +12514,7 @@ export const Stations = [
   {
     name: 'Almonaster - Cortegana',
     code: '42009',
+    coordinates: [37.901174, -6.797372],
     location: {
       town: 'Almonaster La Real',
       province: 'Huelva',
@@ -11932,6 +12533,7 @@ export const Stations = [
   {
     name: 'Valdelamusa',
     code: '42012',
+    coordinates: [37.787111, -6.873729],
     location: {
       town: 'Cortegana',
       province: 'Huelva',
@@ -11941,6 +12543,7 @@ export const Stations = [
   {
     name: 'El Tamujoso',
     code: '42013',
+    coordinates: [37.720339, -6.900554],
     location: {
       town: 'Cerro De Andévalo (EL)',
       province: 'Huelva',
@@ -11959,6 +12562,7 @@ export const Stations = [
   {
     name: 'Calañas',
     code: '42015',
+    coordinates: [37.652007, -6.875841],
     location: {
       town: 'Calañas',
       province: 'Huelva',
@@ -11968,6 +12572,7 @@ export const Stations = [
   {
     name: 'Los Milanos',
     code: '42016',
+    coordinates: [37.586219, -6.919938],
     location: {
       town: 'Calañas',
       province: 'Huelva',
@@ -11977,6 +12582,7 @@ export const Stations = [
   {
     name: 'El Cobujón',
     code: '42018',
+    coordinates: [37.516509, -6.953428],
     location: {
       town: 'Calañas',
       province: 'Huelva',
@@ -11986,6 +12592,7 @@ export const Stations = [
   {
     name: 'Belmonte',
     code: '42019',
+    coordinates: [37.461864, -6.947533],
     location: {
       town: 'Gibraleón',
       province: 'Huelva',
@@ -11995,6 +12602,7 @@ export const Stations = [
   {
     name: 'Gibraleón',
     code: '42020',
+    coordinates: [37.36852, -6.96207],
     location: {
       town: 'Gibraleón',
       province: 'Huelva',
@@ -12123,6 +12731,7 @@ export const Stations = [
   {
     name: 'Benacazón',
     code: '43005',
+    coordinates: [37.3568512, -6.2082011],
     location: {
       town: 'Benacazón',
       province: 'Sevilla',
@@ -12150,6 +12759,7 @@ export const Stations = [
   {
     name: 'Carrión De Los Céspedes',
     code: '43008',
+    coordinates: [37.368955, -6.335088],
     location: {
       town: 'Carrión De Los Céspedes',
       province: 'Sevilla',
@@ -12159,6 +12769,7 @@ export const Stations = [
   {
     name: 'Escacena',
     code: '43009',
+    coordinates: [37.397812, -6.39198],
     location: {
       town: 'Escacena Del Campo',
       province: 'Huelva',
@@ -12168,6 +12779,7 @@ export const Stations = [
   {
     name: 'La Palma Del Condado',
     code: '43011',
+    coordinates: [37.390665, -6.554444],
     location: {
       town: 'Palma Del Condado (LA)',
       province: 'Huelva',
@@ -12177,6 +12789,7 @@ export const Stations = [
   {
     name: 'Villarrasa',
     code: '43012',
+    coordinates: [37.386999, -6.598819],
     location: {
       town: 'Villarrasa',
       province: 'Huelva',
@@ -12195,6 +12808,7 @@ export const Stations = [
   {
     name: 'Niebla',
     code: '43015',
+    coordinates: [37.3587619, -6.6812578],
     location: {
       town: 'Niebla',
       province: 'Huelva',
@@ -12222,6 +12836,7 @@ export const Stations = [
   {
     name: 'Huelva',
     code: '43019',
+    coordinates: [37.2525922, -6.9448154],
     location: {
       town: 'Huelva',
       province: 'Huelva',
@@ -12231,6 +12846,7 @@ export const Stations = [
   {
     name: 'San Juan Del Puerto',
     code: '43021',
+    coordinates: [37.311898, -6.841076],
     location: {
       town: 'San Juan Del Puerto',
       province: 'Huelva',
@@ -12871,6 +13487,7 @@ export const Stations = [
   {
     name: 'Cinco Casas',
     code: '50002',
+    coordinates: [39.169282, -3.232663],
     location: {
       town: 'Alcázar De San Juan',
       province: 'Ciudad Real',
@@ -12889,6 +13506,7 @@ export const Stations = [
   {
     name: 'Manzanares',
     code: '50100',
+    coordinates: [39.005837, -3.370507],
     location: {
       town: 'Manzanares',
       province: 'Ciudad Real',
@@ -12907,6 +13525,7 @@ export const Stations = [
   {
     name: 'Valdepeñas',
     code: '50102',
+    coordinates: [38.762868, -3.39572],
     location: {
       town: 'Valdepeñas',
       province: 'Ciudad Real',
@@ -12916,6 +13535,7 @@ export const Stations = [
   {
     name: 'Santa Cruz De Mudela',
     code: '50200',
+    coordinates: [38.644428, -3.451493],
     location: {
       town: 'Santa Cruz De Mudela',
       province: 'Ciudad Real',
@@ -12934,6 +13554,7 @@ export const Stations = [
   {
     name: 'Almuradiel - Viso Del Marqués',
     code: '50202',
+    coordinates: [38.514267, -3.501935],
     location: {
       town: 'Almuradiel',
       province: 'Ciudad Real',
@@ -12979,6 +13600,7 @@ export const Stations = [
   {
     name: 'Vilches',
     code: '50207',
+    coordinates: [38.215742, -3.517576],
     location: {
       town: 'Vilches',
       province: 'Jaén',
@@ -13006,6 +13628,7 @@ export const Stations = [
   {
     name: 'Linares - Baeza',
     code: '50300',
+    coordinates: [38.068864, -3.589396],
     location: {
       town: 'Linares',
       province: 'Jaén',
@@ -13042,6 +13665,7 @@ export const Stations = [
   {
     name: 'Espeluy',
     code: '50400',
+    coordinates: [38.010247, -3.832726],
     location: {
       town: 'Espelúy',
       province: 'Jaén',
@@ -13060,6 +13684,7 @@ export const Stations = [
   {
     name: 'Andújar',
     code: '50403',
+    coordinates: [38.028225, -4.066036],
     location: {
       town: 'Andújar',
       province: 'Jaén',
@@ -13096,6 +13721,7 @@ export const Stations = [
   {
     name: 'Villa Del Río',
     code: '50407',
+    coordinates: [37.981331, -4.283788],
     location: {
       town: 'Villa Del Río',
       province: 'Córdoba',
@@ -13150,6 +13776,7 @@ export const Stations = [
   {
     name: 'Alcolea De Córdoba (APT)',
     code: '50413',
+    coordinates: [37.922326, -4.694751],
     location: {
       town: 'Córdoba',
       province: 'Córdoba',
@@ -13168,6 +13795,7 @@ export const Stations = [
   {
     name: 'Campus Universitario Rabanales / Córdoba',
     code: '50417',
+    coordinates: [37.91256, -4.72086],
     location: {
       town: 'Córdoba',
       province: 'Córdoba',
@@ -13177,6 +13805,7 @@ export const Stations = [
   {
     name: 'Córdoba - Julio Anguita',
     code: '50500',
+    coordinates: [37.888291, -4.789453],
     location: {
       town: 'Córdoba',
       province: 'Córdoba',
@@ -13186,6 +13815,7 @@ export const Stations = [
   {
     name: 'El Higuerón (APT)',
     code: '50501',
+    coordinates: [37.870271, -4.838942],
     location: {
       town: 'Córdoba',
       province: 'Córdoba',
@@ -13195,6 +13825,7 @@ export const Stations = [
   {
     name: 'Villarrubia De Córdoba',
     code: '50502',
+    coordinates: [37.847574, -4.915339],
     location: {
       town: 'Córdoba',
       province: 'Córdoba',
@@ -13213,6 +13844,7 @@ export const Stations = [
   {
     name: 'Posadas',
     code: '50504',
+    coordinates: [37.803986, -5.106325],
     location: {
       town: 'Posadas',
       province: 'Córdoba',
@@ -13231,6 +13863,7 @@ export const Stations = [
   {
     name: 'Palma Del Río',
     code: '50506',
+    coordinates: [37.718081, -5.29276],
     location: {
       town: 'Palma Del Río',
       province: 'Córdoba',
@@ -13240,6 +13873,7 @@ export const Stations = [
   {
     name: 'Peñaflor',
     code: '50507',
+    coordinates: [37.707502, -5.341609],
     location: {
       town: 'Peñaflor',
       province: 'Sevilla',
@@ -13258,6 +13892,7 @@ export const Stations = [
   {
     name: 'Lora Del Río',
     code: '50600',
+    coordinates: [37.6613212, -5.5295514],
     location: {
       town: 'Lora Del Río',
       province: 'Sevilla',
@@ -13285,6 +13920,7 @@ export const Stations = [
   {
     name: 'Los Rosales',
     code: '50700',
+    coordinates: [37.5899718, -5.7261208],
     location: {
       town: 'Tocina',
       province: 'Sevilla',
@@ -13339,6 +13975,7 @@ export const Stations = [
   {
     name: 'Sevilla - Santa Justa',
     code: '51003',
+    coordinates: [37.3924955, -5.9749269],
     location: {
       town: 'Sevilla',
       province: 'Sevilla',
@@ -13384,6 +14021,7 @@ export const Stations = [
   {
     name: 'Sevilla - San Bernardo',
     code: '51100',
+    coordinates: [37.3777778, -5.9796142],
     location: {
       town: 'Sevilla',
       province: 'Sevilla',
@@ -13411,6 +14049,7 @@ export const Stations = [
   {
     name: 'Dos Hermanas',
     code: '51103',
+    coordinates: [37.2872259, -5.9235322],
     location: {
       town: 'Dos Hermanas',
       province: 'Sevilla',
@@ -13438,6 +14077,7 @@ export const Stations = [
   {
     name: 'Sevilla - Virgen Del Rocío',
     code: '51110',
+    coordinates: [37.3628091, -5.9760105],
     location: {
       town: 'Sevilla',
       province: 'Sevilla',
@@ -13447,6 +14087,7 @@ export const Stations = [
   {
     name: 'Bellavista',
     code: '51111',
+    coordinates: [37.3215188, -5.9641924],
     location: {
       town: 'Sevilla',
       province: 'Sevilla',
@@ -13474,6 +14115,7 @@ export const Stations = [
   {
     name: 'Utrera',
     code: '51200',
+    coordinates: [37.1848178, -5.7907537],
     location: {
       town: 'Utrera',
       province: 'Sevilla',
@@ -13492,6 +14134,7 @@ export const Stations = [
   {
     name: 'Las Cabezas De San Juan',
     code: '51202',
+    coordinates: [37.0194897, -5.94658],
     location: {
       town: 'Cabezas De San Juan (LAS)',
       province: 'Sevilla',
@@ -13501,6 +14144,7 @@ export const Stations = [
   {
     name: 'Lebrija',
     code: '51203',
+    coordinates: [36.9116378, -6.0948487],
     location: {
       town: 'Lebrija',
       province: 'Sevilla',
@@ -13519,6 +14163,7 @@ export const Stations = [
   {
     name: 'Jerez Aeropuerto',
     code: '51205',
+    coordinates: [36.7515886, -6.0659384],
     location: {
       town: 'Jerez De La Frontera',
       province: 'Cádiz',
@@ -13528,6 +14173,7 @@ export const Stations = [
   {
     name: 'Jerez De La Frontera',
     code: '51300',
+    coordinates: [36.680022, -6.1266032],
     location: {
       town: 'Jerez De La Frontera',
       province: 'Cádiz',
@@ -13546,6 +14192,7 @@ export const Stations = [
   {
     name: 'Puerto De Santa María',
     code: '51400',
+    coordinates: [36.6040723, -6.2179261],
     location: {
       town: 'Puerto De Santa María (EL)',
       province: 'Cádiz',
@@ -13555,6 +14202,7 @@ export const Stations = [
   {
     name: 'Puerto Real',
     code: '51401',
+    coordinates: [36.5309155, -6.1853143],
     location: {
       town: 'Puerto Real',
       province: 'Cádiz',
@@ -13573,6 +14221,7 @@ export const Stations = [
   {
     name: 'Segunda Aguada',
     code: '51404',
+    coordinates: [36.5135317, -6.2770128],
     location: {
       town: 'Cádiz',
       province: 'Cádiz',
@@ -13582,6 +14231,7 @@ export const Stations = [
   {
     name: 'Cádiz',
     code: '51405',
+    coordinates: [36.528935, -6.2879716],
     location: {
       town: 'Cádiz',
       province: 'Cádiz',
@@ -13591,6 +14241,7 @@ export const Stations = [
   {
     name: 'San Fernando - Bahía Sur',
     code: '51406',
+    coordinates: [36.4680834, -6.2067676],
     location: {
       town: 'San Fernando',
       province: 'Cádiz',
@@ -13609,6 +14260,7 @@ export const Stations = [
   {
     name: 'Cádiz - Estadio',
     code: '51409',
+    coordinates: [36.5029461, -6.2720644],
     location: {
       town: 'Cádiz',
       province: 'Cádiz',
@@ -13989,6 +14641,7 @@ export const Stations = [
   {
     name: 'Bobadilla',
     code: '54400',
+    coordinates: [37.037073, -4.727942],
     location: {
       town: 'Antequera',
       province: 'Málaga',
@@ -14007,6 +14660,7 @@ export const Stations = [
   {
     name: 'El Chorro',
     code: '54403',
+    coordinates: [36.907335, -4.759258],
     location: {
       town: 'Álora',
       province: 'Málaga',
@@ -14016,6 +14670,7 @@ export const Stations = [
   {
     name: 'Las Mellizas',
     code: '54404',
+    coordinates: [36.873306, -4.719433],
     location: {
       town: 'Álora',
       province: 'Málaga',
@@ -14025,6 +14680,7 @@ export const Stations = [
   {
     name: 'Álora',
     code: '54405',
+    coordinates: [36.8198747, -4.6996105],
     location: {
       town: 'Álora',
       province: 'Málaga',
@@ -14088,6 +14744,7 @@ export const Stations = [
   {
     name: 'Málaga María Zambrano',
     code: '54413',
+    coordinates: [36.7113388, -4.4313888],
     otherCodes: ['99170'],
     location: {
       town: 'Málaga',
@@ -14279,6 +14936,7 @@ export const Stations = [
   {
     name: 'Campillos',
     code: '55001',
+    coordinates: [37.032231, -4.863499],
     location: {
       town: 'Campillos',
       province: 'Málaga',
@@ -14297,6 +14955,7 @@ export const Stations = [
   {
     name: 'Almargen - Cañete La Real',
     code: '55003',
+    coordinates: [37.000985, -5.020111],
     location: {
       town: 'Almargen',
       province: 'Málaga',
@@ -14315,6 +14974,7 @@ export const Stations = [
   {
     name: 'Setenil',
     code: '55005',
+    coordinates: [36.863423, -5.121375],
     location: {
       town: 'Setenil De Las Bodegas',
       province: 'Málaga',
@@ -14333,6 +14993,7 @@ export const Stations = [
   {
     name: 'Ronda',
     code: '55007',
+    coordinates: [36.748401, -5.16197],
     location: {
       town: 'Ronda',
       province: 'Málaga',
@@ -14342,6 +15003,7 @@ export const Stations = [
   {
     name: 'Arriate',
     code: '55008',
+    coordinates: [36.7905949, -5.140757],
     location: {
       town: 'Arriate',
       province: 'Málaga',
@@ -14360,6 +15022,7 @@ export const Stations = [
   {
     name: 'Benaoján - Montejaque',
     code: '55010',
+    coordinates: [36.713753, -5.246366],
     location: {
       town: 'Benaoján',
       province: 'Málaga',
@@ -14369,6 +15032,7 @@ export const Stations = [
   {
     name: 'Jimera De Líbar',
     code: '55011',
+    coordinates: [36.660678, -5.281473],
     location: {
       town: 'Jimera De Líbar',
       province: 'Málaga',
@@ -14378,6 +15042,7 @@ export const Stations = [
   {
     name: 'Cortes De La Frontera',
     code: '55012',
+    coordinates: [36.597364, -5.332784],
     location: {
       town: 'Cortes De La Frontera',
       province: 'Málaga',
@@ -14387,6 +15052,7 @@ export const Stations = [
   {
     name: 'Gaucín',
     code: '55013',
+    coordinates: [36.540372, -5.386825],
     location: {
       town: 'Cortes De La Frontera',
       province: 'Málaga',
@@ -14396,6 +15062,7 @@ export const Stations = [
   {
     name: 'San Pablo',
     code: '55014',
+    coordinates: [36.467952, -5.418921],
     location: {
       town: 'Jimena De La Frontera',
       province: 'Cádiz',
@@ -14405,6 +15072,7 @@ export const Stations = [
   {
     name: 'Jimena De La Frontera',
     code: '55015',
+    coordinates: [36.4242, -5.434113],
     location: {
       town: 'Jimena De La Frontera',
       province: 'Cádiz',
@@ -14423,6 +15091,7 @@ export const Stations = [
   {
     name: 'Almoraima',
     code: '55017',
+    coordinates: [36.27751, -5.430529],
     location: {
       town: 'Castellar De La Frontera',
       province: 'Cádiz',
@@ -14432,6 +15101,7 @@ export const Stations = [
   {
     name: 'San Roque - La Línea',
     code: '55018',
+    coordinates: [36.214482, -5.432399],
     location: {
       town: 'San Roque',
       province: 'Cádiz',
@@ -14441,6 +15111,7 @@ export const Stations = [
   {
     name: 'Los Barrios',
     code: '55019',
+    coordinates: [36.173998, -5.460801],
     location: {
       town: 'Barrios ',
       province: 'Cádiz',
@@ -14450,6 +15121,7 @@ export const Stations = [
   {
     name: 'Algeciras',
     code: '55020',
+    coordinates: [36.126831, -5.451108],
     location: {
       town: 'Algeciras',
       province: 'Cádiz',
@@ -14459,6 +15131,7 @@ export const Stations = [
   {
     name: 'Caudete',
     code: '60901',
+    coordinates: [38.716163, -0.959727],
     otherCodes: ['55555'],
     location: {
       town: 'Caudete',
@@ -14496,6 +15169,7 @@ export const Stations = [
   {
     name: 'Jódar - Úbeda',
     code: '56004',
+    coordinates: [37.913343, -3.34892],
     location: {
       town: 'Jódar',
       province: 'Jaén',
@@ -14541,6 +15215,7 @@ export const Stations = [
   {
     name: 'Cabra Del Santo Cristo Y Alicún',
     code: '56009',
+    coordinates: [37.6567129, -3.262623],
     location: {
       town: 'Cabra Del Santo Cristo',
       province: 'Jaén',
@@ -14577,6 +15252,7 @@ export const Stations = [
   {
     name: 'Moreda',
     code: '56100',
+    coordinates: [37.431216, -3.310516],
     location: {
       town: 'Morelábor',
       province: 'Granada',
@@ -14604,6 +15280,7 @@ export const Stations = [
   {
     name: 'Benalúa De Guadix',
     code: '56103',
+    coordinates: [37.345277, -3.163177],
     location: {
       town: 'Benalúa',
       province: 'Granada',
@@ -14613,6 +15290,7 @@ export const Stations = [
   {
     name: 'Guadix',
     code: '56200',
+    coordinates: [37.316873, -3.127209],
     location: {
       town: 'Guadix',
       province: 'Granada',
@@ -14640,6 +15318,7 @@ export const Stations = [
   {
     name: 'Fiñana',
     code: '56301',
+    coordinates: [37.184647, -2.839757],
     location: {
       town: 'Fiñana',
       province: 'Almería',
@@ -14676,6 +15355,7 @@ export const Stations = [
   {
     name: 'Gérgal',
     code: '56305',
+    coordinates: [37.108847, -2.591556],
     location: {
       town: 'Gérgal',
       province: 'Almería',
@@ -14703,6 +15383,7 @@ export const Stations = [
   {
     name: 'Gádor',
     code: '56308',
+    coordinates: [36.951624, -2.487658],
     location: {
       town: 'Gádor',
       province: 'Almería',
@@ -14721,6 +15402,7 @@ export const Stations = [
   {
     name: 'Huércal - Viator',
     code: '56310',
+    coordinates: [36.885155, -2.436718],
     location: {
       town: 'Huércal De Almería',
       province: 'Almería',
@@ -14730,6 +15412,7 @@ export const Stations = [
   {
     name: 'Almería',
     code: '56312',
+    coordinates: [36.834951, -2.455519],
     location: {
       town: 'Almería',
       province: 'Almería',
@@ -14748,6 +15431,7 @@ export const Stations = [
   {
     name: 'Iznalloz',
     code: '57003',
+    coordinates: [37.395852, -3.527947],
     location: {
       town: 'Iznalloz',
       province: 'Granada',
@@ -14882,6 +15566,7 @@ export const Stations = [
   {
     name: 'Madrid - Puerta de Atocha - Almudena Grandes',
     code: '60000',
+    coordinates: [40.406442, -3.690886],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -14920,6 +15605,7 @@ export const Stations = [
   {
     name: 'Madrid - Villaverde Bajo',
     code: '60100',
+    coordinates: [40.352825, -3.683278],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -15020,6 +15706,7 @@ export const Stations = [
   {
     name: 'Aranjuez',
     code: '60200',
+    coordinates: [40.0350257, -3.6182534],
     location: {
       town: 'Aranjuez',
       province: 'Madrid',
@@ -15038,6 +15725,7 @@ export const Stations = [
   {
     name: 'Castillejo - Añover',
     code: '60202',
+    coordinates: [39.949634, -3.738774],
     location: {
       town: 'Aranjuez',
       province: 'Madrid',
@@ -15047,6 +15735,7 @@ export const Stations = [
   {
     name: 'Villasequilla',
     code: '60203',
+    coordinates: [39.879535, -3.728453],
     location: {
       town: 'Villasequilla',
       province: 'Toledo',
@@ -15074,6 +15763,7 @@ export const Stations = [
   {
     name: 'Tembleque',
     code: '60206',
+    coordinates: [39.722958, -3.497354],
     location: {
       town: 'Tembleque',
       province: 'Toledo',
@@ -15083,6 +15773,7 @@ export const Stations = [
   {
     name: 'El Romeral',
     code: '60207',
+    coordinates: [39.694516, -3.430502],
     location: {
       town: 'Romeral (EL)',
       province: 'Toledo',
@@ -15092,6 +15783,7 @@ export const Stations = [
   {
     name: 'Villacañas',
     code: '60300',
+    coordinates: [39.622698, -3.33051],
     location: {
       town: 'Villacañas',
       province: 'Toledo',
@@ -15101,6 +15793,7 @@ export const Stations = [
   {
     name: 'Quero',
     code: '60301',
+    coordinates: [39.504173, -3.266072],
     location: {
       town: 'Quero',
       province: 'Toledo',
@@ -15110,6 +15803,7 @@ export const Stations = [
   {
     name: 'Alcázar De San Juan',
     code: '60400',
+    coordinates: [39.395628, -3.205744],
     location: {
       town: 'Alcázar De San Juan',
       province: 'Ciudad Real',
@@ -15119,6 +15813,7 @@ export const Stations = [
   {
     name: 'Campo De Criptana',
     code: '60402',
+    coordinates: [39.394343, -3.117746],
     location: {
       town: 'Campo De Criptana',
       province: 'Ciudad Real',
@@ -15155,6 +15850,7 @@ export const Stations = [
   {
     name: 'Socuéllamos',
     code: '60406',
+    coordinates: [39.278776, -2.775571],
     location: {
       town: 'Socuéllamos',
       province: 'Ciudad Real',
@@ -15173,6 +15869,7 @@ export const Stations = [
   {
     name: 'Villarrobledo',
     code: '60500',
+    coordinates: [39.260868, -2.598621],
     location: {
       town: 'Villarrobledo',
       province: 'Albacete',
@@ -15182,6 +15879,7 @@ export const Stations = [
   {
     name: 'Minaya',
     code: '60503',
+    coordinates: [39.240738, -2.348403],
     location: {
       town: 'Minaya',
       province: 'Albacete',
@@ -15191,6 +15889,7 @@ export const Stations = [
   {
     name: 'La Roda De Albacete',
     code: '60505',
+    coordinates: [39.199594, -2.162547],
     location: {
       town: 'Roda (LA)',
       province: 'Albacete',
@@ -15200,6 +15899,7 @@ export const Stations = [
   {
     name: 'La Gineta',
     code: '60507',
+    coordinates: [39.111665, -2.000155],
     location: {
       town: 'Gineta (LA)',
       province: 'Albacete',
@@ -15209,6 +15909,7 @@ export const Stations = [
   {
     name: 'Albacete - Los Llanos',
     code: '60600',
+    coordinates: [38.999384, -1.84845],
     location: {
       town: 'Albacete',
       province: 'Albacete',
@@ -15263,6 +15964,7 @@ export const Stations = [
   {
     name: 'Almansa',
     code: '60800',
+    coordinates: [38.867822, -1.105446],
     location: {
       town: 'Almansa',
       province: 'Albacete',
@@ -15272,6 +15974,7 @@ export const Stations = [
   {
     name: 'La Encina',
     code: '60900',
+    coordinates: [38.765344, -0.954244],
     location: {
       town: 'Villena',
       province: 'Alicante/Alacant',
@@ -15281,6 +15984,7 @@ export const Stations = [
   {
     name: 'Villena',
     code: '60902',
+    coordinates: [38.631738, -0.867689],
     location: {
       town: 'Villena',
       province: 'Alicante/Alacant',
@@ -15299,6 +16003,7 @@ export const Stations = [
   {
     name: 'Sax',
     code: '60904',
+    coordinates: [38.544251, -0.813729],
     location: {
       town: 'Sax',
       province: 'Alicante/Alacant',
@@ -15308,6 +16013,7 @@ export const Stations = [
   {
     name: 'Elda - Petrer',
     code: '60905',
+    coordinates: [38.484879, -0.80109],
     location: {
       town: 'Elda',
       province: 'Alicante/Alacant',
@@ -15326,6 +16032,7 @@ export const Stations = [
   {
     name: 'Novelda - Aspe',
     code: '60907',
+    coordinates: [38.407086, -0.777744],
     location: {
       town: 'Novelda',
       province: 'Alicante/Alacant',
@@ -15362,6 +16069,7 @@ export const Stations = [
   {
     name: 'Alicante/Alacant',
     code: '60911',
+    coordinates: [38.3447127, -0.4955241],
     location: {
       town: 'Alicante/Alacant',
       province: 'Alicante/Alacant',
@@ -15371,6 +16079,7 @@ export const Stations = [
   {
     name: 'Sant Vicent Centre',
     code: '60913',
+    coordinates: [38.3946533, -0.5287247],
     location: {
       town: 'San Vicente Del Raspeig/Sant Vicent Del Raspeig',
       province: 'Alicante/Alacant',
@@ -15380,6 +16089,7 @@ export const Stations = [
   {
     name: 'Universidad De Alicante',
     code: '60914',
+    coordinates: [38.384165, -0.528411],
     location: {
       town: 'Alicante/Alacant',
       province: 'Madrid',
@@ -15425,6 +16135,7 @@ export const Stations = [
   {
     name: 'Hellín',
     code: '61005',
+    coordinates: [38.508776, -1.688437],
     location: {
       town: 'Hellín',
       province: 'Albacete',
@@ -15479,6 +16190,7 @@ export const Stations = [
   {
     name: 'Cieza',
     code: '61012',
+    coordinates: [38.246609, -1.421702],
     location: {
       town: 'Cieza',
       province: 'Murcia',
@@ -15497,6 +16209,7 @@ export const Stations = [
   {
     name: 'Archena - Fortuna',
     code: '61015',
+    coordinates: [38.13132, -1.236037],
     location: {
       town: 'Molina De Segura',
       province: 'Murcia',
@@ -15551,6 +16264,7 @@ export const Stations = [
   {
     name: 'Murcia',
     code: '61200',
+    coordinates: [37.9748243, -1.131508],
     location: {
       town: 'Murcia',
       province: 'Murcia',
@@ -15605,6 +16319,7 @@ export const Stations = [
   {
     name: 'Balsicas - Mar Menor',
     code: '61303',
+    coordinates: [37.81884, -0.950891],
     location: {
       town: 'Torre-Pacheco',
       province: 'Murcia',
@@ -15614,6 +16329,7 @@ export const Stations = [
   {
     name: 'Torre - Pacheco',
     code: '61304',
+    coordinates: [37.746905, -0.967078],
     location: {
       town: 'Torre-Pacheco',
       province: 'Murcia',
@@ -15641,6 +16357,7 @@ export const Stations = [
   {
     name: 'Cartagena',
     code: '61307',
+    coordinates: [37.604967, -0.975122],
     location: {
       town: 'Cartagena',
       province: 'Murcia',
@@ -15650,6 +16367,7 @@ export const Stations = [
   {
     name: 'Beniel',
     code: '62001',
+    coordinates: [38.0448608, -0.9994759],
     location: {
       town: 'Beniel',
       province: 'Murcia',
@@ -15659,6 +16377,7 @@ export const Stations = [
   {
     name: 'Orihuela - Miguel Hernández',
     code: '62002',
+    coordinates: [38.0779321, -0.944606],
     location: {
       town: 'Orihuela',
       province: 'Alicante/Alacant',
@@ -15668,6 +16387,7 @@ export const Stations = [
   {
     name: 'Callosa De Segura',
     code: '62003',
+    coordinates: [38.1227686, -0.8745747],
     location: {
       town: 'Callosa De Segura',
       province: 'Alicante/Alacant',
@@ -15677,6 +16397,7 @@ export const Stations = [
   {
     name: 'Albatera - Catral',
     code: '62100',
+    coordinates: [38.1670209, -0.8380854],
     location: {
       town: 'San Isidro',
       province: 'Alicante/Alacant',
@@ -15686,6 +16407,7 @@ export const Stations = [
   {
     name: 'Crevillent',
     code: '62101',
+    coordinates: [38.2245622, -0.7815283],
     location: {
       town: 'Crevillent',
       province: 'Alicante/Alacant',
@@ -15695,6 +16417,7 @@ export const Stations = [
   {
     name: 'Elche/Elx Carrús',
     code: '62102',
+    coordinates: [38.2689783, -0.7063992],
     location: {
       town: 'Elche/Elx',
       province: 'Alicante/Alacant',
@@ -15704,6 +16427,7 @@ export const Stations = [
   {
     name: 'Elche Parque/Elx Parc',
     code: '62103',
+    coordinates: [38.2717809, -0.6952193],
     location: {
       town: 'Elche/Elx',
       province: 'Alicante/Alacant',
@@ -15713,6 +16437,7 @@ export const Stations = [
   {
     name: 'Torrellano',
     code: '62104',
+    coordinates: [38.2896365, -0.5824572],
     location: {
       town: 'Elche/Elx',
       province: 'Alicante/Alacant',
@@ -15731,6 +16456,7 @@ export const Stations = [
   {
     name: 'Sant Gabriel',
     code: '62109',
+    coordinates: [38.3290647, -0.5086866],
     location: {
       town: 'Alicante/Alacant',
       province: 'Alicante/Alacant',
@@ -15794,6 +16520,7 @@ export const Stations = [
   {
     name: "L'Ènova Manuel",
     code: '64007',
+    coordinates: [39.0500727, -0.4776036],
     location: {
       town: 'Manuel',
       province: null,
@@ -15803,6 +16530,7 @@ export const Stations = [
   {
     name: 'Xàtiva',
     code: '64100',
+    coordinates: [38.992148, -0.5245402],
     location: {
       town: 'Xàtiva',
       province: 'Valencia/València',
@@ -15821,6 +16549,7 @@ export const Stations = [
   {
     name: 'La Pobla Llarga',
     code: '64102',
+    coordinates: [39.0833385, -0.4696592],
     location: {
       town: 'Pobla Llarga (LA)',
       province: 'Valencia/València',
@@ -15830,6 +16559,7 @@ export const Stations = [
   {
     name: 'Carcaixent',
     code: '64103',
+    coordinates: [39.1205251, -0.4544102],
     location: {
       town: 'Carcaixent',
       province: 'Valencia/València',
@@ -15839,6 +16569,7 @@ export const Stations = [
   {
     name: 'Alzira',
     code: '64104',
+    coordinates: [39.1531495, -0.4506011],
     location: {
       town: 'Alzira',
       province: 'Valencia/València',
@@ -15848,6 +16579,7 @@ export const Stations = [
   {
     name: 'Algemesí',
     code: '64105',
+    coordinates: [39.1931484, -0.4409196],
     location: {
       town: 'Algemesí',
       province: 'Valencia/València',
@@ -15857,6 +16589,7 @@ export const Stations = [
   {
     name: 'Benifaió - Almussafes',
     code: '64107',
+    coordinates: [39.2843027, -0.4299537],
     location: {
       town: 'Benifaió',
       province: 'Valencia/València',
@@ -15866,6 +16599,7 @@ export const Stations = [
   {
     name: 'Silla',
     code: '64200',
+    coordinates: [39.3619548, -0.4149813],
     location: {
       town: 'Silla',
       province: 'Valencia/València',
@@ -15875,6 +16609,7 @@ export const Stations = [
   {
     name: 'Catarroja',
     code: '64201',
+    coordinates: [39.4000447, -0.3992195],
     location: {
       town: 'Catarroja',
       province: 'Valencia/València',
@@ -15884,6 +16619,7 @@ export const Stations = [
   {
     name: 'Massanassa',
     code: '64202',
+    coordinates: [39.4091934, -0.3953073],
     location: {
       town: 'Massanassa',
       province: 'Valencia/València',
@@ -15893,6 +16629,7 @@ export const Stations = [
   {
     name: 'Alfafar - Benetússer',
     code: '64203',
+    coordinates: [39.4224232, -0.392605],
     location: {
       town: 'Alfafar',
       province: 'Valencia/València',
@@ -15902,6 +16639,7 @@ export const Stations = [
   {
     name: 'Valencia - Estaciò Del Nord',
     code: '65000',
+    coordinates: [39.4669305, -0.3772239],
     location: {
       town: 'Valencia',
       province: 'Valencia/València',
@@ -15911,6 +16649,7 @@ export const Stations = [
   {
     name: 'Roca - Cúper',
     code: '65001',
+    coordinates: [39.5262094, -0.3238405],
     location: {
       town: 'Meliana',
       province: 'Valencia/València',
@@ -15920,6 +16659,7 @@ export const Stations = [
   {
     name: 'Valencia F.S.L - Hospital La Fe',
     code: '65002',
+    coordinates: [39.4416052, -0.371422],
     location: {
       town: 'Valencia',
       province: 'Valencia/València',
@@ -15929,6 +16669,7 @@ export const Stations = [
   {
     name: 'Valencia - Cabanyal',
     code: '65003',
+    coordinates: [39.4702456, -0.3346772],
     location: {
       town: 'Valencia',
       province: 'Valencia/València',
@@ -15947,6 +16688,7 @@ export const Stations = [
   {
     name: 'Albuixech',
     code: '65005',
+    coordinates: [39.5435233, -0.3205526],
     location: {
       town: 'Albuixech',
       province: 'Valencia/València',
@@ -15956,6 +16698,7 @@ export const Stations = [
   {
     name: 'Massalfassar - Albuixech',
     code: '65006',
+    coordinates: [39.5557532, -0.3183058],
     location: {
       town: 'Massalfassar',
       province: 'Valencia/València',
@@ -15965,6 +16708,7 @@ export const Stations = [
   {
     name: 'El Puig',
     code: '65007',
+    coordinates: [39.588302, -0.3116645],
     location: {
       town: 'Puig De Santa Maria (EL)',
       province: 'Valencia/València',
@@ -15974,6 +16718,7 @@ export const Stations = [
   {
     name: 'Puçol',
     code: '65008',
+    coordinates: [39.6205367, -0.3031085],
     location: {
       town: 'Puçol',
       province: 'Valencia/València',
@@ -16019,6 +16764,7 @@ export const Stations = [
   {
     name: 'Sagunt/Sagunto',
     code: '65200',
+    coordinates: [39.6758025, -0.271542],
     location: {
       town: 'Sagunto/Sagunt',
       province: 'Valencia/València',
@@ -16028,6 +16774,7 @@ export const Stations = [
   {
     name: 'Les Valls',
     code: '65201',
+    coordinates: [39.7193457, -0.2397602],
     location: {
       town: 'Sagunto/Sagunt',
       province: 'Valencia/València',
@@ -16037,6 +16784,7 @@ export const Stations = [
   {
     name: 'Almenara',
     code: '65202',
+    coordinates: [39.7487737, -0.2183811],
     location: {
       town: 'Almenara',
       province: 'Castellón/Castelló',
@@ -16046,6 +16794,7 @@ export const Stations = [
   {
     name: 'La Llosa',
     code: '65203',
+    coordinates: [39.7678109, -0.2029444],
     location: {
       town: 'Llosa (LA)',
       province: 'Castellón/Castelló',
@@ -16055,6 +16804,7 @@ export const Stations = [
   {
     name: 'Chilches',
     code: '65204',
+    coordinates: [39.7826726, -0.1903295],
     location: {
       town: 'Chilches/Xilxes',
       province: 'Castellón/Castelló',
@@ -16064,6 +16814,7 @@ export const Stations = [
   {
     name: 'Moncofa',
     code: '65205',
+    coordinates: [39.8208891, -0.1626965],
     location: {
       town: 'Nules',
       province: 'Castellón/Castelló',
@@ -16073,6 +16824,7 @@ export const Stations = [
   {
     name: 'Nules - La Vilavella',
     code: '65206',
+    coordinates: [39.8532354, -0.1527317],
     location: {
       town: 'Nules',
       province: 'Castellón/Castelló',
@@ -16082,6 +16834,7 @@ export const Stations = [
   {
     name: 'Burriana - Alquerías Niño Perdido',
     code: '65207',
+    coordinates: [39.8965088, -0.1038601],
     location: {
       town: 'Borriana/Burriana',
       province: 'Castellón/Castelló',
@@ -16091,6 +16844,7 @@ export const Stations = [
   {
     name: 'Vila - Real',
     code: '65208',
+    coordinates: [39.9330935, -0.0967681],
     location: {
       town: 'Vila - Real',
       province: 'Castellón/Castelló',
@@ -16100,6 +16854,7 @@ export const Stations = [
   {
     name: 'Almassora/Almazora',
     code: '65209',
+    coordinates: [39.9549079, -0.0767713],
     location: {
       town: 'Almazora/Almassora',
       province: 'Castellón/Castelló',
@@ -16109,6 +16864,7 @@ export const Stations = [
   {
     name: 'Castelló',
     code: '65300',
+    coordinates: [39.9884736, -0.0523456],
     location: {
       town: 'Castellón De La Plana/Castelló De La Plana',
       province: 'Castellón/Castelló',
@@ -16145,6 +16901,7 @@ export const Stations = [
   {
     name: 'Orpesa/Oropesa Del Mar',
     code: '65304',
+    coordinates: [40.092258, 0.139861],
     location: {
       town: 'Oropesa Del Mar/Orpesa',
       province: 'Castellón/Castelló',
@@ -16163,6 +16920,7 @@ export const Stations = [
   {
     name: 'Torreblanca',
     code: '65306',
+    coordinates: [40.212211, 0.198779],
     location: {
       town: 'Torreblanca',
       province: 'Castellón/Castelló',
@@ -16181,6 +16939,7 @@ export const Stations = [
   {
     name: 'Alcalà De Xivert',
     code: '65308',
+    coordinates: [40.30469, 0.228717],
     location: {
       town: 'Alcalà De Xivert',
       province: 'Castellón/Castelló',
@@ -16208,6 +16967,7 @@ export const Stations = [
   {
     name: 'Benicarló - Peñíscola',
     code: '65311',
+    coordinates: [40.427639, 0.415217],
     location: {
       town: 'Benicarló',
       province: 'Castellón/Castelló',
@@ -16217,6 +16977,7 @@ export const Stations = [
   {
     name: 'Vinaròs',
     code: '65312',
+    coordinates: [40.471682, 0.455727],
     location: {
       town: 'Vinaròs',
       province: 'Castellón/Castelló',
@@ -16226,6 +16987,7 @@ export const Stations = [
   {
     name: 'Ulldecona - Alcanar - La Sénia',
     code: '65314',
+    coordinates: [40.5959267, 0.44927448],
     location: {
       town: 'Ulldecona',
       province: 'Tarragona',
@@ -16262,6 +17024,7 @@ export const Stations = [
   {
     name: 'Benicàssim',
     code: '65318',
+    coordinates: [40.0579451, 0.0577646],
     location: {
       town: 'Benicasim/Benicàssim',
       province: 'Castellón/Castelló',
@@ -16271,6 +17034,7 @@ export const Stations = [
   {
     name: 'Tortosa',
     code: '65400',
+    coordinates: [40.807333, 0.5230136],
     location: {
       town: 'Tortosa',
       province: 'Tarragona',
@@ -16280,6 +17044,7 @@ export const Stations = [
   {
     name: 'Camp - Redó',
     code: '65401',
+    coordinates: [40.7591556, 0.55584433],
     location: {
       town: 'Tortosa',
       province: 'Tarragona',
@@ -16289,6 +17054,7 @@ export const Stations = [
   {
     name: "L'Aldea - Amposta",
     code: '65402',
+    coordinates: [40.753564, 0.61430923],
     location: {
       town: "Aldea (L')",
       province: 'Tarragona',
@@ -16298,6 +17064,7 @@ export const Stations = [
   {
     name: 'Camarles - Deltebre',
     code: '65403',
+    coordinates: [40.7747633, 0.67176095],
     location: {
       town: 'Camarles',
       province: 'Tarragona',
@@ -16307,6 +17074,7 @@ export const Stations = [
   {
     name: "L'Ampolla - Perelló - Deltebre",
     code: '65404',
+    coordinates: [40.8119898, 0.70826336],
     location: {
       town: "Ampolla (L')",
       province: 'Tarragona',
@@ -16316,6 +17084,7 @@ export const Stations = [
   {
     name: "L'Ametlla De Mar",
     code: '65405',
+    coordinates: [40.8862, 0.80045321],
     location: {
       town: "Ametlla De Mar (L')",
       province: 'Tarragona',
@@ -16352,6 +17121,7 @@ export const Stations = [
   {
     name: 'Cambrils',
     code: '65422',
+    coordinates: [41.0815642, 1.04603752],
     otherCodes: ['65409'],
     location: {
       town: 'Cambrils',
@@ -16371,6 +17141,7 @@ export const Stations = [
   {
     name: 'Salou - Port Aventura',
     code: '65411',
+    coordinates: [41.0884798, 1.14605195],
     location: {
       town: 'Salou',
       province: 'Tarragona',
@@ -16398,6 +17169,7 @@ export const Stations = [
   {
     name: "L'Hospitalet De L'Infant",
     code: '65420',
+    coordinates: [40.99939, 0.91253887],
     location: {
       town: "Vandellòs I L'Hospitalet De L'Infant",
       province: 'Tarragona',
@@ -16425,6 +17197,7 @@ export const Stations = [
   {
     name: 'Ocaña',
     code: '66002',
+    coordinates: [39.964643, -3.486020],
     location: {
       town: 'Ocaña',
       province: 'Toledo',
@@ -16461,6 +17234,7 @@ export const Stations = [
   {
     name: 'Tarancón',
     code: '66006',
+    coordinates: [40.006467, -3.009725],
     location: {
       town: 'Tarancón',
       province: 'Cuenca',
@@ -16641,6 +17415,7 @@ export const Stations = [
   {
     name: 'Las Cuevas',
     code: '66113',
+    coordinates: [39.619406, -1.284121],
     location: {
       town: 'Utiel',
       province: 'Valencia/València',
@@ -16785,6 +17560,7 @@ export const Stations = [
   {
     name: 'María De Huerva',
     code: '67004',
+    coordinates: [41.539759, -0.998082],
     location: {
       town: 'María De Huerva',
       province: 'Zaragoza',
@@ -16812,6 +17588,7 @@ export const Stations = [
   {
     name: 'Arañales De Muel',
     code: '67007',
+    coordinates: [41.468946, -1.086394],
     location: {
       town: 'Muel',
       province: 'Zaragoza',
@@ -16821,6 +17598,7 @@ export const Stations = [
   {
     name: 'Longares',
     code: '67009',
+    coordinates: [41.404787, -1.158791],
     location: {
       town: 'Longares',
       province: 'Zaragoza',
@@ -16830,6 +17608,7 @@ export const Stations = [
   {
     name: 'Cariñena',
     code: '67010',
+    coordinates: [41.335586, -1.228422],
     location: {
       town: 'Cariñena',
       province: 'Zaragoza',
@@ -16839,6 +17618,7 @@ export const Stations = [
   {
     name: 'Encinacorba',
     code: '67011',
+    coordinates: [41.28865, -1.278534],
     location: {
       town: 'Encinacorba',
       province: 'Zaragoza',
@@ -16848,6 +17628,7 @@ export const Stations = [
   {
     name: 'Villarreal De Huerva',
     code: '67013',
+    coordinates: [41.196498, -1.287096],
     location: {
       town: 'Villarreal De Huerva',
       province: 'Zaragoza',
@@ -16857,6 +17638,7 @@ export const Stations = [
   {
     name: 'Villadoz',
     code: '67014',
+    coordinates: [41.165482, -1.279339],
     location: {
       town: 'Villadoz',
       province: 'Zaragoza',
@@ -16866,6 +17648,7 @@ export const Stations = [
   {
     name: 'Badules',
     code: '67015',
+    coordinates: [41.13951, -1.251572],
     location: {
       town: 'Badules',
       province: 'Zaragoza',
@@ -16875,6 +17658,7 @@ export const Stations = [
   {
     name: 'Villahermosa',
     code: '67016',
+    coordinates: [41.108492, -1.239803],
     location: {
       town: 'Villahermosa Del Campo',
       province: 'Zaragoza',
@@ -16884,6 +17668,7 @@ export const Stations = [
   {
     name: 'Ferreruela',
     code: '67017',
+    coordinates: [41.06387, -1.239384],
     location: {
       town: 'Ferreruela De Huerva',
       province: 'Teruel',
@@ -16893,6 +17678,7 @@ export const Stations = [
   {
     name: 'Cuencabuena',
     code: '67018',
+    coordinates: [41.009293, -1.254641],
     location: {
       town: 'Calamocha',
       province: 'Teruel',
@@ -16902,6 +17688,7 @@ export const Stations = [
   {
     name: 'Lechago',
     code: '67019',
+    coordinates: [40.957681, -1.269087],
     location: {
       town: 'Calamocha',
       province: 'Teruel',
@@ -16911,6 +17698,7 @@ export const Stations = [
   {
     name: 'Navarrete',
     code: '67020',
+    coordinates: [40.936721, -1.261733],
     location: {
       town: 'Calamocha',
       province: 'Teruel',
@@ -16920,6 +17708,7 @@ export const Stations = [
   {
     name: 'Calamocha Nueva',
     code: '67021',
+    coordinates: [40.903864, -1.299841],
     location: {
       town: 'Calamocha',
       province: 'Teruel',
@@ -16929,6 +17718,7 @@ export const Stations = [
   {
     name: 'Caminreal - Fuentes Claras',
     code: '67100',
+    coordinates: [40.85111, -1.33765],
     location: {
       town: 'Caminreal',
       province: 'Teruel',
@@ -16938,6 +17728,7 @@ export const Stations = [
   {
     name: 'Torrijo Del Campo',
     code: '67101',
+    coordinates: [40.826012, -1.340498],
     location: {
       town: 'Torrijo Del Campo',
       province: 'Teruel',
@@ -16947,6 +17738,7 @@ export const Stations = [
   {
     name: 'Monreal Del Campo',
     code: '67113',
+    coordinates: [40.782321, -1.360792],
     otherCodes: ['67102'],
     location: {
       town: 'Monreal Del Campo',
@@ -16957,6 +17749,7 @@ export const Stations = [
   {
     name: 'Villafranca Del Campo',
     code: '67103',
+    coordinates: [40.683827, -1.357927],
     location: {
       town: 'Villafranca Del Campo',
       province: 'Teruel',
@@ -16975,6 +17768,7 @@ export const Stations = [
   {
     name: 'Santa Eulalia Del Campo',
     code: '67105',
+    coordinates: [40.572917, -1.312995],
     location: {
       town: 'Santa Eulalia',
       province: 'Teruel',
@@ -16984,6 +17778,7 @@ export const Stations = [
   {
     name: 'Cella',
     code: '67107',
+    coordinates: [40.455266, -1.244329],
     location: {
       town: 'Cella',
       province: 'Teruel',
@@ -17020,6 +17815,7 @@ export const Stations = [
   {
     name: 'Teruel',
     code: '67200',
+    coordinates: [40.341029, -1.110284],
     location: {
       town: 'Teruel',
       province: 'Teruel',
@@ -17047,6 +17843,7 @@ export const Stations = [
   {
     name: 'Puebla De Valverde',
     code: '67203',
+    coordinates: [40.213424, -0.944674],
     location: {
       town: 'Puebla De Valverde (LA)',
       province: 'Teruel',
@@ -17056,6 +17853,7 @@ export const Stations = [
   {
     name: 'Sarrión',
     code: '67205',
+    coordinates: [40.146339, -0.823631],
     location: {
       town: 'Sarrión',
       province: 'Teruel',
@@ -17065,6 +17863,7 @@ export const Stations = [
   {
     name: 'Mora De Rubielos',
     code: '67206',
+    coordinates: [40.123142, -0.786145],
     location: {
       town: 'Albentosa',
       province: 'Teruel',
@@ -17074,6 +17873,7 @@ export const Stations = [
   {
     name: 'Rubielos De Mora',
     code: '67207',
+    coordinates: [40.118006, -0.773463],
     location: {
       town: 'Rubielos De Mora',
       province: 'Teruel',
@@ -17083,6 +17883,7 @@ export const Stations = [
   {
     name: 'Barracas',
     code: '67208',
+    coordinates: [40.01174, -0.696151],
     location: {
       town: 'Barracas',
       province: 'Castellón/Castelló',
@@ -17146,6 +17947,7 @@ export const Stations = [
   {
     name: 'Segorbe',
     code: '67215',
+    coordinates: [39.8471755, -0.4823544],
     location: {
       town: 'Segorbe',
       province: 'Castellón/Castelló',
@@ -17218,6 +18020,7 @@ export const Stations = [
   {
     name: 'Genovés',
     code: '69001',
+    coordinates: [38.98773, -0.47988],
     location: {
       town: 'Genovés',
       province: 'Valencia/València',
@@ -17227,6 +18030,7 @@ export const Stations = [
   {
     name: 'Benigánim',
     code: '69002',
+    coordinates: [38.938499, -0.453424],
     location: {
       town: 'Benigànim',
       province: 'Valencia/València',
@@ -17236,6 +18040,7 @@ export const Stations = [
   {
     name: 'La Pobla Del Duc',
     code: '69003',
+    coordinates: [38.907606, -0.453386],
     location: {
       town: 'Pobla Del Duc (LA)',
       province: 'Valencia/València',
@@ -17245,6 +18050,7 @@ export const Stations = [
   {
     name: 'Montaverner',
     code: '69004',
+    coordinates: [38.884135, -0.491619],
     location: {
       town: 'Montaverner',
       province: 'Valencia/València',
@@ -17254,6 +18060,7 @@ export const Stations = [
   {
     name: 'Bufali',
     code: '69005',
+    coordinates: [38.867405, -0.510478],
     location: {
       town: 'Bufali',
       province: 'Valencia/València',
@@ -17263,6 +18070,7 @@ export const Stations = [
   {
     name: 'Albaida',
     code: '69006',
+    coordinates: [38.845645, -0.518129],
     location: {
       town: 'Albaida',
       province: 'Valencia/València',
@@ -17272,6 +18080,7 @@ export const Stations = [
   {
     name: 'Agullent',
     code: '69007',
+    coordinates: [38.830569, -0.551183],
     location: {
       town: 'Agullent',
       province: 'Valencia/València',
@@ -17281,6 +18090,7 @@ export const Stations = [
   {
     name: 'Ontinyent',
     code: '69008',
+    coordinates: [38.809692, -0.602457],
     location: {
       town: 'Ontinyent',
       province: 'Valencia/València',
@@ -17290,6 +18100,7 @@ export const Stations = [
   {
     name: 'Agres',
     code: '69009',
+    coordinates: [38.796829, -0.521744],
     location: {
       town: 'Agres',
       province: 'Alicante/Alacant',
@@ -17299,6 +18110,7 @@ export const Stations = [
   {
     name: 'Cocentaina',
     code: '69010',
+    coordinates: [38.740618, -0.446789],
     location: {
       town: 'Cocentaina',
       province: 'Alicante/Alacant',
@@ -17308,6 +18120,7 @@ export const Stations = [
   {
     name: 'Alcoy/Alcoi',
     code: '69011',
+    coordinates: [38.709349, -0.470247],
     location: {
       town: 'Alcoy/Alcoi',
       province: 'Alicante/Alacant',
@@ -17472,6 +18285,7 @@ export const Stations = [
   {
     name: 'Vallecas',
     code: '70005',
+    coordinates: [40.382364, -3.623042],
     otherCodes: ['70001'],
     location: {
       town: 'Madrid',
@@ -17482,6 +18296,7 @@ export const Stations = [
   {
     name: 'Asamblea De Mad. Entrevías',
     code: '70002',
+    coordinates: [40.3818618, -3.6680454],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -17491,6 +18306,7 @@ export const Stations = [
   {
     name: 'El Pozo',
     code: '70003',
+    coordinates: [40.3760377, -3.6561407],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -17509,6 +18325,7 @@ export const Stations = [
   {
     name: 'Vicálvaro',
     code: '70100',
+    coordinates: [40.4012524, -3.595897],
     otherCodes: ['99204'],
     location: {
       town: 'Madrid',
@@ -17519,6 +18336,7 @@ export const Stations = [
   {
     name: 'San Fernando Henares',
     code: '70101',
+    coordinates: [40.4427805, -3.5339866],
     location: {
       town: 'Coslada',
       province: 'Madrid',
@@ -17528,6 +18346,7 @@ export const Stations = [
   {
     name: 'Torrejón De Ardoz',
     code: '70102',
+    coordinates: [40.4547895, -3.47973],
     location: {
       town: 'Torrejón De Ardoz',
       province: 'Madrid',
@@ -17537,6 +18356,7 @@ export const Stations = [
   {
     name: 'Alcalá De Henares',
     code: '70103',
+    coordinates: [40.4890814, -3.3662457],
     otherCodes: ['98103'],
     location: {
       town: 'Alcalá De Henares',
@@ -17547,6 +18367,7 @@ export const Stations = [
   {
     name: 'Meco (APD - CGD)',
     code: '70104',
+    coordinates: [40.5346731, -3.2986806],
     location: {
       town: 'Meco',
       province: 'Madrid',
@@ -17556,6 +18377,7 @@ export const Stations = [
   {
     name: 'Azuqueca',
     code: '70105',
+    coordinates: [40.561077, -3.265397],
     location: {
       town: 'Azuqueca De Henares',
       province: 'Guadalajara',
@@ -17565,6 +18387,7 @@ export const Stations = [
   {
     name: 'Alcalá Henares - Universidad (APD)',
     code: '70107',
+    coordinates: [40.5054303, -3.3353258],
     location: {
       town: 'Alcalá De Henares',
       province: 'Madrid',
@@ -17574,6 +18397,7 @@ export const Stations = [
   {
     name: 'Coslada (APD)',
     code: '70108',
+    coordinates: [40.423237, -3.5611109],
     location: {
       town: 'Coslada',
       province: 'Madrid',
@@ -17583,6 +18407,7 @@ export const Stations = [
   {
     name: 'Santa Eugenia',
     code: '70109',
+    coordinates: [40.3869545, -3.6089855],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -17592,6 +18417,7 @@ export const Stations = [
   {
     name: 'La Garena',
     code: '70111',
+    coordinates: [40.4805448, -3.3930055],
     location: {
       town: 'Alcalá De Henares',
       province: 'Madrid',
@@ -17601,6 +18427,7 @@ export const Stations = [
   {
     name: 'Soto Del Henares',
     code: '70112',
+    coordinates: [40.463964, -3.4414076],
     location: {
       town: 'Yunquera De Henares',
       province: 'Madrid',
@@ -17610,6 +18437,7 @@ export const Stations = [
   {
     name: 'Guadalajara',
     code: '70200',
+    coordinates: [40.6441928, -3.1822602],
     location: {
       town: 'Guadalajara',
       province: 'Guadalajara',
@@ -17628,6 +18456,7 @@ export const Stations = [
   {
     name: 'Yunquera De Henares',
     code: '70202',
+    coordinates: [40.747013, -3.163226],
     location: {
       town: 'Yunquera De Henares',
       province: 'Guadalajara',
@@ -17646,6 +18475,7 @@ export const Stations = [
   {
     name: 'Humanes De Mohernando',
     code: '70204',
+    coordinates: [40.831273, -3.13886],
     location: {
       town: 'Humanes',
       province: 'Guadalajara',
@@ -17673,6 +18503,7 @@ export const Stations = [
   {
     name: 'Espinosa De Henares',
     code: '70207',
+    coordinates: [40.909686, -3.073157],
     location: {
       town: 'Copernal',
       province: 'Guadalajara',
@@ -17682,6 +18513,7 @@ export const Stations = [
   {
     name: 'Carrascosa De Henares',
     code: '70208',
+    coordinates: [40.90598, -3.014352],
     location: {
       town: 'Espinosa De Henares',
       province: 'Guadalajara',
@@ -17691,6 +18523,7 @@ export const Stations = [
   {
     name: 'Jadraque',
     code: '70209',
+    coordinates: [40.930229, -2.935935],
     location: {
       town: 'Jadraque',
       province: 'Guadalajara',
@@ -17700,6 +18533,7 @@ export const Stations = [
   {
     name: 'Matillas',
     code: '70210',
+    coordinates: [40.953808, -2.84326],
     location: {
       town: 'Matillas',
       province: 'Guadalajara',
@@ -17709,6 +18543,7 @@ export const Stations = [
   {
     name: 'Baides',
     code: '70300',
+    coordinates: [41.004864, -2.785635],
     location: {
       town: 'Baides',
       province: 'Guadalajara',
@@ -17727,6 +18562,7 @@ export const Stations = [
   {
     name: 'Siguenza',
     code: '70302',
+    coordinates: [41.071417, -2.646407],
     location: {
       town: 'Sigüenza',
       province: 'Guadalajara',
@@ -17754,6 +18590,7 @@ export const Stations = [
   {
     name: 'Torralba',
     code: '70400',
+    coordinates: [41.136617, -2.492952],
     location: {
       town: 'Medinaceli',
       province: 'Soria',
@@ -17763,6 +18600,7 @@ export const Stations = [
   {
     name: 'Medinaceli',
     code: '70401',
+    coordinates: [41.165207, -2.421241],
     location: {
       town: 'Medinaceli',
       province: 'Soria',
@@ -17781,6 +18619,7 @@ export const Stations = [
   {
     name: 'Arcos De Jalón',
     code: '70403',
+    coordinates: [41.215854, -2.278998],
     location: {
       town: 'Arcos De Jalón',
       province: 'Soria',
@@ -17790,6 +18629,7 @@ export const Stations = [
   {
     name: 'Santa María De Huerta',
     code: '70404',
+    coordinates: [41.264421, -2.177525],
     location: {
       town: 'Santa María De Huerta',
       province: 'Soria',
@@ -17799,6 +18639,7 @@ export const Stations = [
   {
     name: 'Monreal De Ariza',
     code: '70405',
+    coordinates: [41.298767, -2.110448],
     location: {
       town: 'Monreal De Ariza',
       province: 'Zaragoza',
@@ -17808,6 +18649,7 @@ export const Stations = [
   {
     name: 'Ariza',
     code: '70500',
+    coordinates: [41.3098, -2.059411],
     location: {
       town: 'Ariza',
       province: 'Zaragoza',
@@ -17817,6 +18659,7 @@ export const Stations = [
   {
     name: 'Cetina',
     code: '70501',
+    coordinates: [41.295978, -1.961811],
     location: {
       town: 'Cetina',
       province: 'Zaragoza',
@@ -17826,6 +18669,7 @@ export const Stations = [
   {
     name: 'Alhama De Aragón',
     code: '70502',
+    coordinates: [41.294398, -1.904454],
     location: {
       town: 'Alhama De Aragón',
       province: 'Zaragoza',
@@ -17835,6 +18679,7 @@ export const Stations = [
   {
     name: 'Bubierca',
     code: '70503',
+    coordinates: [41.31719, -1.855198],
     location: {
       town: 'Bubierca',
       province: 'Zaragoza',
@@ -17844,6 +18689,7 @@ export const Stations = [
   {
     name: 'Ateca',
     code: '70504',
+    coordinates: [41.324659, -1.785268],
     location: {
       town: 'Ateca',
       province: 'Zaragoza',
@@ -17853,6 +18699,7 @@ export const Stations = [
   {
     name: 'Terrer',
     code: '70505',
+    coordinates: [41.322218, -1.709254],
     location: {
       town: 'Terrer',
       province: 'Zaragoza',
@@ -17862,6 +18709,7 @@ export const Stations = [
   {
     name: 'Calatayud',
     code: '70600',
+    coordinates: [41.346692, -1.63868],
     location: {
       town: 'Calatayud',
       province: 'Zaragoza',
@@ -17880,6 +18728,7 @@ export const Stations = [
   {
     name: 'Embid De Jalón',
     code: '70602',
+    coordinates: [41.421676, -1.592127],
     location: {
       town: 'Calatayud',
       province: 'Zaragoza',
@@ -17889,6 +18738,7 @@ export const Stations = [
   {
     name: 'Paracuellos - Sabiñán',
     code: '70603',
+    coordinates: [41.42931, -1.567483],
     location: {
       town: 'Paracuellos De La Ribera',
       province: 'Zaragoza',
@@ -17898,6 +18748,7 @@ export const Stations = [
   {
     name: 'Sabiñán',
     code: '70604',
+    coordinates: [41.443981, -1.571474],
     location: {
       town: 'Sabiñán',
       province: 'Zaragoza',
@@ -17907,6 +18758,7 @@ export const Stations = [
   {
     name: 'Morés',
     code: '70605',
+    coordinates: [41.478667, -1.566238],
     location: {
       town: 'Morés',
       province: 'Zaragoza',
@@ -17916,6 +18768,7 @@ export const Stations = [
   {
     name: 'Purroy',
     code: '70606',
+    coordinates: [41.477236, -1.540446],
     location: {
       town: 'Morés',
       province: 'Zaragoza',
@@ -17925,6 +18778,7 @@ export const Stations = [
   {
     name: 'Morata De Jalón',
     code: '70607',
+    coordinates: [41.475467, -1.479721],
     location: {
       town: 'Morata De Jalón',
       province: 'Zaragoza',
@@ -17934,6 +18788,7 @@ export const Stations = [
   {
     name: 'Ricla - La Almunia',
     code: '70700',
+    coordinates: [41.501394, -1.40345],
     location: {
       town: 'Ricla',
       province: 'Zaragoza',
@@ -17943,6 +18798,7 @@ export const Stations = [
   {
     name: 'Calatorao',
     code: '70701',
+    coordinates: [41.528692, -1.360545],
     location: {
       town: 'Calatorao',
       province: 'Zaragoza',
@@ -17952,6 +18808,7 @@ export const Stations = [
   {
     name: 'Salillas De Jalón',
     code: '70702',
+    coordinates: [41.56794, -1.325848],
     location: {
       town: 'Salillas De Jalón',
       province: 'Zaragoza',
@@ -17961,6 +18818,7 @@ export const Stations = [
   {
     name: 'Épila',
     code: '70703',
+    coordinates: [41.60933, -1.301043],
     location: {
       town: 'Épila',
       province: 'Zaragoza',
@@ -17970,6 +18828,7 @@ export const Stations = [
   {
     name: 'Rueda De Jalón - Lumpiaque',
     code: '70704',
+    coordinates: [41.638892, -1.281667],
     location: {
       town: 'Rueda De Jalón',
       province: 'Zaragoza',
@@ -17979,6 +18838,7 @@ export const Stations = [
   {
     name: 'Plasencia De Jalón',
     code: '70705',
+    coordinates: [41.68935, -1.234237],
     location: {
       town: 'Plasencia De Jalón',
       province: 'Zaragoza',
@@ -17988,6 +18848,7 @@ export const Stations = [
   {
     name: 'Grisén',
     code: '70706',
+    coordinates: [41.745261, -1.165924],
     location: {
       town: 'Grisén',
       province: 'Zaragoza',
@@ -18015,6 +18876,7 @@ export const Stations = [
   {
     name: 'Casetas',
     code: '70800',
+    coordinates: [41.7226479, -1.0201916],
     location: {
       town: 'Zaragoza',
       province: 'Zaragoza',
@@ -18024,6 +18886,7 @@ export const Stations = [
   {
     name: 'Utebo',
     code: '70801',
+    coordinates: [41.7108644, -0.9985828],
     location: {
       town: 'Utebo',
       province: 'Zaragoza',
@@ -18042,6 +18905,7 @@ export const Stations = [
   {
     name: 'Zaragoza Portillo',
     code: '70806',
+    coordinates: [41.6527361, -0.8958759],
     location: {
       town: 'Zaragoza',
       province: 'Zaragoza',
@@ -18051,6 +18915,7 @@ export const Stations = [
   {
     name: 'Zaragoza Goya',
     code: '70807',
+    coordinates: [41.6438779, -0.8912574],
     location: {
       town: 'Zaragoza',
       province: 'Zaragoza',
@@ -18079,6 +18944,7 @@ export const Stations = [
   {
     name: 'Zaragoza Miraflores',
     code: '71100',
+    coordinates: [41.6334311, -0.8681653],
     location: {
       town: 'Zaragoza',
       province: 'Zaragoza',
@@ -18106,6 +18972,7 @@ export const Stations = [
   {
     name: 'Fuentes De Ebro',
     code: '71103',
+    coordinates: [41.515065, -0.618625],
     location: {
       town: 'Fuentes De Ebro',
       province: 'Zaragoza',
@@ -18124,6 +18991,7 @@ export const Stations = [
   {
     name: 'Quinto',
     code: '71105',
+    coordinates: [41.419528, -0.490673],
     location: {
       town: 'Quinto',
       province: 'Zaragoza',
@@ -18142,6 +19010,7 @@ export const Stations = [
   {
     name: 'La Zaida - Sástago',
     code: '71108',
+    coordinates: [41.320542, -0.427115],
     location: {
       town: 'Zaida (LA)',
       province: 'Zaragoza',
@@ -18160,6 +19029,7 @@ export const Stations = [
   {
     name: 'La Puebla De Híjar',
     code: '71200',
+    coordinates: [41.2244, -0.438595],
     location: {
       town: 'Puebla De Híjar (LA)',
       province: 'Zaragoza',
@@ -18169,6 +19039,7 @@ export const Stations = [
   {
     name: 'Samper',
     code: '71201',
+    coordinates: [41.182183, -0.368761],
     location: {
       town: 'Samper De Calanda',
       province: 'Zaragoza',
@@ -18196,6 +19067,7 @@ export const Stations = [
   {
     name: 'Caspe',
     code: '71204',
+    coordinates: [41.239738, -0.042701],
     location: {
       town: 'Caspe',
       province: 'Zaragoza',
@@ -18205,6 +19077,7 @@ export const Stations = [
   {
     name: 'Val De Pilas',
     code: '71205',
+    coordinates: [41.230056, 0.070145],
     location: {
       town: 'Caspe',
       province: 'Zaragoza',
@@ -18214,6 +19087,7 @@ export const Stations = [
   {
     name: 'Fabara',
     code: '71206',
+    coordinates: [41.234405, 0.143284],
     location: {
       town: 'Fabara',
       province: 'Zaragoza',
@@ -18223,6 +19097,7 @@ export const Stations = [
   {
     name: 'Nonaspe',
     code: '71207',
+    coordinates: [41.213788, 0.242472],
     location: {
       town: 'Nonaspe',
       province: 'Zaragoza',
@@ -18232,6 +19107,7 @@ export const Stations = [
   {
     name: 'Faió - La Pobla De Massaluca (FAYÓN)',
     code: '71208',
+    coordinates: [41.2250555, 0.35110259],
     location: {
       town: 'Pobla De Massaluca (LA)',
       province: 'Zaragoza',
@@ -18241,6 +19117,7 @@ export const Stations = [
   {
     name: "Riba - Roja D'Ebre",
     code: '71209',
+    coordinates: [41.2485594, 0.48103178],
     location: {
       town: "Riba - Roja D'Ebre",
       province: 'Tarragona',
@@ -18250,6 +19127,7 @@ export const Stations = [
   {
     name: 'Flix',
     code: '71210',
+    coordinates: [41.2293651, 0.54010012],
     location: {
       town: 'Flix',
       province: 'Tarragona',
@@ -18259,6 +19137,7 @@ export const Stations = [
   {
     name: 'Ascó',
     code: '71211',
+    coordinates: [41.1823727, 0.56902524],
     location: {
       town: 'Ascó',
       province: 'Tarragona',
@@ -18277,6 +19156,7 @@ export const Stations = [
   {
     name: 'Móra La Nova',
     code: '71300',
+    coordinates: [41.1065823, 0.65321819],
     location: {
       town: 'Móra La Nova',
       province: 'Tarragona',
@@ -18295,6 +19175,7 @@ export const Stations = [
   {
     name: 'Capçanes',
     code: '71302',
+    coordinates: [41.1020902, 0.78036099],
     location: {
       town: 'Capçanes',
       province: 'Tarragona',
@@ -18304,6 +19185,7 @@ export const Stations = [
   {
     name: 'Marçà - Falset',
     code: '71303',
+    coordinates: [41.1309421, 0.81041774],
     location: {
       town: 'Marçà',
       province: 'Tarragona',
@@ -18313,6 +19195,7 @@ export const Stations = [
   {
     name: 'Pradell',
     code: '71304',
+    coordinates: [41.1333595, 0.85865032],
     location: {
       town: 'Pradell De La Teixeta',
       province: 'Tarragona',
@@ -18322,6 +19205,7 @@ export const Stations = [
   {
     name: "Duesaigües - L'Argentera",
     code: '71305',
+    coordinates: [41.1436928, 0.92087096],
     location: {
       town: "Argentera (L')",
       province: 'Tarragona',
@@ -18331,6 +19215,7 @@ export const Stations = [
   {
     name: 'Riudecanyes - Botarell',
     code: '71306',
+    coordinates: [41.1400577, 0.97574775],
     location: {
       town: 'Riudecanyes',
       province: 'Tarragona',
@@ -18340,6 +19225,7 @@ export const Stations = [
   {
     name: 'Les Borges Del Camp',
     code: '71307',
+    coordinates: [41.1665064, 1.0221323],
     location: {
       town: 'Borges Del Camp (LES)',
       province: 'Tarragona',
@@ -18349,6 +19235,7 @@ export const Stations = [
   {
     name: 'Reus',
     code: '71400',
+    coordinates: [41.1605229, 1.10008978],
     location: {
       town: 'Reus',
       province: 'Tarragona',
@@ -18358,6 +19245,7 @@ export const Stations = [
   {
     name: 'Vila - Seca',
     code: '71401',
+    coordinates: [41.1128193, 1.15037877],
     location: {
       town: 'Vila - Seca',
       province: 'Tarragona',
@@ -18376,6 +19264,7 @@ export const Stations = [
   {
     name: 'Tarragona',
     code: '71500',
+    coordinates: [41.1115636, 1.25322776],
     location: {
       town: 'Tarragona',
       province: 'Tarragona',
@@ -18385,6 +19274,7 @@ export const Stations = [
   {
     name: 'Altafulla - Tamarit',
     code: '71502',
+    coordinates: [41.1366479, 1.37341488],
     location: {
       town: 'Tarragona',
       province: 'Tarragona',
@@ -18394,6 +19284,7 @@ export const Stations = [
   {
     name: 'Torredembarra',
     code: '71503',
+    coordinates: [41.1427923, 1.40578377],
     location: {
       town: 'Torredembarra',
       province: 'Tarragona',
@@ -18403,6 +19294,7 @@ export const Stations = [
   {
     name: 'Sant Vicenç De Calders',
     code: '71600',
+    coordinates: [41.1862102, 1.52480358],
     location: {
       town: 'Vendrell (EL)',
       province: 'Tarragona',
@@ -18448,6 +19340,7 @@ export const Stations = [
   {
     name: 'Vilanova I La Geltrú',
     code: '71700',
+    coordinates: [41.2203207, 1.73077249],
     location: {
       town: 'Vilanova I La Geltrú',
       province: 'Barcelona',
@@ -18538,6 +19431,7 @@ export const Stations = [
   {
     name: 'Barcelona - Sants',
     code: '71801',
+    coordinates: [41.3798632, 2.14101688],
     location: {
       town: 'Barcelona',
       province: 'Barcelona',
@@ -18547,6 +19441,7 @@ export const Stations = [
   {
     name: 'Barcelona - Passeig De Gracia',
     code: '71802',
+    coordinates: [41.3920862, 2.16533862],
     location: {
       town: 'Barcelona',
       province: 'Barcelona',
@@ -18647,6 +19542,7 @@ export const Stations = [
   {
     name: 'Roda De Mar',
     code: '72101',
+    coordinates: [41.1864204, 1.45520767],
     location: {
       town: 'Roda De Barà',
       province: 'Tarragona',
@@ -18800,6 +19696,7 @@ export const Stations = [
   {
     name: 'El Prat Aeroport',
     code: '72400',
+    coordinates: [41.303874, 2.072473],
     location: {
       town: 'Prat De Llobregat (EL)',
       province: 'Barcelona',
@@ -18845,6 +19742,7 @@ export const Stations = [
   {
     name: 'Puigverd De Lleida - Artesa De Lleida',
     code: '73001',
+    coordinates: [41.5537015, 0.73342706],
     location: {
       town: 'Puigverd De Lleida',
       province: 'Lleida',
@@ -18854,6 +19752,7 @@ export const Stations = [
   {
     name: 'Juneda',
     code: '73002',
+    coordinates: [41.5439328, 0.82554185],
     location: {
       town: 'Juneda',
       province: 'Lleida',
@@ -18863,6 +19762,7 @@ export const Stations = [
   {
     name: 'Les Borges Blanques',
     code: '73003',
+    coordinates: [41.5213973, 0.87791022],
     location: {
       town: 'Borges Blanques (LES)',
       province: 'Lleida',
@@ -18872,6 +19772,7 @@ export const Stations = [
   {
     name: 'La Floresta',
     code: '73004',
+    coordinates: [41.5042013, 0.924432],
     location: {
       town: 'Floresta (LA)',
       province: 'Lleida',
@@ -18881,6 +19782,7 @@ export const Stations = [
   {
     name: 'Vinaixa',
     code: '73005',
+    coordinates: [41.425141, 0.9703737],
     location: {
       town: 'Vinaixa',
       province: 'Lleida',
@@ -18890,6 +19792,7 @@ export const Stations = [
   {
     name: 'Vimbodí',
     code: '73006',
+    coordinates: [41.4027277, 1.04603327],
     location: {
       town: 'Vimbodí I Poblet',
       province: 'Tarragona',
@@ -18899,6 +19802,7 @@ export const Stations = [
   {
     name: "L'Espluga De Francolí",
     code: '73007',
+    coordinates: [41.4006616, 1.10336094],
     location: {
       town: "Espluga De Francolí (L')",
       province: 'Tarragona',
@@ -18908,6 +19812,7 @@ export const Stations = [
   {
     name: 'Montblanc',
     code: '73008',
+    coordinates: [41.3766254, 1.16554869],
     location: {
       town: 'Montblanc',
       province: 'Tarragona',
@@ -18917,6 +19822,7 @@ export const Stations = [
   {
     name: 'Vilaverd',
     code: '73009',
+    coordinates: [41.3376633, 1.17653235],
     location: {
       town: 'Vilaverd',
       province: 'Tarragona',
@@ -18926,6 +19832,7 @@ export const Stations = [
   {
     name: 'La Riba',
     code: '73010',
+    coordinates: [41.3184926, 1.1813126],
     location: {
       town: 'Riba (LA)',
       province: 'Tarragona',
@@ -18935,6 +19842,7 @@ export const Stations = [
   {
     name: 'La Plana - Picamoixons',
     code: '73100',
+    coordinates: [41.3061987, 1.19488293],
     location: {
       town: 'Valls',
       province: 'Tarragona',
@@ -18944,6 +19852,7 @@ export const Stations = [
   {
     name: 'Alcover',
     code: '73101',
+    coordinates: [41.2616066, 1.17416002],
     location: {
       town: 'Alcover',
       province: 'Tarragona',
@@ -18953,6 +19862,7 @@ export const Stations = [
   {
     name: 'La Selva Del Camp',
     code: '73102',
+    coordinates: [41.2111544, 1.14396003],
     location: {
       town: 'Selva Del Camp (LA)',
       province: 'Tarragona',
@@ -18980,6 +19890,7 @@ export const Stations = [
   {
     name: 'Huesca',
     code: '74200',
+    coordinates: [42.133594, -0.409745],
     location: {
       town: 'Huesca',
       province: 'Huesca',
@@ -18998,6 +19909,7 @@ export const Stations = [
   {
     name: 'Ayerbe',
     code: '74204',
+    coordinates: [42.27561, -0.682569],
     location: {
       town: 'Ayerbe',
       province: 'Huesca',
@@ -19016,6 +19928,7 @@ export const Stations = [
   {
     name: 'Riglos',
     code: '74206',
+    coordinates: [42.344756, -0.731599],
     location: {
       town: 'Peñas De Riglos (LAS)',
       province: 'Huesca',
@@ -19025,6 +19938,7 @@ export const Stations = [
   {
     name: 'Santa María Y La Peña',
     code: '74207',
+    coordinates: [42.38039, -0.695647],
     location: {
       town: 'Peñas De Riglos (LAS)',
       province: 'Huesca',
@@ -19034,6 +19948,7 @@ export const Stations = [
   {
     name: 'Anzánigo',
     code: '74208',
+    coordinates: [42.403289, -0.643344],
     location: {
       town: 'Jaca',
       province: 'Huesca',
@@ -19043,6 +19958,7 @@ export const Stations = [
   {
     name: 'Caldearenas - Aquilué',
     code: '74209',
+    coordinates: [42.397973, -0.499309],
     location: {
       town: 'Caldearenas',
       province: 'Huesca',
@@ -19061,6 +19977,7 @@ export const Stations = [
   {
     name: 'Sabiñánigo',
     code: '74211',
+    coordinates: [42.520446, -0.373085],
     location: {
       town: 'Sabiñánigo',
       province: 'Huesca',
@@ -19079,6 +19996,7 @@ export const Stations = [
   {
     name: 'Jaca',
     code: '74213',
+    coordinates: [42.578303, -0.539231],
     location: {
       town: 'Jaca',
       province: 'Huesca',
@@ -19088,6 +20006,7 @@ export const Stations = [
   {
     name: 'Castiello - Pueblo',
     code: '74214',
+    coordinates: [42.62811, -0.546291],
     location: {
       town: 'Castiello De Jaca',
       province: 'Huesca',
@@ -19106,6 +20025,7 @@ export const Stations = [
   {
     name: 'Villanúa - Letranz',
     code: '74216',
+    coordinates: [42.688745, -0.52346],
     location: {
       town: 'Villanúa',
       province: 'Huesca',
@@ -19115,6 +20035,7 @@ export const Stations = [
   {
     name: 'Canfranc',
     code: '74217',
+    coordinates: [42.751471, -0.514641],
     location: {
       town: 'Canfranc',
       province: 'Huesca',
@@ -19124,6 +20045,7 @@ export const Stations = [
   {
     name: 'Alcoletge',
     code: '75101',
+    coordinates: [41.654267, 0.685707],
     location: {
       town: 'Alcoletge',
       province: 'Lleida',
@@ -19133,6 +20055,7 @@ export const Stations = [
   {
     name: 'Vilanova De La Barca',
     code: '75102',
+    coordinates: [41.687381, 0.727898],
     location: {
       town: 'Vilanova De La Barca',
       province: 'Lleida',
@@ -19142,6 +20065,7 @@ export const Stations = [
   {
     name: 'Térmens',
     code: '75103',
+    coordinates: [41.716525, 0.763046],
     location: {
       town: 'Térmens',
       province: 'Lleida',
@@ -19151,6 +20075,7 @@ export const Stations = [
   {
     name: 'Vallfogona De Balaguer',
     code: '75104',
+    coordinates: [41.755751, 0.805612],
     location: {
       town: 'Vallfogona De Balaguer',
       province: 'Lleida',
@@ -19160,6 +20085,7 @@ export const Stations = [
   {
     name: 'Balaguer',
     code: '75105',
+    coordinates: [41.789333, 0.81475],
     location: {
       town: 'Balaguer',
       province: 'Lleida',
@@ -19169,6 +20095,7 @@ export const Stations = [
   {
     name: 'Gerb',
     code: '75106',
+    coordinates: [41.823329, 0.812023],
     location: {
       town: 'Os De Balaguer',
       province: 'Lleida',
@@ -19178,6 +20105,7 @@ export const Stations = [
   {
     name: 'Sant Llorenç De Montgai',
     code: '75107',
+    coordinates: [41.866409, 0.832424],
     location: {
       town: 'Camarasa',
       province: 'Lleida',
@@ -19187,6 +20115,7 @@ export const Stations = [
   {
     name: 'Vilanova De La Sal',
     code: '75108',
+    coordinates: [41.912066, 0.830305],
     location: {
       town: 'Avellanes I Santa Linya (LES)',
       province: 'Lleida',
@@ -19196,6 +20125,7 @@ export const Stations = [
   {
     name: 'Santa Liña',
     code: '75109',
+    coordinates: [41.931776, 0.852433],
     location: {
       town: 'Avellanes I Santa Linya (LES)',
       province: 'Lleida',
@@ -19205,6 +20135,7 @@ export const Stations = [
   {
     name: 'Ager',
     code: '75110',
+    coordinates: [42.006739, 0.851617],
     location: {
       town: 'Àger',
       province: 'Lleida',
@@ -19214,6 +20145,7 @@ export const Stations = [
   {
     name: 'Cellers - Llimiana',
     code: '75111',
+    coordinates: [42.058699, 0.882868],
     location: {
       town: 'Castell De Mur',
       province: 'Lleida',
@@ -19223,6 +20155,7 @@ export const Stations = [
   {
     name: 'Guardia De Tremp',
     code: '75112',
+    coordinates: [42.101419, 0.888047],
     location: {
       town: 'Sant Esteve De La Sarga',
       province: 'Lleida',
@@ -19232,6 +20165,7 @@ export const Stations = [
   {
     name: 'Palau - Puigcercos',
     code: '75113',
+    coordinates: [42.146955, 0.892441],
     location: {
       town: 'Tremp',
       province: 'Lleida',
@@ -19241,6 +20175,7 @@ export const Stations = [
   {
     name: 'Tremp',
     code: '75114',
+    coordinates: [42.167364, 0.891137],
     location: {
       town: 'Tremp',
       province: 'Lleida',
@@ -19250,6 +20185,7 @@ export const Stations = [
   {
     name: 'Salas De Pallars',
     code: '75115',
+    coordinates: [42.206845, 0.940447],
     location: {
       town: 'Salàs De Pallars',
       province: 'Lleida',
@@ -19259,6 +20195,7 @@ export const Stations = [
   {
     name: 'La Pobla De Segur',
     code: '75116',
+    coordinates: [42.239854, 0.966107],
     location: {
       town: 'Pobla De Segur (LA)',
       province: 'Lleida',
@@ -19268,6 +20205,7 @@ export const Stations = [
   {
     name: 'Salomó',
     code: '76001',
+    coordinates: [41.2234416, 1.37662504],
     location: {
       town: 'Salomó',
       province: 'Tarragona',
@@ -19277,6 +20215,7 @@ export const Stations = [
   {
     name: 'Vilabella',
     code: '76002',
+    coordinates: [41.2395473, 1.31749155],
     location: {
       town: 'Vilabella',
       province: 'Tarragona',
@@ -19286,6 +20225,7 @@ export const Stations = [
   {
     name: 'Nulles - Bràfim',
     code: '76003',
+    coordinates: [41.2503192, 1.29750259],
     location: {
       town: 'Nulles',
       province: 'Tarragona',
@@ -19295,6 +20235,7 @@ export const Stations = [
   {
     name: 'Valls',
     code: '76004',
+    coordinates: [41.2896079, 1.25865179],
     location: {
       town: 'Valls',
       province: 'Tarragona',
@@ -19448,6 +20389,7 @@ export const Stations = [
   {
     name: 'Manlleu',
     code: '77110',
+    coordinates: [41.999879, 2.269314],
     location: {
       town: 'Manlleu',
       province: 'Barcelona',
@@ -19457,6 +20399,7 @@ export const Stations = [
   {
     name: 'Torelló',
     code: '77111',
+    coordinates: [42.051985, 2.259980],
     location: {
       town: 'Torelló',
       province: 'Barcelona',
@@ -19493,6 +20436,7 @@ export const Stations = [
   {
     name: 'Ripoll',
     code: '77200',
+    coordinates: [42.196034, 2.195865],
     location: {
       town: 'Ripoll',
       province: 'Girona',
@@ -19584,6 +20528,7 @@ export const Stations = [
   {
     name: 'Puigcerdà',
     code: '77309',
+    coordinates: [42.429518, 1.924650],
     location: {
       town: 'Puigcerdà',
       province: 'Girona',
@@ -19611,6 +20556,7 @@ export const Stations = [
   {
     name: 'Villanueva De Gállego',
     code: '78005',
+    coordinates: [41.76551, -0.822204],
     location: {
       town: 'Villanueva De Gállego',
       province: 'Zaragoza',
@@ -19647,6 +20593,7 @@ export const Stations = [
   {
     name: 'Tardienta',
     code: '78200',
+    coordinates: [41.975716, -0.538223],
     location: {
       town: 'Tardienta',
       province: 'Huesca',
@@ -19656,6 +20603,7 @@ export const Stations = [
   {
     name: 'Grañén',
     code: '78201',
+    coordinates: [41.938033, -0.369329],
     location: {
       town: 'Grañén',
       province: 'Huesca',
@@ -19674,6 +20622,7 @@ export const Stations = [
   {
     name: 'Sariñena',
     code: '78203',
+    coordinates: [41.817529, -0.17076],
     location: {
       town: 'Sariñena',
       province: 'Huesca',
@@ -19701,6 +20650,7 @@ export const Stations = [
   {
     name: 'Monzón - Río Cinca',
     code: '78301',
+    coordinates: [41.913679, 0.196939],
     location: {
       town: 'Monzón',
       province: 'Huesca',
@@ -19710,6 +20660,7 @@ export const Stations = [
   {
     name: 'Binéfar',
     code: '78302',
+    coordinates: [41.849768, 0.291478],
     location: {
       town: 'Binéfar',
       province: 'Huesca',
@@ -19746,6 +20697,7 @@ export const Stations = [
   {
     name: 'Lleida - Pirineus',
     code: '78400',
+    coordinates: [41.62013, 0.63365328],
     location: {
       town: 'Lleida',
       province: 'Lleida',
@@ -19764,6 +20716,7 @@ export const Stations = [
   {
     name: "Bell - Lloc D'Urgell",
     code: '78402',
+    coordinates: [41.631619, 0.781547],
     location: {
       town: "Bell-Lloc D'Urgell",
       province: 'Lleida',
@@ -19773,6 +20726,7 @@ export const Stations = [
   {
     name: 'Mollerussa',
     code: '78403',
+    coordinates: [41.631779, 0.896775],
     location: {
       town: 'Mollerussa',
       province: 'Lleida',
@@ -19782,6 +20736,7 @@ export const Stations = [
   {
     name: 'Golmés',
     code: '78404',
+    coordinates: [41.635929, 0.930863],
     location: {
       town: 'Golmés',
       province: 'Lleida',
@@ -19791,6 +20746,7 @@ export const Stations = [
   {
     name: 'Castellnou De Seana',
     code: '78405',
+    coordinates: [41.637464, 0.967736],
     location: {
       town: 'Castellnou De Seana',
       province: 'Lleida',
@@ -19800,6 +20756,7 @@ export const Stations = [
   {
     name: 'Bellpuig',
     code: '78406',
+    coordinates: [41.632545, 1.012993],
     location: {
       town: 'Bellpuig',
       province: 'Lleida',
@@ -19809,6 +20766,7 @@ export const Stations = [
   {
     name: 'Anglesola',
     code: '78407',
+    coordinates: [41.646448, 1.079192],
     location: {
       town: 'Anglesola',
       province: 'Lleida',
@@ -19818,6 +20776,7 @@ export const Stations = [
   {
     name: 'Tàrrega',
     code: '78408',
+    coordinates: [41.650387, 1.138963],
     location: {
       town: 'Tàrrega',
       province: 'Lleida',
@@ -19827,6 +20786,7 @@ export const Stations = [
   {
     name: 'Cervera',
     code: '78500',
+    coordinates: [41.673611, 1.274773],
     location: {
       town: 'Cervera',
       province: 'Lleida',
@@ -19836,6 +20796,7 @@ export const Stations = [
   {
     name: 'Sant Guim De Freixenet',
     code: '78501',
+    coordinates: [41.655924, 1.42053],
     location: {
       town: 'Sant Guim De Freixenet',
       province: 'Lleida',
@@ -19845,6 +20806,7 @@ export const Stations = [
   {
     name: 'Sant Martí Sesgueioles',
     code: '78502',
+    coordinates: [41.701217, 1.486204],
     location: {
       town: 'Sant Martí Sesgueioles',
       province: 'Barcelona',
@@ -19854,6 +20816,7 @@ export const Stations = [
   {
     name: 'Calaf',
     code: '78503',
+    coordinates: [41.730334, 1.515097],
     location: {
       town: 'Calaf',
       province: 'Barcelona',
@@ -19863,6 +20826,7 @@ export const Stations = [
   {
     name: 'Seguers - Sant Pere Sallavinera',
     code: '78504',
+    coordinates: [41.747991, 1.574167],
     location: {
       town: 'Sant Pere Sallavinera',
       province: 'Barcelona',
@@ -19872,6 +20836,7 @@ export const Stations = [
   {
     name: 'Aguilar De Segarra',
     code: '78505',
+    coordinates: [41.738917, 1.62372],
     location: {
       town: 'Aguilar De Segarra',
       province: 'Barcelona',
@@ -19881,6 +20846,7 @@ export const Stations = [
   {
     name: 'Rajadell',
     code: '78506',
+    coordinates: [41.733159, 1.696275],
     location: {
       town: 'Rajadell',
       province: 'Barcelona',
@@ -19890,6 +20856,7 @@ export const Stations = [
   {
     name: 'Manresa',
     code: '78600',
+    coordinates: [41.7203921, 1.82648564],
     location: {
       town: 'Manresa',
       province: 'Barcelona',
@@ -19917,6 +20884,7 @@ export const Stations = [
   {
     name: 'Sant Vicenç De Castellet',
     code: '78604',
+    coordinates: [41.6688309, 1.86264304],
     location: {
       town: 'Sant Vicenç De Castellet',
       province: 'Barcelona',
@@ -19980,6 +20948,7 @@ export const Stations = [
   {
     name: 'Terrassa Estacio Nord',
     code: '78700',
+    coordinates: [41.5697825, 2.01435428],
     location: {
       town: 'Terrassa',
       province: 'Barcelona',
@@ -20152,6 +21121,7 @@ export const Stations = [
   {
     name: 'Barcelona - Sant Andreu',
     code: '79004',
+    coordinates: [41.4361251, 2.19319866],
     location: {
       town: 'Barcelona',
       province: 'Barcelona',
@@ -20188,6 +21158,7 @@ export const Stations = [
   {
     name: 'Barcelona - El Clot',
     code: '79009',
+    coordinates: [41.4092979, 2.18719759],
     location: {
       town: 'Barcelona',
       province: 'Barcelona',
@@ -20206,6 +21177,7 @@ export const Stations = [
   {
     name: 'Granollers Centre',
     code: '79100',
+    coordinates: [41.5997447, 2.29126962],
     location: {
       town: 'Granollers',
       province: 'Barcelona',
@@ -20242,6 +21214,7 @@ export const Stations = [
   {
     name: 'Sant Celoni',
     code: '79104',
+    coordinates: [41.6857928, 2.49072799],
     location: {
       town: 'Sant Celoni',
       province: 'Barcelona',
@@ -20251,6 +21224,7 @@ export const Stations = [
   {
     name: 'Gualba',
     code: '79105',
+    coordinates: [41.7181901, 2.53878373],
     location: {
       town: 'Gualba',
       province: 'Barcelona',
@@ -20260,6 +21234,7 @@ export const Stations = [
   {
     name: 'Riells I Viabrea - Breda',
     code: '79106',
+    coordinates: [41.7263582, 2.56889584],
     location: {
       town: 'Riells I Viabrea',
       province: 'Barcelona',
@@ -20269,6 +21244,7 @@ export const Stations = [
   {
     name: 'Hostalric',
     code: '79107',
+    coordinates: [41.747788, 2.63165011],
     location: {
       town: 'Hostalric',
       province: 'Girona',
@@ -20296,6 +21272,7 @@ export const Stations = [
   {
     name: 'Maçanet - Massanes',
     code: '79200',
+    coordinates: [41.7724212, 2.67385865],
     location: {
       town: 'Massanes',
       province: 'Girona',
@@ -20305,6 +21282,7 @@ export const Stations = [
   {
     name: 'Sils',
     code: '79202',
+    coordinates: [41.8075996, 2.74500729],
     location: {
       town: 'Sils',
       province: 'Girona',
@@ -20314,6 +21292,7 @@ export const Stations = [
   {
     name: 'Caldes De Malavella',
     code: '79203',
+    coordinates: [41.84111, 2.80076692],
     location: {
       town: 'Caldes De Malavella',
       province: 'Girona',
@@ -20323,6 +21302,7 @@ export const Stations = [
   {
     name: 'Riudellots',
     code: '79204',
+    coordinates: [41.896297, 2.81157037],
     location: {
       town: 'Riudellots De La Selva',
       province: 'Girona',
@@ -20332,6 +21312,7 @@ export const Stations = [
   {
     name: 'Fornells De La Selva',
     code: '79205',
+    coordinates: [41.935043, 2.80978324],
     location: {
       town: 'Fornells De La Selva',
       province: 'Girona',
@@ -20341,6 +21322,7 @@ export const Stations = [
   {
     name: 'Girona',
     code: '79300',
+    coordinates: [41.9793629, 2.81693689],
     otherCodes: ['79206'],
     location: {
       town: 'Girona',
@@ -20351,6 +21333,7 @@ export const Stations = [
   {
     name: 'Celrà',
     code: '79301',
+    coordinates: [42.0271984, 2.87490587],
     location: {
       town: 'Celrà',
       province: 'Girona',
@@ -20360,6 +21343,7 @@ export const Stations = [
   {
     name: 'Bordils - Juià',
     code: '79302',
+    coordinates: [42.0370568, 2.91529561],
     location: {
       town: 'Bordils',
       province: 'Girona',
@@ -20369,6 +21353,7 @@ export const Stations = [
   {
     name: 'Flaçà',
     code: '79303',
+    coordinates: [42.047477, 2.95740315],
     location: {
       town: 'Flaçà',
       province: 'Girona',
@@ -20378,6 +21363,7 @@ export const Stations = [
   {
     name: 'Sant Jordi Desvalls',
     code: '79304',
+    coordinates: [42.0683023, 2.96447664],
     location: {
       town: 'Sant Jordi Desvalls',
       province: 'Girona',
@@ -20387,6 +21373,7 @@ export const Stations = [
   {
     name: 'Camallera',
     code: '79305',
+    coordinates: [42.1223297, 2.96536522],
     location: {
       town: 'Saus, Camallera I Llampaies',
       province: 'Girona',
@@ -20396,6 +21383,7 @@ export const Stations = [
   {
     name: 'Sant Miquel De Fluvià',
     code: '79306',
+    coordinates: [42.1721019, 2.98959828],
     location: {
       town: 'Sant Miquel De Fluvià',
       province: 'Girona',
@@ -20414,6 +21402,7 @@ export const Stations = [
   {
     name: 'Vilamalla',
     code: '79308',
+    coordinates: [42.216362, 2.97776423],
     location: {
       town: 'Vilamalla',
       province: 'Girona',
@@ -20423,6 +21412,7 @@ export const Stations = [
   {
     name: 'Figueres',
     code: '79309',
+    coordinates: [42.2651134, 2.96880074],
     location: {
       town: 'Figueres',
       province: 'Girona',
@@ -20441,6 +21431,7 @@ export const Stations = [
   {
     name: 'Vilajuïga',
     code: '79311',
+    coordinates: [42.3256691, 3.08754626],
     location: {
       town: 'Vilajuïga',
       province: 'Girona',
@@ -20450,6 +21441,7 @@ export const Stations = [
   {
     name: 'Llançà',
     code: '79312',
+    coordinates: [42.3666194, 3.1489746],
     location: {
       town: 'Llançà',
       province: 'Girona',
@@ -20468,6 +21460,7 @@ export const Stations = [
   {
     name: 'Colera',
     code: '79314',
+    coordinates: [42.4068837, 3.15434316],
     location: {
       town: 'Colera',
       province: 'Girona',
@@ -20477,6 +21470,7 @@ export const Stations = [
   {
     name: 'Portbou',
     code: '79315',
+    coordinates: [42.4245908, 3.15801841],
     location: {
       town: 'Portbou',
       province: 'Girona',
@@ -20486,6 +21480,7 @@ export const Stations = [
   {
     name: 'Cerbère',
     code: '79316',
+    coordinates: [42.441664, 3.16314935],
     location: {
       town: 'Portbou',
       province: 'Girona',
@@ -20504,6 +21499,7 @@ export const Stations = [
   {
     name: 'Barcelona - Estació De França',
     code: '79400',
+    coordinates: [41.3844866, 2.18534785],
     location: {
       town: 'Barcelona',
       province: 'Barcelona',
@@ -20693,6 +21689,7 @@ export const Stations = [
   {
     name: 'Blanes',
     code: '79606',
+    coordinates: [41.6736157, 2.7692697],
     location: {
       town: 'Blanes',
       province: 'Girona',
@@ -20720,6 +21717,7 @@ export const Stations = [
   {
     name: 'Altsasu/Alsasua - Pueblo',
     code: '80001',
+    coordinates: [42.893283, -2.167429],
     location: {
       town: 'Altsasu/Alsasua',
       province: 'Navarra',
@@ -20738,6 +21736,7 @@ export const Stations = [
   {
     name: 'Etxarri - Aranatz',
     code: '80003',
+    coordinates: [42.911138, -2.071245],
     location: {
       town: 'Etxarri-Aranatz',
       province: 'Navarra',
@@ -20756,6 +21755,7 @@ export const Stations = [
   {
     name: 'Uharte - Arakil',
     code: '80005',
+    coordinates: [42.920606, -1.974814],
     location: {
       town: 'Uharte-Arakil',
       province: 'Navarra',
@@ -20792,6 +21792,7 @@ export const Stations = [
   {
     name: 'Pamplona/Iruña',
     code: '80100',
+    coordinates: [42.824877, -1.661419],
     location: {
       town: 'Pamplona/Iruña',
       province: 'Navarra',
@@ -20855,6 +21856,7 @@ export const Stations = [
   {
     name: 'Tafalla',
     code: '80108',
+    coordinates: [42.525756, -1.671467],
     location: {
       town: 'Tafalla',
       province: 'Navarra',
@@ -20864,6 +21866,7 @@ export const Stations = [
   {
     name: 'Olite/Erriberri',
     code: '80109',
+    coordinates: [42.484989, -1.649964],
     location: {
       town: 'Olite/Erriberri',
       province: 'Navarra',
@@ -20909,6 +21912,7 @@ export const Stations = [
   {
     name: 'Marcilla De Navarra',
     code: '80114',
+    coordinates: [42.334851, -1.717418],
     location: {
       town: 'Marcilla',
       province: 'Navarra',
@@ -20918,6 +21922,7 @@ export const Stations = [
   {
     name: 'Villafranca De Navarra',
     code: '80115',
+    coordinates: [42.280734, -1.745716],
     location: {
       town: 'Villafranca',
       province: 'Navarra',
@@ -20954,6 +21959,7 @@ export const Stations = [
   {
     name: 'Haro',
     code: '81002',
+    coordinates: [42.583635, -2.849396],
     location: {
       town: 'Haro',
       province: 'La Rioja',
@@ -21026,6 +22032,7 @@ export const Stations = [
   {
     name: 'Logroño',
     code: '81100',
+    coordinates: [42.457459, -2.442193],
     location: {
       town: 'Logroño',
       province: 'La Rioja',
@@ -21044,6 +22051,7 @@ export const Stations = [
   {
     name: 'Agoncillo',
     code: '81102',
+    coordinates: [42.443585, -2.291701],
     location: {
       town: 'Agoncillo',
       province: 'La Rioja',
@@ -21062,6 +22070,7 @@ export const Stations = [
   {
     name: 'Alcanadre',
     code: '81105',
+    coordinates: [42.407437, -2.122094],
     location: {
       town: 'Alcanadre',
       province: 'La Rioja',
@@ -21071,6 +22080,7 @@ export const Stations = [
   {
     name: 'Féculas - Navarra',
     code: '81106',
+    coordinates: [42.411148, -2.098196],
     location: {
       town: 'Lodosa',
       province: 'La Rioja',
@@ -21089,6 +22099,7 @@ export const Stations = [
   {
     name: 'Calahorra',
     code: '81108',
+    coordinates: [42.310458, -1.957755],
     location: {
       town: 'Calahorra',
       province: 'La Rioja',
@@ -21098,6 +22109,7 @@ export const Stations = [
   {
     name: 'Rincón De Soto',
     code: '81109',
+    coordinates: [42.230011, -1.847473],
     location: {
       town: 'Rincón De Soto',
       province: 'La Rioja',
@@ -21107,6 +22119,7 @@ export const Stations = [
   {
     name: 'Alfaro',
     code: '81110',
+    coordinates: [42.186525, -1.747985],
     location: {
       town: 'Alfaro',
       province: 'La Rioja',
@@ -21116,6 +22129,7 @@ export const Stations = [
   {
     name: 'Castejón De Ebro',
     code: '81200',
+    coordinates: [42.172719, -1.692114],
     location: {
       town: 'Castejón',
       province: 'Navarra',
@@ -21134,6 +22148,7 @@ export const Stations = [
   {
     name: 'Tudela De Navarra',
     code: '81202',
+    coordinates: [42.059434, -1.597931],
     location: {
       town: 'Tudela',
       province: 'Navarra',
@@ -21143,6 +22158,7 @@ export const Stations = [
   {
     name: 'Ribaforada',
     code: '81203',
+    coordinates: [41.997038, -1.515097],
     location: {
       town: 'Ribaforada',
       province: 'Navarra',
@@ -21161,6 +22177,7 @@ export const Stations = [
   {
     name: 'Cortes De Navarra',
     code: '81205',
+    coordinates: [41.915076, -1.420439],
     location: {
       town: 'Cortes',
       province: 'Navarra',
@@ -21170,6 +22187,7 @@ export const Stations = [
   {
     name: 'Gallur',
     code: '81206',
+    coordinates: [41.867164, -1.321342],
     location: {
       town: 'Gallur',
       province: 'Zaragoza',
@@ -21179,6 +22197,7 @@ export const Stations = [
   {
     name: 'Luceni',
     code: '81207',
+    coordinates: [41.826116, -1.243536],
     location: {
       town: 'Luceni',
       province: 'Zaragoza',
@@ -21188,6 +22207,7 @@ export const Stations = [
   {
     name: 'Pedrola',
     code: '81208',
+    coordinates: [41.805198, -1.201673],
     location: {
       town: 'Pedrola',
       province: 'Zaragoza',
@@ -21197,6 +22217,7 @@ export const Stations = [
   {
     name: 'Cabañas De Ebro',
     code: '81209',
+    coordinates: [41.788065, -1.167533],
     location: {
       town: 'Cabañas De Ebro',
       province: 'Zaragoza',
@@ -21206,6 +22227,7 @@ export const Stations = [
   {
     name: 'Alagón',
     code: '81210',
+    coordinates: [41.771422, -1.112771],
     location: {
       town: 'Alagón',
       province: 'Zaragoza',
@@ -21332,6 +22354,7 @@ export const Stations = [
   {
     name: 'Soria',
     code: '82100',
+    coordinates: [41.754754, -2.476537],
     location: {
       town: 'Soria',
       province: 'Soria',
@@ -21845,6 +22868,7 @@ export const Stations = [
   {
     name: 'Almazán',
     code: '84101',
+    coordinates: [41.489019, -2.525375],
     location: {
       town: 'Almazán',
       province: 'Soria',
@@ -21863,6 +22887,7 @@ export const Stations = [
   {
     name: 'Tardelcuende',
     code: '84103',
+    coordinates: [41.593525, -2.639337],
     location: {
       town: 'Tardelcuende',
       province: 'Soria',
@@ -21872,6 +22897,7 @@ export const Stations = [
   {
     name: 'Quintana Redonda',
     code: '84104',
+    coordinates: [41.639726, -2.609682],
     location: {
       town: 'Quintana Redonda',
       province: 'Soria',
@@ -22466,6 +23492,7 @@ export const Stations = [
   {
     name: 'Narbonne',
     code: '87088',
+    coordinates: [43.190253, 3.005716],
     location: {
       town: 'Narbona',
       province: null,
@@ -22475,6 +23502,7 @@ export const Stations = [
   {
     name: 'Marseille St Charles',
     code: '87089',
+    coordinates: [43.30349, 5.382236],
     location: {
       town: 'Marseille',
       province: null,
@@ -22512,6 +23540,7 @@ export const Stations = [
   {
     name: 'Montpellier Saint - Roch',
     code: '87173',
+    coordinates: [43.604852, 3.880491],
     location: {
       town: 'Montpellier',
       province: null,
@@ -22602,6 +23631,7 @@ export const Stations = [
   {
     name: 'Nimes',
     code: '87302',
+    coordinates: [43.832291, 4.365845],
     location: {
       town: 'Nimes',
       province: null,
@@ -22611,6 +23641,7 @@ export const Stations = [
   {
     name: 'Lyon Part Dieu',
     code: '87303',
+    coordinates: [45.760281, 4.859801],
     location: {
       town: 'Lyon',
       province: null,
@@ -22620,6 +23651,7 @@ export const Stations = [
   {
     name: 'Perpignan',
     code: '87374',
+    coordinates: [42.696421, 2.880381],
     location: {
       town: 'Perpignan',
       province: null,
@@ -22674,6 +23706,7 @@ export const Stations = [
   {
     name: 'Valence Tgv',
     code: '87810',
+    coordinates: [44.991545, 4.978703],
     location: {
       town: 'Valence',
       province: null,
@@ -22683,6 +23716,7 @@ export const Stations = [
   {
     name: 'Avignon Tgv',
     code: '87814',
+    coordinates: [43.921938, 4.785813],
     location: {
       town: 'Avignon',
       province: null,
@@ -22701,6 +23735,7 @@ export const Stations = [
   {
     name: 'Aix En Provence Tgv',
     code: '87912',
+    coordinates: [43.455268, 5.31723],
     location: {
       town: 'Aix En Provence',
       province: null,
@@ -22746,6 +23781,7 @@ export const Stations = [
   {
     name: 'Toledo',
     code: '92102',
+    coordinates: [39.862272, -4.011244],
     location: {
       town: 'Toledo',
       province: 'Toledo',
@@ -22782,6 +23818,7 @@ export const Stations = [
   {
     name: 'Daimiel',
     code: '94002',
+    coordinates: [39.061553, -3.604213],
     location: {
       town: 'Daimiel',
       province: 'Ciudad Real',
@@ -22791,6 +23828,7 @@ export const Stations = [
   {
     name: 'Almagro',
     code: '94004',
+    coordinates: [38.895323, -3.709777],
     location: {
       town: 'Almagro',
       province: 'Ciudad Real',
@@ -22836,6 +23874,7 @@ export const Stations = [
   {
     name: 'Nine',
     code: '94021',
+    coordinates: [41.45534, -8.54513],
     location: {
       town: 'Nine',
       province: 'Braga',
@@ -22863,6 +23902,7 @@ export const Stations = [
   {
     name: 'Viana Da Castelo',
     code: '94033',
+    coordinates: [41.69517, -8.83134],
     location: {
       town: 'Viana Da Castelo',
       province: 'Viana Do Castelo',
@@ -23001,6 +24041,7 @@ export const Stations = [
   {
     name: 'Porto Campanha - O Porto Campaña',
     code: '94346',
+    coordinates: [41.1489, -8.58544],
     location: {
       town: 'O Porto Campaña',
       province: 'Porto',
@@ -23294,6 +24335,7 @@ export const Stations = [
   {
     name: 'La Molina - Skitren',
     code: '97001',
+    coordinates: [42.344684, 1.955856],
     location: {
       town: 'Alp',
       province: 'Girona',
@@ -23321,6 +24363,7 @@ export const Stations = [
   {
     name: 'Portave.Ferrari',
     code: '97004',
+    coordinates: [41.0847081, 1.1492886],
     location: {
       town: 'Vila-seca',
       province: 'Tarragona',
@@ -23386,6 +24429,7 @@ export const Stations = [
   {
     name: 'Portaventura',
     code: '97015',
+    coordinates: [41.0889239, 1.1398316],
     location: {
       town: 'Salou',
       province: 'Barcelona',
@@ -23404,6 +24448,7 @@ export const Stations = [
   {
     name: "Sant Sadurní D'Anoia",
     code: '97017',
+    coordinates: [41.419824, 1.794186],
     location: {
       town: "Sant Sadurní D'Anoia",
       province: 'Barcelona',
@@ -23413,6 +24458,7 @@ export const Stations = [
   {
     name: 'Caribe Park',
     code: '97018',
+    coordinates: [41.0875559, 1.1517695],
     location: {
       town: 'Vila-seca',
       province: 'Tarragona',
@@ -23422,6 +24468,7 @@ export const Stations = [
   {
     name: 'Pitis',
     code: '97100',
+    coordinates: [40.4954173, -3.7261603],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -23440,6 +24487,7 @@ export const Stations = [
   {
     name: 'Mirasierra - Paco De Lucía',
     code: '97200',
+    coordinates: [40.499759, -3.7092505],
     location: {
       town: 'Canencia',
       province: 'Madrid',
@@ -23449,6 +24497,7 @@ export const Stations = [
   {
     name: 'Madrid - Ramón Y Cajal',
     code: '97201',
+    coordinates: [40.4881473, -3.6948037],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -23532,6 +24581,7 @@ export const Stations = [
   {
     name: 'Madrid - Aeropuerto T4',
     code: '98305',
+    coordinates: [40.491691, -3.593988],
     location: {
       town: 'Madrid',
       province: 'Madrid',
@@ -23739,6 +24789,7 @@ export const Stations = [
   {
     name: 'Ourense Turístico',
     code: '99117',
+    coordinates: [42.350389, -7.872777],
     location: {
       town: 'Ourense',
       province: 'Ourense',
@@ -23958,6 +25009,7 @@ export const Stations = [
   {
     name: 'A Coruña - Turístico',
     code: '99143',
+    coordinates: [43.352761, -8.409755],
     location: {
       town: 'Coruña (A)',
       province: 'A Coruña',
@@ -24084,6 +25136,7 @@ export const Stations = [
   {
     name: 'Santiago - Turístico',
     code: '99159',
+    coordinates: [42.870842, -8.544697],
     location: {
       town: 'Santiago De Compostela',
       province: 'A Coruña',
@@ -24102,6 +25155,7 @@ export const Stations = [
   {
     name: 'Pontevedra - Turístico',
     code: '99161',
+    coordinates: [42.421969, -8.635546],
     location: {
       town: 'Pontevedra',
       province: 'Pontevedra',
@@ -24174,6 +25228,7 @@ export const Stations = [
   {
     name: 'Oviedo - Tur',
     code: '99173',
+    coordinates: [43.366841, -5.854263],
     location: {
       town: 'Oviedo',
       province: 'Asturias',
@@ -24228,6 +25283,7 @@ export const Stations = [
   {
     name: 'Soria Enlace Ave',
     code: '99180',
+    coordinates: [41.754754, -2.476537],
     location: {
       town: 'Soria',
       province: 'Soria',
