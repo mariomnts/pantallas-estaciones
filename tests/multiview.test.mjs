@@ -142,3 +142,57 @@ test('Multiview guarda alturas independientes para el encabezado y el pie', () =
   assert.equal(multi.readMulti(query).layout.headerSize, multi.defaults.headerSize)
   assert.equal(multi.readMulti(query).layout.footerSize, multi.defaults.footerSize)
 })
+
+function roundTrip(changes) {
+  const source = { ...defaults, ...changes }
+  const url = format.generateUrl(source, { code: source.stationCode })
+  const params = new URL(url).searchParams
+  const restored = format.parseUrlParamsToFormData(params)
+  const props = format.convertFormDataToGravitaProps(restored)
+  return { url, params, restored, props }
+}
+
+test('single links omit URL defaults and keep explicit editor choices', () => {
+  const form = format.parseUrlParamsToFormData(new URLSearchParams('fontSize=0'))
+  assert.equal(form.fontSize, 0)
+  assert.equal(format.convertFormDataToGravitaProps(form).fontSize, 'auto')
+  assert.equal(format.generateUrl(form, { code: '17000' }), 'https://example.test/~/?station=17000')
+  const { params, restored } = roundTrip({ traffic: [], languages: ['es', 'en'], fontSize: 2 })
+  assert.equal(params.toString(), 'station=17000&languages=es%2Cen&countdown=true&fontSize=2')
+  assert.equal(restored.fontSize, 2)
+  assert.equal(roundTrip({ showStops: false }).params.get('maxShowStops'), '0')
+})
+
+test('Sin subtítulo keeps the header and survives single and Multiview links', () => {
+  for (const interfaz of ['departures', 'arrivals']) {
+    const { params, restored, props } = roundTrip({ interfaz, subtitle: 'none' })
+    assert.equal(params.get('subtitle'), 'none')
+    assert.equal(restored.subtitle, 'none')
+    assert.equal(props.showHeader, true)
+    assert.equal(props.subtitle, '')
+  }
+  const cells = [{ form: { ...defaults, subtitle: 'none' } }, { form: defaults }]
+  const query = new URL(multi.multiUrl(multi.defaults, cells)).searchParams
+  assert.equal(query.get('A.subtitle'), 'none')
+  assert.equal(query.has('B.subtitle'), false)
+  const { forms } = multi.readMulti(query)
+  assert.deepEqual(forms.map(form => format.convertFormDataToGravitaProps(form).subtitle), ['', 'station-name'])
+})
+
+test('legacy links retain defaults and subtitles when shared again', () => {
+  for (const [suffix, expected] of [
+    ['', 'station-name'], ['&subtitle=', 'station-name'],
+    ['&subtitle=station-name', 'station-name'], ['&subtitle=OPERADOR%3ARenfe', 'OPERADOR:Renfe'],
+  ]) {
+    const query = new URLSearchParams(
+      'station=03216&interfaz=adif-gravita-arrivals&showHeader=true&fontSize=0&maxShowStops=-1' + suffix,
+    )
+    const form = format.parseUrlParamsToFormData(query)
+    const { restored, props } = roundTrip(form)
+    assert.deepEqual(restored, form)
+    assert.equal(props.subtitle, expected)
+    assert.equal(props.fontSize, 'auto')
+    assert.equal(props.stationCode, '03216')
+    assert.equal(props.countdown, false)
+  }
+})

@@ -459,7 +459,6 @@
             :value="formData.subtitle"
             @change="(e) => emitFormChange({ subtitle: e.target.value })"
           >
-            <option value="">Seleccionar subtítulo</option>
             <option v-for="subtitle in SubtitlesList" :key="subtitle.key" :value="subtitle.key">
               {{ subtitle.label }}
             </option>

@@ -1,5 +1,5 @@
 import { encodeTree, decodeTree, treeFor } from './divisions'
-import { generateUrl, parseUrlParamsToFormData } from './format'
+import { screenParams, parseUrlParamsToFormData } from './format'
 import { Stations } from '../constants'
 
 export const tones = { departures: '#bfefd5', arrivals: '#102341' }
@@ -28,31 +28,16 @@ export function letter(i) {
 
 // Defaults for compact links are part of the URL format, independent of the editor.
 const listDefaults = { languages: 'es,en', countdown: 'true', fontSize: '0' }
-const baseline = parseUrlParamsToFormData(new URLSearchParams())
 function compactDefaults(type) {
   return type === 'departures' || type === 'arrivals' ? listDefaults : {}
 }
 
 function writeViews(query, cells) {
   const views = cells.map(({ form }, i) => {
-    const params = new URL(generateUrl(form, { code: form.stationCode })).searchParams
-    const type = params.get('interfaz') || 'departures'
+    const type = form.interfaz || 'departures'
+    const params = screenParams(form, compactDefaults(type))
     query.set(letter(i), form.stationCode + (type === 'departures' ? '' : '.' + type))
-    params.delete('station')
     params.delete('interfaz')
-    const defaults = compactDefaults(type)
-    // The single-screen serializer omits languages for Spanish only.
-    if (defaults.languages && !params.has('languages')) params.set('languages', 'es')
-    for (const [key, value] of [...params]) {
-      const fallback =
-        defaults[key] ?? (typeof baseline[key] === 'boolean' ? String(baseline[key]) : undefined)
-      if (
-        value === fallback ||
-        (key === 'subtitle' && value === 'station-name') ||
-        (key === 'maxShowStops' && value === '-1')
-      )
-        params.delete(key)
-    }
     return params
   })
   for (const [key, value] of views[0]) {

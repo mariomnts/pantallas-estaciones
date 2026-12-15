@@ -30,7 +30,7 @@ export interface FormData {
   showComposition: boolean
   showObservation: boolean
   platformArrangement: string
-  fontSize: string | number
+  fontSize: number
   customFilter: string[]
   stopFilter: string[]
   platformLocationRight: string[]
@@ -143,9 +143,7 @@ export function convertFormDataToGravitaProps(formData: FormData) {
         .join(',')
     }
 
-    if (subtitleValue) {
-      props.subtitle = subtitleValue
-    }
+    props.subtitle = subtitleValue === 'none' ? '' : subtitleValue
 
     props.showPlatformPreview = formData.showPlatformPreview
     props.showAlerts = formData.showAlerts
@@ -199,159 +197,42 @@ function normalizeStationCode(code: string) {
   return code.trim().replace(/^0+(?=\d)/, '')
 }
 
-// Generate URL from form data and selected station
-export function generateUrl(formData: FormData, selectedStation: any): string {
-  const baseUrl = window.location.origin + window.location.pathname + '~/'
+// Missing parameters must keep the meaning of existing links, even if the editor changes.
+const urlDefaults = parseUrlParamsToFormData(new URLSearchParams())
 
-  // Create a filtered version of formData based on interface
-  const filteredFormData = filterFormDataByInterface(formData)
+export function screenParams(form: FormData, overrides: Record<string, string> = {}) {
   const params = new URLSearchParams()
+  const fields = filterFormDataByInterface(form)
+  for (const [key, value] of Object.entries(fields)) {
+    if (key === 'subtitleParam' || value == null || value === '') continue
+    const encoded = String(value)
+    const fallback = overrides[key] ?? String(urlDefaults[key as keyof FormData])
+    if (!encoded || encoded === fallback) continue
 
-  // Add station code if station is selected
-  if (selectedStation) {
-    params.append('station', selectedStation.code)
+    if (key === 'subtitle') {
+      const subtitle = SubtitlesList.find((item) => item.key === value)
+      if (!subtitle) continue
+      params.set(key, subtitle.takesParam && form.subtitleParam
+        ? subtitle.value.replace('$', form.subtitleParam)
+        : subtitle.value)
+    } else if (key === 'showStops') {
+      params.set('maxShowStops', value ? '-1' : '0')
+    } else if (key === 'platformLocations' || key === 'displayNumber') {
+      params.set('platformLocation', encoded)
+    } else if (key !== 'alphabeticalPage' || Number(value) > 1) {
+      params.set(key, encoded)
+    }
   }
-
-  // Add form data as URL params with special handling
-  Object.entries(filteredFormData).forEach(([key, value]: [string, any]) => {
-    if (key === 'traffic') {
-      if (value.length) params.append(key, value.join(','))
-      return
-    }
-
-    // Handle languages - only add if not default Spanish
-    if (key === 'languages') {
-      if (value.length === 1 && value[0] === 'es') {
-        return // Don't add default Spanish to URL
-      }
-      params.append(key, value.join(','))
-      return
-    }
-
-    // Handle productFilter, companyFilter, customFilter, and stopFilter - only add if selected
-    if (
-      key === 'productFilter' ||
-      key === 'companyFilter' ||
-      key === 'customFilter' ||
-      key === 'stopFilter'
-    ) {
-      if (Array.isArray(value) && value.length > 0) {
-        params.append(key, value.join(','))
-      }
-      return
-    }
-
-    // Handle subtitle with parameter replacement
-    if (key === 'subtitle' && value) {
-      const subtitle = SubtitlesList.find((s) => s.key === value)
-      if (subtitle) {
-        let subtitleValue = subtitle.value
-        if (subtitle.takesParam && formData.subtitleParam) {
-          subtitleValue = subtitleValue.replace('$', formData.subtitleParam)
-        }
-        params.append(key, subtitleValue)
-      }
-      return
-    }
-
-    // Skip subtitleParam as it's handled with subtitle
-    if (key === 'subtitleParam') {
-      return
-    }
-
-    if (key === 'alphabeticalPage' && Number(value) <= 1) {
-      return
-    }
-
-    // Handle platformLocations for platform interface
-    if (key === 'platformLocations') {
-      if (Array.isArray(value) && value.length > 0) {
-        params.append('platformLocation', value.join(','))
-      }
-      return
-    }
-
-    // Handle platformSelectionRight for platform interface
-    if (key === 'platformLocationRight') {
-      if (Array.isArray(value) && value.length > 0) {
-        params.append('platformLocationRight', value.join(','))
-      }
-      return
-    }
-
-    // Handle platformSelectionLeft for platform interface
-    if (key === 'platformLocationLeft') {
-      if (Array.isArray(value) && value.length > 0) {
-        params.append('platformLocationLeft', value.join(','))
-      }
-      return
-    }
-
-    // Handle platformLocationForwardLeft for platform interface
-    if (key === 'platformLocationForwardLeft') {
-      if (Array.isArray(value) && value.length > 0) {
-        params.append('platformLocationForwardLeft', value.join(','))
-      }
-      return
-    }
-
-    // Handle platformLocationForwardRight for platform interface
-    if (key === 'platformLocationForwardRight') {
-      if (Array.isArray(value) && value.length > 0) {
-        params.append('platformLocationForwardRight', value.join(','))
-      }
-      return
-    }
-
-    // Handle sectorizationMode - skip if default 'none'
-    if (key === 'sectorizationMode') {
-      if (value && value !== 'none') {
-        params.append(key, String(value))
-      }
-      return
-    }
-
-    // Handle displayNumber for number interface
-    if (key === 'displayNumber') {
-      if (value) {
-        params.append('platformLocation', String(value))
-      }
-      return
-    }
-
-    // Handle fontSize
-    if (key === 'fontSize' && value !== undefined && value !== 0) {
-      params.append('fontSize', String(value))
-      return
-    }
-
-    // Handle showStops - convert to maxShowStops parameter
-    if (key === 'showStops') {
-      const maxShowStops = value ? -1 : 0
-      params.append('maxShowStops', String(maxShowStops))
-      return
-    }
-
-    // Handle showAllTrains - only add if true (since default is false)
-    if (key === 'showAllTrains' && value === true) {
-      params.append('showAllTrains', 'true')
-      return
-    }
-
-    // Handle arrays
-    if (Array.isArray(value)) {
-      if (value.length > 0) {
-        params.append(key, value.join(','))
-      }
-    } else if (value !== '' && value !== null && value !== undefined) {
-      params.append(key, String(value))
-    }
-  })
-
-  return `${baseUrl}?${params.toString()}`
+  return params
 }
 
-// Helper function to filter form data by interface
+export function generateUrl(formData: FormData, selectedStation: any): string {
+  const url = new URL(window.location.pathname + '~/', window.location.origin)
+  if (selectedStation) url.searchParams.set('station', selectedStation.code)
+  for (const [key, value] of screenParams(formData)) url.searchParams.set(key, value)
+  return url.href
+}
+
 export function filterPropsByInterface(props: any, interfaceKey: string) {
   const allAllowedProps = ['interfaz', 'stationCode', 'traffic', 'languages', 'fontSize']
   const allowedProps = {
@@ -670,7 +551,7 @@ export function parseUrlParamsToFormData(params: URLSearchParams): FormData {
     showComposition: parseBoolean(params.get('showComposition'), false),
     showObservation: parseBoolean(params.get('showObservation'), false),
     platformArrangement: params.get('platformArrangement') || 'ascending',
-    fontSize: params.get('fontSize') || 0,
+    fontSize: Number.parseInt(params.get('fontSize') || '0', 10) || 0,
     customFilter: parseArray(params.get('customFilter')),
     stopFilter: parseArray(params.get('stopFilter')),
     platformLocationRight: parseArray(params.get('platformLocationRight')),
