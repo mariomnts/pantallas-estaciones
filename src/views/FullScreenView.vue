@@ -1,8 +1,15 @@
 <template>
   <div class="fullscreen-container">
-    <Gravita class="w-full h-full" v-bind="gravitaProps" />
+    <BoardGrid :layout="multi?.layout" v-slot="{ positions }">
+      <Gravita
+        v-for="(form, i) in multi?.forms || [formData]"
+        :key="i"
+        :style="positions[i]"
+        v-bind="convertFormDataToGravitaProps(form)"
+      />
+    </BoardGrid>
     <Transition name="customize">
-      <div v-if="showCustomize && station" class="customize-chip">
+      <div v-if="showCustomize && (station || multi)" class="customize-chip">
         <a :href="customizeUrl">Personalizar esta pantalla</a>
         <button type="button" aria-label="Cerrar opción de personalización" @click="showCustomize = false">
           <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
@@ -15,79 +22,27 @@
 </template>
 
 <script setup>
-import { computed, onMounted, onUnmounted, ref } from 'vue'
+import { onMounted, onUnmounted, ref } from 'vue'
+import BoardGrid from '../components/BoardGrid.vue'
+import { readMulti } from '../utils/multiview'
 import Gravita from '../components/Gravita.vue'
 import { Stations } from '../constants'
 import { parseUrlParamsToFormData, convertFormDataToGravitaProps } from '../utils/format'
 
-const formData = ref({
-  interfaz: 'departures',
-  stationCode: '',
-  traffic: [],
-  languages: ['es', 'en'],
-  showHeader: true,
-  showAccess: true,
-  showPlatform: true,
-  showProduct: true,
-  showNumber: true,
-  countdown: true,
-  showStops: true,
-  showAllTrains: false,
-  alphabeticalStations: [],
-  alphabeticalStationNames: '',
-  alphabeticalNetwork: '',
-  alphabeticalStartStation: '',
-  alphabeticalPage: 1,
-  platformFilter: [],
-  productFilter: [],
-  companyFilter: [],
-  customFilter: [],
-  stopFilter: [],
-  subtitle: 'station-name',
-  subtitleParam: '',
-  platformLocations: [],
-  platformLocationRight: [],
-  platformLocationLeft: [],
-  platformLocationForwardLeft: [],
-  platformLocationForwardRight: [],
-  displayNumber: '',
-  platformMode: 'platform',
-  platformTrigger: 'announced',
-  showComposition: true,
-  showObservation: true,
-  platformArrangement: 'ascending',
-  showPlatformSign: true,
-  showPlatformPreview: true,
-  showAlerts: true,
-  showClosedCheckIn: true,
-  showAlightingOnly: true,
-  sectorizationMode: 'first_and_last',
-  fontSize: 0,
-  customFilter: [], // Línea de cercanías filter
-  stopFilter: [], // Estaciones con parada filter
-})
+const params = new URLSearchParams(window.location.search)
+const multi = readMulti(params)
+const formData = parseUrlParamsToFormData(params)
 
 const showCustomize = ref(true)
 let dismissTimer
-const station = computed(() => Stations.find((item) => item.code === formData.value.stationCode))
-const customizeUrl = computed(() => `/?${new URLSearchParams(window.location.search).toString()}`)
+const station = Stations.find((item) => item.code === formData.stationCode)
+const customizeUrl = `/?${params.toString()}`
 
-// Parse URL parameters on mount
 onMounted(() => {
   dismissTimer = window.setTimeout(() => { showCustomize.value = false }, 8_000)
-  // Use query parameters only
-  const urlParams = new URLSearchParams(window.location.search)
-  if (urlParams.toString()) {
-    formData.value = parseUrlParamsToFormData(urlParams)
-  }
 })
 
 onUnmounted(() => window.clearTimeout(dismissTimer))
-
-// Convert form data to Gravita props
-const gravitaProps = computed(() => {
-  return convertFormDataToGravitaProps(formData.value)
-})
 </script>
 
 <style scoped>

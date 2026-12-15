@@ -1,6 +1,6 @@
 <script setup>
 import { ref, onMounted, onBeforeUnmount, computed, defineProps, watch } from 'vue'
-import * as signalR from '@microsoft/signalr'
+import { subscribe } from '../utils/stationHub'
 import Logo from './icons/Logo.vue'
 import { normalizeTrain, normalizeBoardData } from '../utils/normalizeTrain'
 
@@ -8,6 +8,7 @@ const props = defineProps([
   'stationCode',
   'interfaz',
   'countdown',
+  'startTrain',
   'traffic',
   'languages',
   'showHeader',
@@ -69,27 +70,14 @@ function startNoDataTimer() {
 const lastMessageRaw = ref(null)
 const iframeKey = ref(0)
 const calculatedRows = ref(1)
-let connection = null
+let unsubscribe
 // Platforms known from the last SignalR message. Updated in sendBoardData.
 // Plain (non-reactive) so it doesn't trigger iframeSrc recomputes on every message.
 let knownPlatforms = []
-let lastReceivedAt = 0
-let healthCheckTimer = null
-let isReconnecting = false
-let isChangingStation = false
 let rowsReadTimer = null
 let boardResizeObserver = null
-let hiddenAt = document.hidden ? Date.now() : 0
 
 const board = ref(null)
-
-const connectionStationCode = computed(() => {
-  // 2026-12: ADIF renamed the InfoStation hub's group/message key from the
-  // old `dnv3-gravita-<code>` to `PRO-ECM-<code>`; the server throws
-  // InvalidOperationException("Value cannot be null (Parameter 'key')") on
-  // invokes with the old prefix (verified against the actual hub).
-  return props.stationCode ? `PRO-ECM-${props.stationCode}` : null
-})
 
 const iframeSrc = computed(() => {
   const paramsObj = {
@@ -217,7 +205,7 @@ function resolveAlphabeticalStartPosition() {
 function handleBoardLoad() {
   if (lastMessageRaw.value) {
     setTimeout(() => {
-      sendBoardData(JSON.parse(lastMessageRaw.value))
+      if (lastMessageRaw.value) sendBoardData(JSON.parse(lastMessageRaw.value))
     }, 300)
   }
 }
@@ -258,7 +246,6 @@ function clearBoardData() {
   clearTimeout(rowsReadTimer)
   lastMessageRaw.value = null
   knownPlatforms = []
-  lastReceivedAt = 0
   emit('data', null)
   emit('rows', null)
   // Recreate the iframe so it cannot retain the previous station's board.
@@ -451,107 +438,13 @@ function sendBoardData(data) {
   scheduleRowsRead()
 }
 
-// 5-minute stale threshold
-const STALE_MS = 5 * 60 * 1000
-const RETRY_DELAYS_MS = [3_000, 6_000]
-let retryTimer = null
-let retryAttempt = 0
-
-function cancelRetries() {
-  clearTimeout(retryTimer)
-  retryTimer = null
-  retryAttempt = 0
-}
-
-function scheduleRetry() {
-  if (!props.stationCode || retryTimer || retryAttempt >= RETRY_DELAYS_MS.length) return
-
-  const delay = RETRY_DELAYS_MS[retryAttempt]
-  retryAttempt++
-  status.value = 'reconnecting'
-  console.warn(`[SignalR] Retrying connection in ${delay / 1000} seconds (${retryAttempt}/2)`)
-
-  retryTimer = setTimeout(async () => {
-    retryTimer = null
-    await reconnect()
-  }, delay)
-}
-
-async function reconnect({ silent = false } = {}) {
-  if (!props.stationCode || !connection || isReconnecting || isChangingStation) return
-  isReconnecting = true
-  if (!silent) status.value = 'reconnecting'
-  try {
-    if (connection.state !== signalR.HubConnectionState.Disconnected) {
-      await connection.stop()
-    }
-    await connection.start()
-    await connection.invoke('JoinInfo', connectionStationCode.value)
-    await connection.invoke('GetLastMessage', connectionStationCode.value)
-  } catch (err) {
-    console.error('[SignalR] Reconnect failed:', err)
-    status.value = 'error'
-    scheduleRetry()
-  } finally {
-    isReconnecting = false
-  }
-}
-
-function handleVisibilityChange() {
-  if (document.hidden) {
-    hiddenAt = Date.now()
-  } else {
-    const hiddenFor = hiddenAt ? Date.now() - hiddenAt : 0
-    hiddenAt = 0
-    if (hiddenFor >= 15_000) {
-      const silent =
-        connection?.state === signalR.HubConnectionState.Connected && status.value === 'connected'
-      void reconnect({ silent })
-    } else void checkHealth()
-  }
-}
-
-async function checkHealth() {
-  if (!props.stationCode || !connection) return
-  const isDisconnected = connection.state === signalR.HubConnectionState.Disconnected
-  const isStale = lastReceivedAt > 0 && Date.now() - lastReceivedAt > STALE_MS
-  const isMissingData = noDataTimedOut.value && !lastReceivedAt
-  if (isDisconnected || isStale) {
-    console.warn(
-      `[SignalR] Health check: ${isDisconnected ? 'disconnected' : 'stale'} — reconnecting`,
-    )
-    await reconnect()
-  } else if (isMissingData && connection.state === signalR.HubConnectionState.Connected) {
-    void connection.invoke('GetLastMessage', connectionStationCode.value).catch((error) => {
-      console.warn('[SignalR] Could not request station data:', error)
-    })
-  }
-}
-
 function handleIncoming(raw) {
   try {
     const data = JSON.parse(raw)
 
-    // A message from a connection that is being replaced can arrive after the
-    // station changes. Never render it on the newly selected station's board.
-    const messageStationCode = data?.station_settings?.code
-    // SignalR returns numeric station codes without their leading zeroes.
-    // Compare their canonical numeric representations while still rejecting
-    // messages for genuinely different stations.
-    const normalizeStationCode = (code) => String(code).replace(/^0+(?=\d)/, '')
-    if (
-      messageStationCode &&
-      normalizeStationCode(messageStationCode) !== normalizeStationCode(props.stationCode)
-    ) {
-      console.warn('[SignalR] Ignoring data for a different station:', messageStationCode)
-      return
-    }
-
-    lastReceivedAt = Date.now()
     clearTimeout(noDataTimer)
     noDataTimedOut.value = false
     status.value = 'connected'
-    cancelRetries()
 
     // Prevent recursive calls by checking if we're already processing the same data
     if (lastMessageRaw.value === raw) {
@@ -569,94 +462,29 @@ function handleIncoming(raw) {
   }
 }
 
-onMounted(async () => {
+function subscribeStation() {
+  unsubscribe = subscribe(props.stationCode, handleIncoming, value => { status.value = value })
+}
+
+onMounted(() => {
   startNoDataTimer()
   boardResizeObserver = new ResizeObserver(() => scheduleRowsRead())
   if (board.value) boardResizeObserver.observe(board.value)
-  connection = new signalR.HubConnectionBuilder()
-    .withUrl('https://info.adif.es/InfoStation', {
-      skipNegotiation: true,
-      transport: signalR.HttpTransportType.WebSockets,
-    })
-    .configureLogging(signalR.LogLevel.Error)
-    .withAutomaticReconnect()
-    .build()
-
-  connection.keepAliveIntervalInMilliseconds = 5_000
-  document.addEventListener('visibilitychange', handleVisibilityChange)
-  healthCheckTimer = setInterval(checkHealth, 60_000)
-
-  connection.on('ReceiveMessage', handleIncoming)
-  connection.on('ReceiveError', (error) => {
-    console.error('[SignalR] ReceiveError:', error)
-    clearBoardData()
-    status.value = 'error'
-    scheduleRetry()
-  })
-  connection.onreconnecting((error) => {
-    console.warn('[SignalR] Reconnecting:', error)
-    status.value = 'reconnecting'
-  })
-  connection.onreconnected(async () => {
-    try {
-      await connection.invoke('JoinInfo', connectionStationCode.value)
-      await connection.invoke('GetLastMessage', connectionStationCode.value)
-    } catch (err) {
-      console.error('[SignalR] Failed to rejoin after reconnecting:', err)
-      clearBoardData()
-      status.value = 'error'
-      scheduleRetry()
-    }
-  })
-  connection.onclose((error) => {
-    if (isChangingStation) return
-
-    if (error) {
-      // SignalR reports server-side close errors (including the client timeout
-      // OperationCanceledException) here, rather than through ReceiveError.
-      console.error('[SignalR] Connection closed with an error:', error)
-      clearBoardData()
-      status.value = 'error'
-      scheduleRetry()
-    }
-  })
-
-  try {
-    await connection.start()
-    await connection.invoke('JoinInfo', connectionStationCode.value)
-    await connection.invoke('GetLastMessage', connectionStationCode.value)
-  } catch (err) {
-    console.error('[SignalR] error:', err)
-    status.value = 'error'
-    scheduleRetry()
-  }
+  subscribeStation()
 })
 
-watch(
-  () => props.stationCode,
-  async () => {
-    if (!connection || !props.stationCode) return
+watch(board, (iframe, previous) => {
+  if (previous) boardResizeObserver?.unobserve(previous)
+  if (iframe) boardResizeObserver?.observe(iframe)
+}, { flush: 'post' })
 
-    cancelRetries()
-    clearBoardData()
-    startNoDataTimer()
-    status.value = 'connecting'
-    isChangingStation = true
-    try {
-      await connection.stop()
-      await connection.start()
-      await connection.invoke('JoinInfo', connectionStationCode.value)
-      await connection.invoke('GetLastMessage', connectionStationCode.value)
-    } catch (err) {
-      console.error('[SignalR] Failed to change station:', err)
-      clearBoardData()
-      status.value = 'error'
-      scheduleRetry()
-    } finally {
-      isChangingStation = false
-    }
-  },
-)
+watch(() => props.stationCode, () => {
+  unsubscribe?.()
+  clearBoardData()
+  startNoDataTimer()
+  status.value = 'connecting'
+  subscribeStation()
+})
 
 watch(
   () => displayStatus.value,
@@ -683,15 +511,10 @@ watch(
 )
 
 onBeforeUnmount(() => {
-  document.removeEventListener('visibilitychange', handleVisibilityChange)
-  clearInterval(healthCheckTimer)
   clearTimeout(rowsReadTimer)
   clearTimeout(noDataTimer)
   boardResizeObserver?.disconnect()
-  healthCheckTimer = null
-  cancelRetries()
-  connection?.stop()
-  connection = null
+  unsubscribe?.()
   status.value = 'disconnected'
 })
 </script>

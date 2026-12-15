@@ -24,7 +24,7 @@
       </div>
     </div>
 
-    <div class="mt-3 flex items-center gap-3">
+    <div class="mt-3 flex flex-wrap items-center gap-2">
       <button
         type="button"
         @click="toggleFormat"
@@ -45,6 +45,7 @@
           <span class="sr-only">Volver a la</span> Vista fluida
         </span>
       </button>
+      <slot name="mode" />
       <div class="ml-auto">
         <slot name="controls" />
       </div>
