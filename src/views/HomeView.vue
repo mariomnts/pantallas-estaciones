@@ -133,7 +133,7 @@
 </template>
 
 <script setup>
-import { ref, computed, watch } from 'vue'
+import { ref, computed } from 'vue'
 import FeedbackLink from '../components/FeedbackLink.vue'
 import Logo from '../components/icons/Logo.vue'
 import MonitorIcon from '../components/icons/MonitorIcon.vue'
@@ -290,16 +290,6 @@ const generatedUrl = computed(() => {
   if (!selectedStation.value) return 'Selecciona una estación...'
   return generateUrl(formData.value, selectedStation.value)
 })
-
-watch(
-  formData,
-  () => {
-    window?.gtag?.('event', 'generation', {
-      ...formData.value,
-    })
-  },
-  { deep: true },
-)
 </script>
 
 <style scoped>

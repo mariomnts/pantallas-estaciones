@@ -43,7 +43,6 @@
           :href="disabled ? undefined : url"
           target="_blank"
           rel="noopener noreferrer"
-          @click="trackOpenUrl"
           :aria-disabled="disabled || undefined"
           class="share-action border-transparent bg-dark-green text-dark-blue hover:bg-light-green"
         >
@@ -101,7 +100,6 @@ const copyUrl = async () => {
   resetFeedback()
   try {
     await navigator.clipboard.writeText(url)
-    window?.gtag?.('event', 'url_copy_click')
     if (props.url !== url) return
     copied.value = true
     resetTimer = setTimeout(() => (copied.value = false), 2000)
@@ -127,10 +125,6 @@ const shareUrl = async () => {
   } finally {
     sharing.value = false
   }
-}
-
-const trackOpenUrl = () => {
-  if (!props.disabled) window?.gtag?.('event', 'url_open_click')
 }
 </script>
 
