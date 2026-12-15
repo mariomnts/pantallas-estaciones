@@ -28,7 +28,7 @@
           type="text"
           placeholder="Buscar..."
           :class="[
-            fullWidth ? 'w-full' : 'w-32',
+            fullWidth ? 'w-full' : 'w-44',
             'pl-9 pr-2 py-1 bg-slate-700 border border-slate-600 rounded text-sm text-white placeholder-slate-400 focus:border-dark-green',
           ]"
         />
@@ -61,6 +61,7 @@
 
 <script setup>
 import { ref, computed } from 'vue'
+import { searchStations } from '../utils/stationSearch'
 import SearchIcon from './icons/SearchIcon.vue'
 import CloseIcon from './icons/CloseIcon.vue'
 import { Stations } from '../constants'
@@ -104,7 +105,7 @@ watch(
   (newValue) => {
     // Only emit if the values are actually different to prevent circular updates
     if (JSON.stringify(props.modelValue) !== JSON.stringify(newValue)) {
-      emit('update:modelValue', newValue)
+      emit('update:modelValue', [...newValue])
     }
   },
   { deep: true },
@@ -114,30 +115,7 @@ watch(
 const filteredStations = computed(() => {
   if (!searchQuery.value) return []
 
-  // Normalize the search query: remove accents, convert to lowercase, and trim whitespace
-  const normalizedQuery = searchQuery.value
-    .toLowerCase()
-    .trim()
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/\s+/g, '')
-
-  return Stations.filter((station) => {
-    // Only process if station and station.name exist
-    if (!station?.name) return false
-
-    // Skip if already selected
-    if (selectedStations.value.includes(station.code)) return false
-
-    // Normalize the station name in the same way
-    const normalizedName = station.name
-      .toLowerCase()
-      .normalize('NFD')
-      .replace(/[\u0300-\u036f]/g, '')
-      .replace(/\s+/g, '')
-
-    return normalizedName.includes(normalizedQuery)
-  })
+  return searchStations(Stations, searchQuery.value, selectedStations.value)
 })
 
 // Get station name by code
