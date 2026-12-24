@@ -1,4 +1,5 @@
-export { Stations, PopularStations } from './stations'
+export { Stations } from './displayStations'
+export { PopularStations } from './stations'
 
 export const Interfaces = [
   { key: 'departures', value: 'adif-infotren-vista-departures', label: 'Salidas' },

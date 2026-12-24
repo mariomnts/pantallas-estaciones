@@ -1,5 +1,6 @@
 type SearchableStation = {
   name: string
+  catalogueName?: string
   code: string
   otherCodes?: string[]
 }
@@ -23,7 +24,8 @@ export function searchStations<T extends SearchableStation>(
     return (
       station.code.toLowerCase().includes(term) ||
       station.otherCodes?.some((code) => code.toLowerCase().includes(term)) ||
-      normalize(station.name).includes(term)
+      normalize(station.name).includes(term) ||
+      (!!station.catalogueName && normalize(station.catalogueName).includes(term))
     )
   })
 }

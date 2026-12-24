@@ -40,3 +40,22 @@ export function normalizeBoardData<T extends Board>(data: T): T {
   }
   return data
 }
+
+export function withSimulatedPlatforms(data: Board) {
+  const settings = data.station_settings
+  if (!settings?.platforms) return data
+  const platforms = Object.fromEntries(
+    Object.entries(settings.platforms).map(([key, value]) => {
+      const platform = value as { sectors?: unknown[] }
+      return [key, {
+        ...platform,
+        platform_start: 0,
+        platform_end: 150,
+        track_start: 0,
+        track_end: 150,
+        sectors: platform?.sectors ?? [],
+      }]
+    }),
+  )
+  return { ...data, station_settings: { ...settings, platforms } }
+}

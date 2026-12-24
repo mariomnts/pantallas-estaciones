@@ -2,7 +2,7 @@
 import { ref, onMounted, onBeforeUnmount, computed, defineProps, watch } from 'vue'
 import { subscribe } from '../utils/stationHub'
 import Logo from './icons/Logo.vue'
-import { normalizeTrain, normalizeBoardData } from '../utils/normalizeTrain'
+import { normalizeTrain, normalizeBoardData, withSimulatedPlatforms } from '../utils/normalizeTrain'
 
 const props = defineProps([
   'stationCode',
@@ -255,26 +255,8 @@ function clearBoardData() {
 function sendBoardData(data) {
   normalizeBoardData(data)
 
-  // Extract platforms from trains and add to station settings if not already present
   if (data?.trains && data?.station_settings) {
-    const existingPlatforms = data.station_settings?.platforms || {}
-
-    // Add fake platform dimensions — only when simulating, so real API values are preserved.
-    if (props.simulatePlatformRouting) {
-      Object.keys(existingPlatforms).forEach((platformKey) => {
-        existingPlatforms[platformKey] = {
-          ...existingPlatforms[platformKey],
-          platform_start: 0,
-          platform_end: 150,
-          track_start: 0,
-          track_end: 150,
-          sectors: existingPlatforms[platformKey]?.sectors || [],
-        }
-      })
-    }
-
-    data.station_settings.platforms = existingPlatforms
-
+    const existingPlatforms = data.station_settings.platforms || {}
     // Keep a sorted list of known platforms so the simulation can generate
     // routing entries for every platform, not just the hardcoded 1 and 2.
     const sortedKeys = Object.keys(existingPlatforms).sort((a, b) => {
@@ -431,8 +413,9 @@ function sendBoardData(data) {
 
   emit('data', data)
 
+  const preview = props.simulatePlatformRouting ? withSimulatedPlatforms(data) : data
   board.value?.contentWindow?.postMessage(
-    { target: 'grvta.setData', objData: JSON.stringify(data) },
+    { target: 'grvta.setData', objData: JSON.stringify(preview) },
     '*',
   )
   scheduleRowsRead()

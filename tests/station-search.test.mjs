@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
+import { Stations } from '../src/constants/displayStations.ts'
 import { searchStations } from '../src/utils/stationSearch.ts'
 
 const stations = [
@@ -21,4 +22,14 @@ test('alternate codes resolve to the original station and respect exclusions', (
 test('name search still ignores accents, case and whitespace', () => {
   assert.deepEqual(searchStations(stations, 'VALENCIAjoaquin'), [stations[0]])
   assert.deepEqual(searchStations(stations, 'unknown'), [])
+})
+
+test('both display and catalogue names find the same station and respect exclusions', () => {
+  const station = Stations.find(({ code }) => code === '18003')
+  assert.equal(station.name, 'Méndez Álvaro')
+  assert.equal(station.catalogueName, 'M.Alvaro - P')
+  for (const query of ['mendez alvaro', 'M.Alvaro']) {
+    assert.ok(searchStations(Stations, query).includes(station))
+    assert.ok(!searchStations(Stations, query, ['18003']).includes(station))
+  }
 })
